@@ -331,7 +331,7 @@ def build_manuscript():
         ["S1PR4 (19p13.3)", "Strict AIHT (FinnGen R12)", "rs61731111 (T allele)", "OR = 0.915", "0.888–0.943", "9.43e-09", "AF = 0.0546 (54,752 cases)"],
         ["S1PR4 (19p13.3)", "UKB PheWAS: Monocyte % / Globulins", "rs61731111 (T allele)", "Beta = −0.014 / −0.086", "—", "4.8e-18 / 3.7e-16", "No serious infection/cardiac signal"],
     ]
-    story.append(styled_table(t1_headers, t1_rows, [0.95*inch, 1.35*inch, 1.15*inch, 0.82*inch, 0.72*inch, 0.65*inch, 1.16*inch], st))
+    story.append(styled_table(t1_headers, t1_rows, [0.92*inch, 1.30*inch, 1.12*inch, 0.80*inch, 0.86*inch, 0.65*inch, 1.15*inch], st))
     story.append(Spacer(1, 8))
 
     fig1_path = "results/figures/Fig1_NR3C2_Safety_Discovery.png"

@@ -10,7 +10,7 @@ os.makedirs("results/figures", exist_ok=True)
 plt.rcParams.update({
     "font.family": "DejaVu Sans",
     "font.size": 9.5,
-    "axes.titlesize": 10.5,
+    "axes.titlesize": 9.3,
     "axes.titleweight": "bold",
     "axes.labelsize": 9.5,
     "axes.spines.top": False,
@@ -37,7 +37,7 @@ df_s1m  = pd.read_csv("results/tables/mech_s1pr4_myeloid.csv")
 # FIGURE 1: NR3C2 / MINERALOCORTICOID RECEPTOR ANTAGONIST SAFETY DISCOVERY
 # ==============================================================================
 fig = plt.figure(figsize=(15.5, 5.4), dpi=300)
-gs = gridspec.GridSpec(1, 3, width_ratios=[1.05, 1.0, 1.35], wspace=0.34)
+gs = gridspec.GridSpec(1, 3, width_ratios=[1.05, 1.0, 1.35], wspace=0.42)
 
 # Panel A: Colocalization scatter (GTEx Thyroid NR3C2 eQTL vs FinnGen R12 AIHT)
 ax1 = fig.add_subplot(gs[0])
@@ -156,7 +156,7 @@ plt.close()
 # FIGURE 2: S1PR4 R243C -> ETRASIMOD PRECISION REPURPOSING DISCOVERY
 # ==============================================================================
 fig = plt.figure(figsize=(15.5, 5.4), dpi=300)
-gs = gridspec.GridSpec(1, 3, width_ratios=[1.15, 1.05, 1.05], wspace=0.34)
+gs = gridspec.GridSpec(1, 3, width_ratios=[1.15, 1.05, 1.05], wspace=0.42)
 
 # Panel A: Human Genetics & PheWAS of S1PR4 p.Arg243Cys (rs61731111, T allele)
 ax1 = fig.add_subplot(gs[0])
@@ -234,7 +234,7 @@ for i, row in sub_my.iterrows():
 ax3.set_xlim(-1.65, 1.75)
 ax3.set_xlabel("log2 Fold Change (S1PR4+ vs S1PR4- HT Myeloids)")
 ax3.set_title("C. S1PR4+ Myeloids = FCN1+/IL1B+ Monocyte Wave")
-ax3.text(0.97, 0.96, "Up: 3.11x in HT Myeloids\n(p = 2.0e-13)", transform=ax3.transAxes, ha="right", va="top",
+ax3.text(0.97, 0.04, "Up: 3.11x in HT Myeloids\n(p = 2.0e-13)", transform=ax3.transAxes, ha="right", va="bottom",
          fontsize=7.6, bbox=dict(boxstyle="round,pad=0.3", facecolor="#fff5eb", edgecolor="#fd8d3c", lw=0.7))
 ax3.grid(axis="x", linestyle=":", alpha=0.4)
 
