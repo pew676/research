@@ -1,0 +1,5 @@
+drug,cv_total,hcp_total,hcp_hypo_n,Hypothyroidism_n,TSH_Increased_n,Hyperthyroidism_NC_n,Osteoarthritis_NC_n,Cataract_NC_n,BackPain_NC_n
+SPIRONOLACTONE,12065,7523,45,60,10,14,53,45,155
+EPLERENONE,2008,1514,15,19,0,1,2,7,25
+HYDROCHLOROTHIAZIDE,24987,11588,34,76,20,34,264,168,582
+FUROSEMIDE,49103,31209,94,153,22,98,208,192,660

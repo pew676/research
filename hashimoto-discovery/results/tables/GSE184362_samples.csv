@@ -1,0 +1,24 @@
+title,geo_accession,source_name_ch1,char_0,char_1,char_2,char_3
+Patient 1 tumor,GSM5585102,thyroid tumor,patient id: Patient 1,tissue: thyroid gland,tissue: thyroid tumor,treatment: No treatment
+Patient 1 paratumor,GSM5585103,thyroid paratumor,patient id: Patient 1,tissue: thyroid gland,tissue: thyroid paratumor,treatment: No treatment
+Patient 2 tumor,GSM5585104,thyroid tumor,patient id: Patient 2,tissue: thyroid gland,tissue: thyroid tumor,treatment: No treatment
+Patient 2 paratumor,GSM5585105,thyroid paratumor,patient id: Patient 2,tissue: thyroid gland,tissue: thyroid paratumor,treatment: No treatment
+Patient 2 left lymph node,GSM5585106,lymph node metastase,patient id: Patient 2,tissue: lymph node,tissue: lymph node metastase,treatment: No treatment
+Patient 3 tumor,GSM5585107,thyroid tumor,patient id: Patient 3,tissue: thyroid gland,tissue: thyroid tumor,treatment: No treatment
+Patient 3 paratumor,GSM5585108,thyroid paratumor,patient id: Patient 3,tissue: thyroid gland,tissue: thyroid paratumor,treatment: No treatment
+Patient 3 left lymph node,GSM5585109,lymph node metastase,patient id: Patient 3,tissue: lymph node,tissue: lymph node metastase,treatment: No treatment
+Patient 3 right lymph node,GSM5585110,lymph node metastase,patient id: Patient 3,tissue: lymph node,tissue: lymph node metastase,treatment: No treatment
+Patient 4 subcutaneous metastase,GSM5585111,subcutaneous metastase,patient id: Patient 4,tissue: subcutaneous metastase,tissue: subcutaneous metastase,treatment: Iodine ablation and TSH suppression
+Patient 5 tumor,GSM5585112,thyroid tumor,patient id: Patient 5,tissue: thyroid gland,tissue: thyroid tumor,treatment: No treatment
+Patient 5 paratumor,GSM5585113,thyroid paratumor,patient id: Patient 5,tissue: thyroid gland,tissue: thyroid paratumor,treatment: No treatment
+Patient 5 right lymph node,GSM5585114,lymph node metastase,patient id: Patient 5,tissue: lymph node,tissue: lymph node metastase,treatment: No treatment
+Patient 6 right lymph node,GSM5585115,lymph node metastase,patient id: Patient 6,tissue: lymph node,tissue: lymph node metastase,treatment: Total thyroidectomy and TSH suppression
+Patient 7 right lymph node,GSM5585116,lymph node metastase,patient id: Patient 7,tissue: lymph node,tissue: lymph node metastase,treatment: Hemi-thyroidectomy and TSH suppression
+Patient 8 tumor,GSM5585117,thyroid tumor,patient id: Patient 8,tissue: thyroid gland,tissue: thyroid tumor,treatment: No treatment
+Patient 8 paratumor,GSM5585118,thyroid paratumor,patient id: Patient 8,tissue: thyroid gland,tissue: thyroid paratumor,treatment: No treatment
+Patient 9 tumor,GSM5585119,thyroid tumor,patient id: Patient 9,tissue: thyroid gland,tissue: thyroid tumor,treatment: No treatment
+Patient 9 paratumor,GSM5585120,thyroid paratumor,patient id: Patient 9,tissue: thyroid gland,tissue: thyroid paratumor,treatment: No treatment
+Patient 10 tumor,GSM5585121,thyroid tumor,patient id: Patient 10,tissue: thyroid gland,tissue: thyroid tumor,treatment: No treatment
+Patient 10 right lymph node,GSM5585122,lymph node metastase,patient id: Patient 10,tissue: lymph node,tissue: lymph node metastase,treatment: No treatment
+Patient 11 right lymph node,GSM5585123,lymph node metastase,patient id: Patient 11,tissue: lymph node,tissue: lymph node metastase,"treatment: Total thyroidectomy, three times of iodine ablation and TSH suppression"
+Patient 11 subcutaneous metastase,GSM5585124,subcutaneous metastase,patient id: Patient 11,tissue: subcutaneous metastase,tissue: subcutaneous metastase,"treatment: Total thyroidectomy, three times of iodine ablation and TSH suppression"

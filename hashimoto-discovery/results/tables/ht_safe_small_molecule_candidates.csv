@@ -1,0 +1,88 @@
+gene,genetic_score,drug_name,chembl_id,drug_type,first_approved,action_type,moa,black_box,withdrawn,indications
+TPO,0.771,CARBIMAZOLE,CHEMBL508102,Small molecule,,INHIBITOR,Thyroid peroxidase inhibitor,,,Abnormality of the thyroid gland; Graves disease; Hashimoto thyroiditis
+TPO,0.771,METHIMAZOLE,CHEMBL1515,Small molecule,,INHIBITOR,Thyroid peroxidase inhibitor,,,Abnormality of the thyroid gland; Graves disease; Graves ophthalmopathy
+TPO,0.771,PROPYLTHIOURACIL,CHEMBL1518,Small molecule,,INHIBITOR,Thyroid peroxidase inhibitor,,,Abnormality of the thyroid gland; Graves disease; Hashimoto thyroiditis
+FLT3,0.7285,FEDRATINIB,CHEMBL1287853,Small molecule,,INHIBITOR,Tyrosine-protein kinase receptor FLT3 inhibitor,,,acquired polycythemia vera; chronic neutrophilic leukemia; essential thrombocythemia
+FLT3,0.7285,FEDRATINIB HYDROCHLORIDE,CHEMBL4297216,Small molecule,,INHIBITOR,Tyrosine-protein kinase receptor FLT3 inhibitor,,,myelofibrosis; primary myelofibrosis
+FLT3,0.7285,GILTERITINIB,CHEMBL3301622,Small molecule,,INHIBITOR,Tyrosine-protein kinase receptor FLT3 inhibitor,,,acute myeloid leukemia; acute myeloid leukemia by FAB classification; chronic myeloid leukemia
+FLT3,0.7285,GILTERITINIB FUMARATE,CHEMBL3301603,Small molecule,,INHIBITOR,Tyrosine-protein kinase receptor FLT3 inhibitor,,,acute myeloid leukemia; myeloid leukemia
+FLT3,0.7285,LESTAURTINIB,CHEMBL603469,Small molecule,,INHIBITOR,Tyrosine-protein kinase receptor FLT3 inhibitor,,,acquired polycythemia vera; acute lymphoblastic leukemia; acute myeloid leukemia
+FLT3,0.7285,MIDOSTAURIN,CHEMBL608533,Small molecule,,INHIBITOR,Tyrosine-protein kinase receptor FLT3 inhibitor,,,acute leukemia; acute lymphoblastic leukemia; acute myeloid leukemia
+FLT3,0.7285,PACRITINIB,CHEMBL2035187,Small molecule,,INHIBITOR,Tyrosine-protein kinase receptor FLT3 inhibitor,,,B-cell chronic lymphocytic leukemia; COVID-19; Hodgkins lymphoma
+FLT3,0.7285,PACRITINIB CITRATE,CHEMBL5095049,Small molecule,,INHIBITOR,Tyrosine-protein kinase receptor FLT3 inhibitor,,,acquired polycythemia vera; primary myelofibrosis
+FLT3,0.7285,PEXIDARTINIB HYDROCHLORIDE,CHEMBL3989973,Small molecule,,INHIBITOR,Tyrosine-protein kinase receptor FLT3 inhibitor,,,tenosynovial giant cell tumor
+FLT3,0.7285,QUIZARTINIB,CHEMBL576982,Small molecule,,INHIBITOR,Tyrosine-protein kinase receptor FLT3 inhibitor,,,acute lymphoblastic leukemia; acute myeloid leukemia; acute myeloid leukemia by FAB classification
+FLT3,0.7285,QUIZARTINIB DIHYDROCHLORIDE,CHEMBL2105709,Small molecule,,INHIBITOR,Tyrosine-protein kinase receptor FLT3 inhibitor,,,acute myeloid leukemia; myelodysplastic syndrome
+FLT3,0.7285,SORAFENIB TOSYLATE,CHEMBL1200485,Small molecule,,INHIBITOR,Tyrosine-protein kinase receptor FLT3 inhibitor,,,Wilms tumor; acute leukemia; acute lymphoblastic leukemia
+PDE8B,0.6374,FLAVOXATE HYDROCHLORIDE,CHEMBL1200875,Small molecule,,INHIBITOR,Phosphodiesterase 8 inhibitor,,,dysuria; prostatitis; urethritis
+TYK2,0.6027,DELGOCITINIB,CHEMBL4297507,Small molecule,,INHIBITOR,Janus Kinase (JAK) inhibitor,,,alopecia areata; asthma; atopic eczema
+TYK2,0.6027,DEURUXOLITINIB PHOSPHATE,CHEMBL4594382,Small molecule,,INHIBITOR,Tyrosine-protein kinase TYK2 inhibitor,,,alopecia areata
+TYK2,0.6027,FILGOTINIB MALEATE,CHEMBL4298167,Small molecule,,INHIBITOR,Tyrosine-protein kinase TYK2 inhibitor,,,autoimmune disease; inflammation; rheumatoid arthritis
+TYK2,0.6027,TOFACITINIB CITRATE,CHEMBL2103743,Small molecule,,INHIBITOR,Janus Kinase (JAK) inhibitor,,,alopecia areata; alopecia totalis; alopecia universalis congenita
+TYK2,0.6027,UPADACITINIB HEMIHYDRATE,CHEMBL5315119,Small molecule,,INHIBITOR,Tyrosine-protein kinase TYK2 inhibitor,,,rheumatoid arthritis; ulcerative colitis
+NR3C2,0.5804,CANRENOATE POTASSIUM,CHEMBL1371200,Small molecule,,ANTAGONIST,Mineralocorticoid receptor antagonist,,,acute respiratory distress syndrome; cardiovascular disorder
+NR3C2,0.5804,DESOXYCORTICOSTERONE ACETATE,CHEMBL1200542,Small molecule,,AGONIST,Mineralocorticoid receptor agonist,,,
+NR3C2,0.5804,DESOXYCORTICOSTERONE PIVALATE,CHEMBL1200592,Small molecule,,AGONIST,Mineralocorticoid receptor agonist,,,chronic primary adrenal insufficiency
+NR3C2,0.5804,FLUDROCORTISONE ACETATE,CHEMBL1201010,Small molecule,,AGONIST,Mineralocorticoid receptor agonist,,,COVID-19; adrenogenital syndrome; chronic primary adrenal insufficiency
+JAK1,0.5646,DELGOCITINIB,CHEMBL4297507,Small molecule,,INHIBITOR,Janus Kinase (JAK) inhibitor,,,alopecia areata; asthma; atopic eczema
+JAK1,0.5646,DEURUXOLITINIB PHOSPHATE,CHEMBL4594382,Small molecule,,INHIBITOR,Tyrosine-protein kinase JAK1 inhibitor,,,alopecia areata
+JAK1,0.5646,FILGOTINIB MALEATE,CHEMBL4298167,Small molecule,,INHIBITOR,Tyrosine-protein kinase JAK1 inhibitor,,,autoimmune disease; inflammation; rheumatoid arthritis
+JAK1,0.5646,MOMELOTINIB DIHYDROCHLORIDE MONOHYDRATE,CHEMBL6068336,Small molecule,,INHIBITOR,Tyrosine-protein kinase JAK1 inhibitor,,,myelofibrosis
+JAK1,0.5646,RUXOLITINIB PHOSPHATE,CHEMBL1795071,Small molecule,,INHIBITOR,Tyrosine-protein kinase JAK1 inhibitor,,,B-cell chronic lymphocytic leukemia; acquired polycythemia vera; acute lymphoblastic leukemia
+JAK1,0.5646,TOFACITINIB CITRATE,CHEMBL2103743,Small molecule,,INHIBITOR,Janus Kinase (JAK) inhibitor,,,alopecia areata; alopecia totalis; alopecia universalis congenita
+JAK1,0.5646,UPADACITINIB HEMIHYDRATE,CHEMBL5315119,Small molecule,,INHIBITOR,Tyrosine-protein kinase JAK1 inhibitor,,,rheumatoid arthritis; ulcerative colitis
+CA12,0.5604,ACETAZOLAMIDE SODIUM,CHEMBL1200814,Small molecule,,INHIBITOR,Carbonic anhydrase XII inhibitor,,,Seizure; angle-closure glaucoma; edema
+CA12,0.5604,DICHLORPHENAMIDE,CHEMBL17,Small molecule,,INHIBITOR,Carbonic anhydrase XII inhibitor,,,glaucoma; hyperkalemic periodic paralysis; hypokalemic periodic paralysis
+PDE10A,0.5532,IBUDILAST,CHEMBL19449,Small molecule,,INHIBITOR,Phosphodiesterase 10A inhibitor,,,Airway obstruction; COVID-19; Giant Lymph Node Hyperplasia
+PRKCQ,0.4857,MIDOSTAURIN,CHEMBL608533,Small molecule,,INHIBITOR,Protein kinase C (PKC) inhibitor,,,acute leukemia; acute lymphoblastic leukemia; acute myeloid leukemia
+S1PR4,0.4704,ETRASIMOD,CHEMBL3358920,Small molecule,,MODULATOR,Sphingosine 1-phosphate receptor Edg-6 modulator,,,Crohn disease; Pyoderma; alopecia areata
+S1PR4,0.4704,ETRASIMOD ARGININE,CHEMBL3989933,Small molecule,,MODULATOR,Sphingosine 1-phosphate receptor Edg-6 modulator,,,ulcerative colitis
+S1PR4,0.4704,FINGOLIMOD HYDROCHLORIDE,CHEMBL544665,Small molecule,,AGONIST,Sphingosine 1-phosphate receptor agonist,,,kidney transplant; multiple sclerosis symptom measurement
+S1PR4,0.4704,FINGOLIMOD LAURYL SULFATE,CHEMBL5095050,Small molecule,,BINDING AGENT,Sphingosine 1-phosphate receptor binding agent,,,multiple sclerosis symptom measurement
+NR3C1,0.4485,ALCLOMETASONE DIPROPIONATE,CHEMBL1200989,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,atopic eczema; eye inflammation; psoriasis
+NR3C1,0.4485,AMCINONIDE,CHEMBL1200732,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,inflammation
+NR3C1,0.4485,BETAMETHASONE ACETATE,CHEMBL1200538,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,anemia; asthma; dermatitis
+NR3C1,0.4485,BETAMETHASONE BENZOATE,CHEMBL1200376,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,inflammation
+NR3C1,0.4485,BETAMETHASONE VALERATE,CHEMBL1497,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,Thickened skin; alopecia areata; alopecia totalis
+NR3C1,0.4485,CORTISONE ACETATE,CHEMBL1650,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,Stevens-Johnson syndrome; Thrombocytopenia; allergic disease
+NR3C1,0.4485,DIFLORASONE DIACETATE,CHEMBL1200545,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,rosacea; skin disorder
+NR3C1,0.4485,FLUMETHASONE PIVALATE,CHEMBL1200877,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,contact dermatitis
+NR3C1,0.4485,FLUNISOLIDE,CHEMBL1512,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,Airway obstruction; Nasal congestion; allergic rhinitis
+NR3C1,0.4485,FLUOCINONIDE,CHEMBL1501,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,Dyspareunia; atopic eczema; hemorrhoid
+NR3C1,0.4485,FLUPREDNISOLONE,CHEMBL1200774,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,asthma
+NR3C1,0.4485,FLURANDRENOLIDE,CHEMBL1201012,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,Cachexia; inflammation; skin disorder
+NR3C1,0.4485,HALCINONIDE,CHEMBL1200845,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,skin disorder
+NR3C1,0.4485,HYDROCORTAMATE,CHEMBL1201263,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,inflammation
+NR3C1,0.4485,HYDROCORTISONE ACETATE,CHEMBL1091,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,Pruritus; Thickened skin; atopic eczema
+NR3C1,0.4485,HYDROCORTISONE PROBUTATE,CHEMBL1200953,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,skin disorder
+NR3C1,0.4485,HYDROCORTISONE SODIUM SUCCINATE,CHEMBL1200495,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,acute leukemia of ambiguous lineage; acute lymphoblastic leukemia; acute myeloid leukemia
+NR3C1,0.4485,MEDRYSONE,CHEMBL1201173,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,eye inflammation
+NR3C1,0.4485,MEPREDNISONE,CHEMBL1201148,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,chronic obstructive pulmonary disease
+NR3C1,0.4485,PREDNICARBATE,CHEMBL1200386,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,atopic eczema; candidiasis; inflammation
+NR3C1,0.4485,RIMEXOLONE,CHEMBL1200617,Small molecule,,AGONIST,Glucocorticoid receptor agonist,,,arthritic joint disease; dry eye syndrome; eye inflammation
+DIO1,0.4451,PROPYLTHIOURACIL,CHEMBL1518,Small molecule,,INHIBITOR,Type I iodothyronine deiodinase (Type-I 5'-deiodinase) (DIOI) (Type 1 DI) (5DI) inhibitor,,,Abnormality of the thyroid gland; Graves disease; Hashimoto thyroiditis
+TBXAS1,0.3613,PICOTAMIDE,CHEMBL1257015,Small molecule,,INHIBITOR,Thromboxane-A synthase inhibitor,,,Recurrent thrombophlebitis
+AKT2,0.1909,CAPIVASERTIB,CHEMBL2325741,Small molecule,,INHIBITOR,Serine/threonine-protein kinase AKT inhibitor,,,Familial gastric cancer; acute lymphoblastic leukemia; breast cancer
+ATP1B3,0.1432,ACETYLDIGITOXIN,CHEMBL3545057,Small molecule,,INHIBITOR,Sodium/potassium-transporting ATPase inhibitor,,,cardiovascular disorder; congestive heart failure
+ATP1B3,0.1432,DESLANOSIDE,CHEMBL1614,Small molecule,,INHIBITOR,Sodium/potassium-transporting ATPase inhibitor,,,cardiac arrhythmia; cardiovascular disorder; heart failure
+ATP1B3,0.1432,DIGITOXIN,CHEMBL254219,Small molecule,,INHIBITOR,Sodium/potassium-transporting ATPase inhibitor,,,cardiac arrhythmia; cardiovascular disorder; cystic fibrosis
+ATP1B3,0.1432,LANATOSIDE C,CHEMBL506569,Small molecule,,INHIBITOR,Sodium/potassium-transporting ATPase inhibitor,,,cardiovascular disorder
+LIPF,0.1382,CETILISTAT,CHEMBL2103825,Small molecule,,INHIBITOR,Gastric lipase inhibitor,,,inherited lipid metabolism disorder; obesity disorder; type 2 diabetes mellitus
+ITK,0.1078,PAZOPANIB HYDROCHLORIDE,CHEMBL1201733,Small molecule,,INHIBITOR,Tyrosine-protein kinase ITK/TSK inhibitor,,,angiosarcoma; breast cancer; carcinoid tumor
+ITK,0.1078,RITLECITINIB,CHEMBL4085457,Small molecule,,INHIBITOR,TEC family kinase inhibitor,,,Crohn disease; alopecia; alopecia areata
+ITK,0.1078,RITLECITINIB TOSYLATE,CHEMBL5314649,Small molecule,,INHIBITOR,TEC family kinase inhibitor,,,alopecia areata
+PDE4A,0.0998,AMLEXANOX,CHEMBL1096,Small molecule,,INHIBITOR,Phosphodiesterase 4 inhibitor,,,Airway obstruction; Insulin resistance; non-alcoholic fatty liver
+PDE4A,0.0998,DYPHYLLINE,CHEMBL1752,Small molecule,,INHIBITOR,Phosphodiesterase 4 inhibitor,,,Airway obstruction
+PDE4A,0.0998,ENSIFENTRINE,CHEMBL4594287,Small molecule,,INHIBITOR,Phosphodiesterase 4 inhibitor,,,COVID-19; allergic rhinitis; asthma
+PDE4A,0.0998,FLAVOXATE HYDROCHLORIDE,CHEMBL1200875,Small molecule,,INHIBITOR,Phosphodiesterase 4 inhibitor,,,dysuria; prostatitis; urethritis
+PDE4A,0.0998,IBUDILAST,CHEMBL19449,Small molecule,,INHIBITOR,Phosphodiesterase 4 inhibitor,,,Airway obstruction; COVID-19; Giant Lymph Node Hyperplasia
+PDE4A,0.0998,OXTRIPHYLLINE,CHEMBL1200434,Small molecule,,INHIBITOR,Phosphodiesterase 4 inhibitor,,,Airway obstruction; Cough
+PPARG,0.0614,BALSALAZIDE,CHEMBL1201346,Small molecule,,AGONIST,Peroxisome proliferator-activated receptor gamma agonist,,,inflammatory bowel disease
+PPARG,0.0614,BALSALAZIDE DISODIUM,CHEMBL1200760,Small molecule,,AGONIST,Peroxisome proliferator-activated receptor gamma agonist,,,inflammatory bowel disease; ulcerative colitis
+PPARG,0.0614,BEZAFIBRATE,CHEMBL264374,Small molecule,,AGONIST,Peroxisome proliferator-activated receptor agonist,,,Combined hyperlipidemia; Pruritus; adrenoleukodystrophy
+PPARG,0.0614,OLSALAZINE,CHEMBL425,Small molecule,,AGONIST,Peroxisome proliferator-activated receptor gamma agonist,,,ankylosing spondylitis; ulcerative colitis
+PPARG,0.0614,OLSALAZINE SODIUM,CHEMBL1201013,Small molecule,,AGONIST,Peroxisome proliferator-activated receptor gamma agonist,,,ulcerative colitis
+PPARG,0.0614,PIOGLITAZONE HYDROCHLORIDE,CHEMBL1715,Small molecule,,AGONIST,Peroxisome proliferator-activated receptor gamma agonist,,,Sepsis; asthma; chronic myeloid leukemia
+PPARG,0.0614,SAROGLITAZAR,CHEMBL4297530,Small molecule,,AGONIST,Peroxisome proliferator-activated receptor gamma agonist,,,Cholestatic liver disease; cirrhosis of liver; fibrosis
+CRHR1,0.0595,CRINECERFONT,CHEMBL291657,Small molecule,,ANTAGONIST,Corticotropin releasing factor receptor 1 antagonist,,,anxiety disorder; congenital adrenal hyperplasia; major depressive disorder
+AKT1,0.0552,CAPIVASERTIB,CHEMBL2325741,Small molecule,,INHIBITOR,Serine/threonine-protein kinase AKT inhibitor,,,Familial gastric cancer; acute lymphoblastic leukemia; breast cancer

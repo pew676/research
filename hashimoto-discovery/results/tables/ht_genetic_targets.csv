@@ -1,0 +1,451 @@
+ensembl_id,gene,name,overall_score,genetic_score,known_drug_score,literature_score
+ENSG00000111252,SH2B3,SH2B adaptor protein 3,0.5415,0.889,0.0,0.0334
+ENSG00000163599,CTLA4,cytotoxic T-lymphocyte associated protein 4,0.6774,0.8867,0.0,0.267
+ENSG00000042832,TG,thyroglobulin,0.7026,0.8649,0.0,0.3475
+ENSG00000112182,BACH2,BACH transcriptional regulator 2,0.5275,0.8639,0.0,0.0748
+ENSG00000134215,VAV3,vav guanine nucleotide exchange factor 3,0.5229,0.8571,0.0,0.0608
+ENSG00000026297,RNASET2,ribonuclease T2,0.5214,0.8559,0.0,0.0348
+ENSG00000133466,C1QTNF6,C1q and TNF related 6,0.4959,0.8108,0.0,0.0988
+ENSG00000145012,LPP,LIM domain containing preferred translocation partner in lipoma,0.4854,0.7969,0.0,0.0304
+ENSG00000163600,ICOS,inducible T cell costimulator,0.4754,0.7787,0.0,0.0684
+ENSG00000115705,TPO,thyroid peroxidase,0.5542,0.771,0.0,0.3297
+ENSG00000150347,ARID5B,AT-rich interaction domain 5B,0.4653,0.7654,0.0,0.0
+ENSG00000134460,IL2RA,interleukin 2 receptor subunit alpha,0.4665,0.7615,0.0,0.1189
+ENSG00000164342,TLR3,toll like receptor 3,0.4617,0.7543,0.0,0.1033
+ENSG00000071575,TRIB2,tribbles pseudokinase 2,0.4431,0.7288,0.0,0.0
+ENSG00000122025,FLT3,fms related receptor tyrosine kinase 3,0.4433,0.7285,0.0,0.0122
+ENSG00000134242,PTPN22,protein tyrosine phosphatase non-receptor type 22,0.5476,0.717,0.0,0.2003
+ENSG00000114423,CBLB,Cbl proto-oncogene B,0.4286,0.7041,0.0,0.0182
+ENSG00000137265,IRF4,interferon regulatory factor 4,0.4273,0.7014,0.0,0.0304
+ENSG00000178919,FOXE1,forkhead box E1,0.4389,0.6935,0.0,0.0289
+ENSG00000109684,CLNK,cytokine dependent hematopoietic cell linker,0.4189,0.6876,0.0,0.0304
+ENSG00000127666,TICAM1,TIR domain containing adaptor molecule 1,0.4178,0.6872,0.0,0.0
+ENSG00000107249,GLIS3,GLIS family zinc finger 3,0.4169,0.6857,0.0,0.0
+ENSG00000151332,MBIP,MAP3K12 binding inhibitory protein 1,0.4089,0.6726,0.0,0.0
+ENSG00000138378,STAT4,signal transducer and activator of transcription 4,0.4069,0.6677,0.0,0.0317
+ENSG00000275342,PRAG1,"PEAK1 related, kinase-activating pseudokinase 1",0.4033,0.6634,0.0,0.0
+ENSG00000121281,ADCY7,adenylate cyclase 7,0.4005,0.6588,0.0,0.0
+ENSG00000110848,CD69,CD69 molecule,0.3999,0.6571,0.0,0.0122
+ENSG00000115267,IFIH1,interferon induced with helicase C domain 1,0.4045,0.6568,0.0,0.1739
+ENSG00000182010,RTKN2,rhotekin 2,0.3881,0.6384,0.0,0.0
+ENSG00000113231,PDE8B,phosphodiesterase 8B,0.3875,0.6374,0.0,0.0
+ENSG00000065361,ERBB3,erb-b2 receptor tyrosine kinase 3,0.3876,0.6361,0.0,0.0304
+ENSG00000174343,CHRNA9,cholinergic receptor nicotinic alpha 9 subunit,0.3844,0.6323,0.0,0.0
+ENSG00000182957,SPATA13,spermatogenesis associated 13,0.3796,0.6244,0.0,0.0
+ENSG00000118922,KLF12,KLF transcription factor 12,0.3718,0.6115,0.0,0.0
+ENSG00000105397,TYK2,tyrosine kinase 2,0.3664,0.6027,0.0,0.0
+ENSG00000144802,NFKBIZ,NFKB inhibitor zeta,0.3583,0.5894,0.0,0.0
+ENSG00000205517,RGL3,ral guanine nucleotide dissociation stimulator like 3,0.3531,0.5808,0.0,0.0
+ENSG00000151623,NR3C2,nuclear receptor subfamily 3 group C member 2,0.3528,0.5804,0.0,0.0
+ENSG00000092969,TGFB2,transforming growth factor beta 2,0.352,0.5791,0.0,0.0
+ENSG00000115073,ACTR1B,actin related protein 1B,0.35,0.5757,0.0,0.0
+ENSG00000077549,CAPZB,capping actin protein of muscle Z-line subunit beta,0.3499,0.5756,0.0,0.0
+ENSG00000080298,RFX3,regulatory factor X3,0.3455,0.5683,0.0,0.0
+ENSG00000162434,JAK1,Janus kinase 1,0.3442,0.5646,0.0,0.0304
+ENSG00000136997,MYC,"MYC proto-oncogene, bHLH transcription factor",0.3478,0.5637,0.0,0.1677
+ENSG00000048405,ZNF800,zinc finger protein 800,0.3425,0.5634,0.0,0.0
+ENSG00000176920,FUT2,fucosyltransferase 2 (H blood group),0.3411,0.5611,0.0,0.0
+ENSG00000182985,CADM1,cell adhesion molecule 1,0.3408,0.5605,0.0,0.0
+ENSG00000074410,CA12,carbonic anhydrase 12,0.3407,0.5604,0.0,0.0
+ENSG00000180611,MB21D2,Mab-21 domain containing 2,0.3398,0.559,0.0,0.0
+ENSG00000168685,IL7R,interleukin 7 receptor,0.3389,0.5566,0.0,0.0182
+ENSG00000090661,CERS4,ceramide synthase 4,0.3382,0.5564,0.0,0.0
+ENSG00000073861,TBX21,T-box transcription factor 21,0.3374,0.5549,0.0,0.0
+ENSG00000107485,GATA3,GATA binding protein 3,0.3372,0.5547,0.0,0.0
+ENSG00000211584,SLC48A1,solute carrier family 48 member 1,0.3372,0.5546,0.0,0.0
+ENSG00000112541,PDE10A,phosphodiesterase 10A,0.3374,0.5532,0.0,0.0365
+ENSG00000079337,RAPGEF3,Rap guanine nucleotide exchange factor 3,0.336,0.5527,0.0,0.0
+ENSG00000030419,IKZF2,IKAROS family zinc finger 2,0.3324,0.5468,0.0,0.0
+ENSG00000183943,PRKX,protein kinase cAMP-dependent X-linked catalytic subunit,0.3318,0.5458,0.0,0.0
+ENSG00000166037,CEP57,centrosomal protein 57,0.3313,0.545,0.0,0.0
+ENSG00000119408,NEK6,NIMA related kinase 6,0.33,0.5428,0.0,0.0
+ENSG00000150637,CD226,CD226 molecule,0.3292,0.5415,0.0,0.0
+ENSG00000184730,APOBR,apolipoprotein B receptor,0.3278,0.5393,0.0,0.0
+ENSG00000134453,RBM17,RNA binding motif protein 17,0.327,0.5378,0.0,0.0
+ENSG00000172575,RASGRP1,RAS guanyl releasing protein 1,0.3273,0.5378,0.0,0.0122
+ENSG00000176635,HORMAD2,HORMA domain containing 2,0.3222,0.5286,0.0,0.0304
+ENSG00000204022,LIPJ,lipase family member J,0.3199,0.5262,0.0,0.0
+ENSG00000157168,NRG1,neuregulin 1,0.3189,0.5246,0.0,0.0
+ENSG00000169903,TM4SF4,transmembrane 4 L six family member 4,0.3181,0.5233,0.0,0.0
+ENSG00000181751,MACIR,macrophage immunometabolism regulator,0.3136,0.5159,0.0,0.0
+ENSG00000182185,RAD51B,RAD51 paralog B,0.3123,0.5136,0.0,0.0
+ENSG00000128604,IRF5,interferon regulatory factor 5,0.312,0.5132,0.0,0.0
+ENSG00000178409,BEND3,BEN domain containing 3,0.3119,0.513,0.0,0.0
+ENSG00000136826,KLF4,KLF transcription factor 4,0.3078,0.5063,0.0,0.0
+ENSG00000141506,PIK3R5,phosphoinositide-3-kinase regulatory subunit 5,0.3075,0.5057,0.0,0.0
+ENSG00000105939,ZC3HAV1,"zinc finger CCCH-type containing, antiviral 1",0.3058,0.503,0.0,0.0
+ENSG00000165409,TSHR,thyroid stimulating hormone receptor,0.3223,0.5,0.0,0.255
+ENSG00000186468,RPS23,ribosomal protein S23,0.3033,0.4989,0.0,0.0
+ENSG00000162599,NFIA,nuclear factor I A,0.3025,0.4977,0.0,0.0
+ENSG00000180089,TMEM86B,transmembrane protein 86B,0.3018,0.4965,0.0,0.0
+ENSG00000081059,TCF7,transcription factor 7,0.3013,0.4942,0.0,0.0304
+ENSG00000073792,IGF2BP2,insulin like growth factor 2 mRNA binding protein 2,0.2971,0.4887,0.0,0.0
+ENSG00000065675,PRKCQ,protein kinase C theta,0.2952,0.4857,0.0,0.0
+ENSG00000112562,SMOC2,SPARC related modular calcium binding 2,0.2993,0.4843,0.0,0.1611
+ENSG00000102743,SLC25A15,solute carrier family 25 member 15,0.2936,0.483,0.0,0.0
+ENSG00000077458,FAM76B,family with sequence similarity 76 member B,0.2945,0.4829,0.0,0.0304
+ENSG00000170340,B3GNT2,"UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase 2",0.2925,0.4812,0.0,0.0
+ENSG00000107679,PLEKHA1,pleckstrin homology domain containing A1,0.2923,0.4808,0.0,0.0
+ENSG00000289051,MLDHR,mitochondrial lactate dehydrogenase regulator,0.2902,0.4774,0.0,0.0
+ENSG00000055044,NOP58,NOP58 ribonucleoprotein,0.2899,0.4769,0.0,0.0
+ENSG00000149201,CCDC81,coiled-coil domain containing 81,0.2899,0.4768,0.0,0.0
+ENSG00000215041,NEURL4,neuralized E3 ubiquitin protein ligase 4,0.2871,0.4723,0.0,0.0
+ENSG00000164691,TAGAP,T cell activation RhoGTPase activating protein,0.2864,0.4711,0.0,0.0
+ENSG00000125910,S1PR4,sphingosine-1-phosphate receptor 4,0.2859,0.4704,0.0,0.0
+ENSG00000178573,MAF,MAF bZIP transcription factor,0.286,0.469,0.0,0.0304
+ENSG00000240344,PPIL3,peptidylprolyl isomerase like 3,0.285,0.4688,0.0,0.0
+ENSG00000170613,GARIN3,golgi associated RAB2 interactor family member 3,0.2837,0.4666,0.0,0.0
+ENSG00000155926,SLA,Src like adaptor,0.2834,0.4661,0.0,0.0
+ENSG00000064225,ST3GAL6,"ST3 beta-galactoside alpha-2,3-sialyltransferase 6",0.2811,0.4624,0.0,0.0
+ENSG00000171105,INSR,insulin receptor,0.2813,0.4606,0.0,0.041
+ENSG00000227268,KLLN,"killin, p53 regulated DNA replication inhibitor",0.2791,0.4591,0.0,0.0
+ENSG00000186197,EDARADD,EDAR associated via death domain,0.2785,0.4581,0.0,0.0
+ENSG00000171840,NINJ2,ninjurin 2,0.2785,0.458,0.0,0.0
+ENSG00000123908,AGO2,argonaute RISC catalytic component 2,0.28,0.4578,0.0,0.0547
+ENSG00000212993,POU5F1B,POU class 5 homeobox 1B,0.278,0.4573,0.0,0.0
+ENSG00000125798,FOXA2,forkhead box A2,0.2778,0.4569,0.0,0.0
+ENSG00000150907,FOXO1,forkhead box O1,0.2758,0.4536,0.0,0.0
+ENSG00000168071,CCDC88B,coiled-coil and HOOK domain protein 88B,0.2757,0.4535,0.0,0.0
+ENSG00000164761,TNFRSF11B,TNF receptor superfamily member 11b,0.2779,0.4521,0.0,0.0996
+ENSG00000168214,RBPJ,recombination signal binding protein for immunoglobulin kappa J region,0.2729,0.4489,0.0,0.0
+ENSG00000113580,NR3C1,nuclear receptor subfamily 3 group C member 1,0.3191,0.4485,0.0,0.0
+ENSG00000115085,ZAP70,zeta chain of T cell receptor associated protein kinase 70,0.2726,0.4484,0.0,0.0
+ENSG00000116793,PHTF1,putative homeodomain transcription factor 1,0.2734,0.4479,0.0,0.035
+ENSG00000211452,DIO1,iodothyronine deiodinase 1,0.3355,0.4451,0.0,0.0
+ENSG00000103522,IL21R,interleukin 21 receptor,0.2712,0.443,0.0,0.0614
+ENSG00000198821,CD247,CD247 molecule,0.269,0.4426,0.0,0.0
+ENSG00000134255,CEPT1,choline/ethanolamine phosphotransferase 1,0.2686,0.4418,0.0,0.0
+ENSG00000136383,ALPK3,alpha kinase 3,0.2679,0.4407,0.0,0.0
+ENSG00000110436,SLC1A2,solute carrier family 1 member 2,0.2672,0.4396,0.0,0.0
+ENSG00000166164,BRD7,bromodomain containing 7,0.2668,0.4389,0.0,0.0
+ENSG00000149212,SESN3,sestrin 3,0.2641,0.4344,0.0,0.0
+ENSG00000163515,RETNLB,resistin like beta,0.2639,0.4341,0.0,0.0
+ENSG00000120659,TNFSF11,TNF superfamily member 11,0.2629,0.4293,0.0,0.0638
+ENSG00000163519,TRAT1,T cell receptor associated transmembrane adaptor 1,0.2585,0.4251,0.0,0.0
+ENSG00000026508,CD44,CD44 molecule (IN blood group),0.2591,0.425,0.0,0.026
+ENSG00000186047,DLEU7,deleted in lymphocytic leukemia 7,0.2572,0.423,0.0,0.0
+ENSG00000170485,NPAS2,neuronal PAS domain protein 2,0.2568,0.4224,0.0,0.0
+ENSG00000079308,TNS1,tensin 1,0.2563,0.4216,0.0,0.0
+ENSG00000089169,RPH3A,rabphilin 3A,0.2548,0.4191,0.0,0.0
+ENSG00000019485,PRDM11,PR/SET domain 11,0.2542,0.4181,0.0,0.0
+ENSG00000143185,XCL2,X-C motif chemokine ligand 2,0.2541,0.418,0.0,0.0
+ENSG00000167080,B4GALNT2,"beta-1,4-N-acetyl-galactosaminyltransferase 2 (SID blood group)",0.2533,0.4167,0.0,0.0
+ENSG00000010818,HIVEP2,HIVEP zinc finger 2,0.2501,0.4114,0.0,0.0
+ENSG00000162104,ADCY9,adenylate cyclase 9,0.2479,0.4078,0.0,0.0
+ENSG00000175354,PTPN2,protein tyrosine phosphatase non-receptor type 2,0.2477,0.4075,0.0,0.0
+ENSG00000183287,CCBE1,collagen and calcium binding EGF domains 1,0.2464,0.4053,0.0,0.0
+ENSG00000111961,SASH1,SAM and SH3 domain containing 1,0.2441,0.4015,0.0,0.0
+ENSG00000005020,SKAP2,src kinase associated phosphoprotein 2,0.244,0.4014,0.0,0.0
+ENSG00000171368,TPPP,tubulin polymerization promoting protein,0.2433,0.4001,0.0,0.0
+ENSG00000268480,NFILZ,NFIL3 like basic leucine zipper,0.2428,0.3995,0.0,0.0
+ENSG00000100605,ITPK1,inositol-tetrakisphosphate 1-kinase,0.2367,0.3893,0.0,0.0
+ENSG00000081870,IFT25,intraflagellar transport 25,0.2364,0.3888,0.0,0.0
+ENSG00000081985,IL12RB2,interleukin 12 receptor subunit beta 2,0.236,0.3882,0.0,0.0
+ENSG00000140543,DET1,DET1 partner of COP1 E3 ubiquitin ligase,0.2325,0.3824,0.0,0.0
+ENSG00000185100,ADSS1,adenylosuccinate synthase 1,0.2307,0.3795,0.0,0.0
+ENSG00000020633,RUNX3,RUNX family transcription factor 3,0.2303,0.3789,0.0,0.0
+ENSG00000179088,C12orf42,chromosome 12 open reading frame 42,0.2293,0.3772,0.0,0.0
+ENSG00000189079,ARID2,AT-rich interaction domain 2,0.2232,0.3671,0.0,0.0
+ENSG00000157873,TNFRSF14,TNF receptor superfamily member 14,0.2244,0.3663,0.0,0.0547
+ENSG00000124507,PACSIN1,protein kinase C and casein kinase substrate in neurons 1,0.2226,0.3661,0.0,0.0
+ENSG00000059377,TBXAS1,thromboxane A synthase 1,0.2197,0.3613,0.0,0.0
+ENSG00000136104,RNASEH2B,ribonuclease H2 subunit B,0.2194,0.3609,0.0,0.0
+ENSG00000119919,NKX2-3,NK2 homeobox 3,0.2132,0.3507,0.0,0.0
+ENSG00000131196,NFATC1,nuclear factor of activated T cells 1,0.2098,0.3451,0.0,0.0
+ENSG00000112715,VEGFA,vascular endothelial growth factor A,0.2157,0.3449,0.0,0.1976
+ENSG00000064393,HIPK2,homeodomain interacting protein kinase 2,0.2071,0.3407,0.0,0.0
+ENSG00000185973,TMLHE,"trimethyllysine hydroxylase, epsilon",0.2064,0.3396,0.0,0.0
+ENSG00000183137,CEP57L1,centrosomal protein 57 like 1,0.2004,0.3296,0.0,0.0
+ENSG00000171044,XKR6,XK related 6,0.1965,0.3233,0.0,0.0
+ENSG00000196748,CLPSL2,colipase like 2,0.1964,0.3231,0.0,0.0
+ENSG00000175806,MSRA,methionine sulfoxide reductase A,0.1964,0.3231,0.0,0.0
+ENSG00000182095,TNRC18,trinucleotide repeat containing 18,0.195,0.3207,0.0,0.0
+ENSG00000049245,VAMP3,vesicle associated membrane protein 3,0.1936,0.3184,0.0,0.0
+ENSG00000141376,BCAS3,BCAS3 microtubule associated cell migration factor,0.1923,0.3163,0.0,0.0
+ENSG00000146285,SCML4,Scm polycomb group protein like 4,0.1903,0.313,0.0,0.0
+ENSG00000162302,RPS6KA4,ribosomal protein S6 kinase A4,0.1894,0.3115,0.0,0.0
+ENSG00000168421,RHOH,ras homolog family member H,0.1891,0.3111,0.0,0.0
+ENSG00000158747,NBL1,"NBL1, DAN family BMP antagonist",0.1877,0.3088,0.0,0.0
+ENSG00000072818,ACAP1,"ArfGAP with coiled-coil, ankyrin repeat and PH domains 1",0.2344,0.3085,0.0,0.0
+ENSG00000181577,LINC03040,long independently transcribed non-coding RNA 3040,0.1871,0.3077,0.0,0.0
+ENSG00000080546,SESN1,sestrin 1,0.1867,0.3072,0.0,0.0
+ENSG00000115232,ITGA4,integrin subunit alpha 4,0.1826,0.3004,0.0,0.0
+ENSG00000162437,RAVER2,"ribonucleoprotein, PTB binding 2",0.1825,0.3002,0.0,0.0
+ENSG00000204084,INPP5B,inositol polyphosphate-5-phosphatase B,0.1824,0.3,0.0,0.0
+ENSG00000197361,FBXL22,F-box and leucine rich repeat protein 22,0.1821,0.2995,0.0,0.0
+ENSG00000153574,RPIA,ribose 5-phosphate isomerase A,0.1792,0.2948,0.0,0.0
+ENSG00000121068,TBX2,T-box transcription factor 2,0.1758,0.2891,0.0,0.0
+ENSG00000124766,SOX4,SRY-box transcription factor 4,0.1757,0.289,0.0,0.0
+ENSG00000110958,PTGES3,prostaglandin E synthase 3,0.1733,0.2851,0.0,0.0
+ENSG00000115461,IGFBP5,insulin like growth factor binding protein 5,0.1716,0.2822,0.0,0.0
+ENSG00000123901,GPR83,G protein-coupled receptor 83,0.1708,0.281,0.0,0.0
+ENSG00000173578,XCR1,X-C motif chemokine receptor 1,0.1696,0.279,0.0,0.0
+ENSG00000091490,SEL1L3,SEL1L family member 3,0.1684,0.277,0.0,0.0
+ENSG00000111540,RAB5B,"RAB5B, member RAS oncogene family",0.1689,0.2762,0.0,0.0304
+ENSG00000168385,SEPTIN2,septin 2,0.167,0.2747,0.0,0.0
+ENSG00000204006,C1orf185,chromosome 1 open reading frame 185,0.1646,0.2708,0.0,0.0
+ENSG00000151690,MFSD6,major facilitator superfamily domain containing 6,0.1644,0.2704,0.0,0.0
+ENSG00000171530,TBCA,tubulin folding cofactor A,0.1642,0.2701,0.0,0.0
+ENSG00000164253,WDR41,WD repeat domain 41,0.164,0.2697,0.0,0.0
+ENSG00000123411,IKZF4,IKAROS family zinc finger 4,0.1628,0.2677,0.0,0.0
+ENSG00000205542,TMSB4X,thymosin beta 4 X-linked,0.1633,0.2676,0.0,0.0182
+ENSG00000198286,CARD11,caspase recruitment domain family member 11,0.1619,0.2663,0.0,0.0
+ENSG00000118245,TNP1,transition protein 1,0.1611,0.265,0.0,0.0
+ENSG00000126456,IRF3,interferon regulatory factor 3,0.1601,0.2633,0.0,0.0
+ENSG00000146535,GNA12,G protein subunit alpha 12,0.1588,0.2611,0.0,0.0
+ENSG00000143727,ACP1,acid phosphatase 1,0.1547,0.2545,0.0,0.0
+ENSG00000181634,TNFSF15,TNF superfamily member 15,0.1506,0.2477,0.0,0.0
+ENSG00000081026,MAGI3,"membrane associated guanylate kinase, WW and PDZ domain containing 3",0.1503,0.2463,0.0,0.0182
+ENSG00000100078,PLA2G3,phospholipase A2 group III,0.1492,0.2454,0.0,0.0
+ENSG00000136936,XPA,"XPA, DNA damage recognition and repair factor",0.149,0.2451,0.0,0.0
+ENSG00000159618,ADGRG5,adhesion G protein-coupled receptor G5,0.1481,0.2436,0.0,0.0
+ENSG00000147138,GPR174,G protein-coupled receptor 174,0.1493,0.2425,0.0,0.0608
+ENSG00000178562,CD28,CD28 molecule,0.1497,0.2414,0.0,0.0963
+ENSG00000064932,SBNO2,strawberry notch homolog 2,0.1465,0.241,0.0,0.0
+ENSG00000181915,ADO,2-aminoethanethiol dioxygenase,0.1461,0.2403,0.0,0.0
+ENSG00000171862,PTEN,phosphatase and tensin homolog,0.1443,0.2361,0.0,0.0256
+ENSG00000260325,HSPB9,heat shock protein family B (small) member 9,0.1433,0.2356,0.0,0.0
+ENSG00000204842,ATXN2,ataxin 2,0.1436,0.2346,0.0,0.0334
+ENSG00000183431,SF3A3,splicing factor 3a subunit 3,0.1392,0.2289,0.0,0.0
+ENSG00000178538,CA8,carbonic anhydrase 8 (inactive),0.1384,0.2277,0.0,0.0
+ENSG00000064995,TAF11,TATA-box binding protein associated factor 11,0.1383,0.2274,0.0,0.0
+ENSG00000083312,TNPO1,transportin 1,0.1379,0.2268,0.0,0.0
+ENSG00000204140,CLPSL1,colipase like 1,0.135,0.2221,0.0,0.0
+ENSG00000129292,PHF20L1,PHD finger protein 20 like 1,0.1344,0.2211,0.0,0.0
+ENSG00000138138,ATAD1,ATPase family AAA domain containing 1,0.1343,0.2209,0.0,0.0
+ENSG00000197696,NMB,neuromedin B,0.1329,0.2186,0.0,0.0
+ENSG00000064999,ANKS1A,ankyrin repeat and sterile alpha motif domain containing 1A,0.1327,0.2182,0.0,0.0
+ENSG00000162897,FCAMR,Fc alpha and mu receptor,0.131,0.2154,0.0,0.0
+ENSG00000184647,PRSS55,serine protease 55,0.1308,0.2152,0.0,0.0
+ENSG00000104388,RAB2A,"RAB2A, member RAS oncogene family",0.1296,0.2132,0.0,0.0
+ENSG00000154269,ENPP3,ectonucleotide pyrophosphatase/phosphodiesterase 3,0.1271,0.2091,0.0,0.0
+ENSG00000133800,LYVE1,lymphatic vessel endothelial hyaluronan receptor 1,0.1269,0.2088,0.0,0.0
+ENSG00000108774,RAB5C,"RAB5C, member RAS oncogene family",0.1266,0.2083,0.0,0.0
+ENSG00000197728,RPS26,ribosomal protein S26,0.1266,0.2067,0.0,0.0304
+ENSG00000100629,CEP128,centrosomal protein 128,0.1256,0.2067,0.0,0.0
+ENSG00000163507,CIP2A,cellular inhibitor of PP2A,0.1217,0.2001,0.0,0.0
+ENSG00000122877,EGR2,early growth response 2,0.1183,0.1946,0.0,0.0
+ENSG00000089692,LAG3,lymphocyte activating 3,0.1164,0.1914,0.0,0.0
+ENSG00000105221,AKT2,AKT serine/threonine kinase 2,0.1164,0.1909,0.0,0.0122
+ENSG00000095383,TBC1D2,TBC1 domain family member 2,0.1147,0.1887,0.0,0.0
+ENSG00000072121,ZFYVE26,zinc finger FYVE-type containing 26,0.1129,0.1858,0.0,0.0
+ENSG00000172179,PRL,prolactin,0.1157,0.1855,0.0,0.0955
+ENSG00000141568,FOXK2,forkhead box K2,0.1125,0.1851,0.0,0.0
+ENSG00000148123,PLPPR1,phospholipid phosphatase related 1,0.1112,0.1828,0.0,0.0
+ENSG00000130518,IQCN,IQ motif containing N,0.1095,0.1801,0.0,0.0
+ENSG00000132475,H3-3B,H3.3 histone B,0.1077,0.1771,0.0,0.0
+ENSG00000186260,MRTFB,myocardin related transcription factor B,0.1069,0.1759,0.0,0.0
+ENSG00000183386,FHL3,four and a half LIM domains 3,0.1068,0.1757,0.0,0.0
+ENSG00000198553,KCNRG,potassium channel regulator,0.1067,0.1755,0.0,0.0
+ENSG00000250317,SMIM20,small integral membrane protein 20,0.1062,0.1746,0.0,0.0
+ENSG00000166716,ZNF592,zinc finger protein 592,0.1051,0.1728,0.0,0.0
+ENSG00000187268,FAM9C,family with sequence similarity 9 member C,0.1049,0.1725,0.0,0.0
+ENSG00000135736,CCDC102A,coiled-coil domain containing 102A,0.1037,0.1707,0.0,0.0
+ENSG00000115415,STAT1,signal transducer and activator of transcription 1,0.1049,0.17,0.0,0.0515
+ENSG00000113916,BCL6,BCL6 transcription repressor,0.1048,0.1691,0.0,0.0654
+ENSG00000074695,LMAN1,"lectin, mannose binding 1",0.1019,0.1676,0.0,0.0
+ENSG00000189362,NEMP2,nuclear envelope integral membrane protein 2,0.1013,0.1666,0.0,0.0
+ENSG00000131149,GSE1,Gse1 coiled-coil protein,0.1007,0.1657,0.0,0.0
+ENSG00000139531,SUOX,sulfite oxidase,0.101,0.1646,0.0,0.0304
+ENSG00000081237,PTPRC,protein tyrosine phosphatase receptor type C,0.1018,0.1635,0.0,0.078
+ENSG00000188786,MTF1,metal regulatory transcription factor 1,0.0966,0.1589,0.0,0.0
+ENSG00000081019,RSBN1,round spermatid basic protein 1,0.0975,0.1589,0.0,0.0304
+ENSG00000132846,ZBED3,zinc finger BED-type containing 3,0.0942,0.155,0.0,0.0
+ENSG00000137078,SIT1,signaling threshold regulating transmembrane adaptor 1,0.0924,0.152,0.0,0.0
+ENSG00000169508,GPR183,G protein-coupled receptor 183,0.0924,0.152,0.0,0.0
+ENSG00000197982,C1orf122,chromosome 1 open reading frame 122,0.0923,0.1519,0.0,0.0
+ENSG00000121481,RNF2,ring finger protein 2,0.0905,0.1489,0.0,0.0
+ENSG00000157152,SYN2,synapsin II,0.0901,0.1482,0.0,0.0
+ENSG00000288709,F8A2,coagulation factor VIII associated 2,0.0896,0.1474,0.0,0.0
+ENSG00000277858,H2AB2,H2A.B variant histone 2,0.0896,0.1474,0.0,0.0
+ENSG00000184384,MAML2,mastermind like transcriptional coactivator 2,0.0896,0.1456,0.0,0.0365
+ENSG00000069849,ATP1B3,ATPase Na+/K+ transporting subunit beta 3,0.087,0.1432,0.0,0.0
+ENSG00000115970,THADA,THADA armadillo repeat containing,0.0869,0.143,0.0,0.0
+ENSG00000142606,MMEL1,membrane metalloendopeptidase like 1,0.086,0.1415,0.0,0.0
+ENSG00000154721,JAM2,junctional adhesion molecule 2,0.0857,0.141,0.0,0.0
+ENSG00000182333,LIPF,"lipase F, gastric type",0.084,0.1382,0.0,0.0
+ENSG00000184995,IFNE,interferon epsilon,0.0836,0.1376,0.0,0.0
+ENSG00000184719,RNLS,"renalase, FAD dependent amine oxidase",0.0834,0.1372,0.0,0.0
+ENSG00000206077,ZDHHC11B,zDHHC palmitoyltransferase 11B (putative),0.0823,0.1354,0.0,0.0
+ENSG00000116977,LGALS8,galectin 8,0.0816,0.1343,0.0,0.0
+ENSG00000103657,HERC1,HECT and RLD domain containing E3 ubiquitin protein ligase family member 1,0.0814,0.1338,0.0,0.0
+ENSG00000170323,FABP4,fatty acid binding protein 4,0.0816,0.1333,0.0,0.0182
+ENSG00000136573,BLK,"BLK proto-oncogene, Src family tyrosine kinase",0.0807,0.1308,0.0,0.0365
+ENSG00000155868,MED7,mediator complex subunit 7,0.0794,0.1306,0.0,0.0
+ENSG00000180658,OR2A4,olfactory receptor family 2 subfamily A member 4,0.0775,0.1274,0.0,0.0
+ENSG00000152601,MBNL1,muscleblind like splicing regulator 1,0.0774,0.1273,0.0,0.0
+ENSG00000179833,SERTAD2,SERTA domain containing 2,0.0773,0.1272,0.0,0.0
+ENSG00000027869,SH2D2A,SH2 domain containing 2A,0.0755,0.1242,0.0,0.0
+ENSG00000164733,CTSB,cathepsin B,0.074,0.1218,0.0,0.0
+ENSG00000186487,MYT1L,myelin transcription factor 1 like,0.0735,0.1209,0.0,0.0
+ENSG00000040487,SLC66A1,solute carrier family 66 member 1,0.0728,0.1198,0.0,0.0
+ENSG00000106789,CORO2A,coronin 2A,0.0723,0.119,0.0,0.0
+ENSG00000102738,MRPS31,mitochondrial ribosomal protein S31,0.0718,0.1181,0.0,0.0
+ENSG00000183463,URAD,ureidoimidazoline (2-oxo-4-hydroxy-4-carboxy-5-) decarboxylase,0.0708,0.1165,0.0,0.0
+ENSG00000110315,RNF141,ring finger protein 141,0.0703,0.1157,0.0,0.0
+ENSG00000198324,PHETA1,PH domain containing endocytic trafficking adaptor 1,0.0697,0.1146,0.0,0.0
+ENSG00000167468,GPX4,glutathione peroxidase 4,0.0691,0.1137,0.0,0.0
+ENSG00000067533,RRP15,ribosomal RNA processing 15 homolog,0.0691,0.1136,0.0,0.0
+ENSG00000196427,NBPF4,NBPF member 4,0.0665,0.1094,0.0,0.0
+ENSG00000135976,ANKRD36,ankyrin repeat domain 36,0.0663,0.109,0.0,0.0
+ENSG00000087053,MTMR2,myotubularin related protein 2,0.0659,0.1084,0.0,0.0
+ENSG00000140612,SEC11A,"SEC11 homolog A, signal peptidase complex subunit",0.0656,0.108,0.0,0.0
+ENSG00000113263,ITK,IL2 inducible T cell kinase,0.0656,0.1078,0.0,0.0
+ENSG00000253958,CLDN23,claudin 23,0.0655,0.1078,0.0,0.0
+ENSG00000135077,HAVCR2,hepatitis A virus cellular receptor 2,0.0654,0.107,0.0,0.0122
+ENSG00000116668,SWT1,SWT1 RNA endoribonuclease homolog,0.0635,0.1044,0.0,0.0
+ENSG00000162631,NTNG1,netrin G1,0.0632,0.1039,0.0,0.0
+ENSG00000131050,BPIFA2,BPI fold containing family A member 2,0.0631,0.1037,0.0,0.0
+ENSG00000239900,ADSL,adenylosuccinate lyase,0.0628,0.1033,0.0,0.0
+ENSG00000138311,ZNF365,zinc finger protein 365,0.0627,0.1032,0.0,0.0
+ENSG00000116212,LRRC42,leucine rich repeat containing 42,0.0623,0.1025,0.0,0.0
+ENSG00000100330,MTMR3,myotubularin related protein 3,0.0627,0.1017,0.0,0.0304
+ENSG00000019505,SYT13,synaptotagmin 13,0.0607,0.0999,0.0,0.0
+ENSG00000065989,PDE4A,phosphodiesterase 4A,0.0607,0.0998,0.0,0.0
+ENSG00000253649,PRSS51,serine protease 51,0.0601,0.0988,0.0,0.0
+ENSG00000123178,SPRYD7,SPRY domain containing 7,0.0595,0.0979,0.0,0.0
+ENSG00000076108,BAZ2A,bromodomain adjacent to zinc finger domain 2A,0.0589,0.0969,0.0,0.0
+ENSG00000149196,HIKESHI,heat shock protein nuclear import factor hikeshi,0.0585,0.0963,0.0,0.0
+ENSG00000157150,TIMP4,TIMP metallopeptidase inhibitor 4,0.0578,0.0952,0.0,0.0
+ENSG00000123080,CDKN2C,cyclin dependent kinase inhibitor 2C,0.0573,0.0942,0.0,0.0
+ENSG00000073605,GSDMB,gasdermin B,0.0567,0.0932,0.0,0.0
+ENSG00000204977,TRIM13,tripartite motif containing 13,0.0563,0.0926,0.0,0.0
+ENSG00000130522,JUND,"JunD proto-oncogene, AP-1 transcription factor subunit",0.056,0.0921,0.0,0.0
+ENSG00000152518,ZFP36L2,ZFP36 like 2 zinc finger CCCH-type,0.0559,0.092,0.0,0.0
+ENSG00000164687,FABP5,fatty acid binding protein 5,0.0558,0.0918,0.0,0.0
+ENSG00000069493,CLEC2D,C-type lectin domain family 2 member D,0.0557,0.0916,0.0,0.0
+ENSG00000177082,WDR73,WD repeat domain 73,0.0554,0.0912,0.0,0.0
+ENSG00000118094,TREH,trehalase,0.0541,0.089,0.0,0.0
+ENSG00000058799,YIPF1,Yip1 domain family member 1,0.0538,0.0884,0.0,0.0
+ENSG00000184990,SIVA1,SIVA1 apoptosis inducing factor,0.0532,0.0875,0.0,0.0
+ENSG00000005339,CREBBP,CREB binding lysine acetyltransferase ,0.0524,0.0861,0.0,0.0
+ENSG00000198682,PAPSS2,3'-phosphoadenosine 5'-phosphosulfate synthase 2,0.0523,0.0861,0.0,0.0
+ENSG00000163394,CCKAR,cholecystokinin A receptor,0.0515,0.0848,0.0,0.0
+ENSG00000158748,HTR6,5-hydroxytryptamine receptor 6,0.0515,0.0847,0.0,0.0
+ENSG00000118412,CASP8AP2,caspase 8 associated protein 2,0.0503,0.0827,0.0,0.0
+ENSG00000178163,ZNF518B,zinc finger protein 518B,0.0502,0.0826,0.0,0.0
+ENSG00000157005,SST,somatostatin,0.0508,0.0812,0.0,0.0456
+ENSG00000130812,ANGPTL6,angiopoietin like 6,0.0493,0.081,0.0,0.0
+ENSG00000020922,MRE11,MRE11 double strand break repair nuclease,0.0484,0.0796,0.0,0.0
+ENSG00000198471,RTP2,receptor transporter protein 2,0.0483,0.0794,0.0,0.0
+ENSG00000196371,FUT4,fucosyltransferase 4,0.0482,0.0793,0.0,0.0
+ENSG00000138443,ABI2,abl interactor 2,0.0477,0.0785,0.0,0.0
+ENSG00000189292,ALKAL2,ALK and LTK ligand 2,0.0476,0.0782,0.0,0.0
+ENSG00000143184,XCL1,X-C motif chemokine ligand 1,0.0474,0.078,0.0,0.0
+ENSG00000114279,FGF12,fibroblast growth factor 12,0.0473,0.0778,0.0,0.0
+ENSG00000100321,SYNGR1,synaptogyrin 1,0.0472,0.0776,0.0,0.0
+ENSG00000151418,ATP6V1G3,ATPase H+ transporting V1 subunit G3,0.0471,0.0774,0.0,0.0
+ENSG00000213066,CEP43,centrosomal protein 43,0.0468,0.0769,0.0,0.0
+ENSG00000152520,PAN3,poly(A) specific ribonuclease subunit PAN3,0.0466,0.0767,0.0,0.0
+ENSG00000160584,SIK3,SIK family kinase 3,0.0455,0.0748,0.0,0.0
+ENSG00000182795,C1orf116,chromosome 1 open reading frame 116,0.0451,0.0742,0.0,0.0
+ENSG00000196449,YRDC,yrdC N6-threonylcarbamoyltransferase domain containing,0.045,0.074,0.0,0.0
+ENSG00000144451,SPAG16,sperm associated antigen 16,0.045,0.074,0.0,0.0
+ENSG00000100359,SGSM3,small G protein signaling modulator 3,0.0448,0.0737,0.0,0.0
+ENSG00000154719,MRPL39,mitochondrial ribosomal protein L39,0.0437,0.0719,0.0,0.0
+ENSG00000170242,USP47,ubiquitin specific peptidase 47,0.0437,0.0719,0.0,0.0
+ENSG00000149218,ENDOD1,endonuclease domain containing 1,0.0437,0.0719,0.0,0.0
+ENSG00000132842,AP3B1,adaptor related protein complex 3 subunit beta 1,0.0435,0.0716,0.0,0.0
+ENSG00000168876,ANKRD49,ankyrin repeat domain 49,0.0434,0.0713,0.0,0.0
+ENSG00000164638,SLC29A4,solute carrier family 29 member 4,0.0432,0.0711,0.0,0.0
+ENSG00000108479,GALK1,galactokinase 1,0.0422,0.0695,0.0,0.0
+ENSG00000173264,GPR137,G protein-coupled receptor 137,0.0416,0.0684,0.0,0.0
+ENSG00000256762,STH,saitohin,0.0414,0.0682,0.0,0.0
+ENSG00000035115,SH3YL1,SH3 and SYLF domain containing 1,0.0412,0.0677,0.0,0.0
+ENSG00000254093,PINX1,PIN2 (TERF1) interacting telomerase inhibitor 1,0.041,0.0675,0.0,0.0
+ENSG00000157870,PRXL2B,peroxiredoxin like 2B,0.0409,0.0673,0.0,0.0
+ENSG00000141738,GRB7,growth factor receptor bound protein 7,0.0405,0.0667,0.0,0.0
+ENSG00000149591,TAGLN,transgelin,0.0398,0.0654,0.0,0.0
+ENSG00000105991,HOXA1,homeobox A1,0.0395,0.065,0.0,0.0
+ENSG00000050165,DKK3,dickkopf Wnt signaling pathway inhibitor 3,0.0395,0.065,0.0,0.0
+ENSG00000130363,RSPH3,radial spoke head 3,0.0383,0.063,0.0,0.0
+ENSG00000100211,CBY1,"chibby 1, beta catenin antagonist",0.0381,0.0626,0.0,0.0
+ENSG00000135940,COX5B,cytochrome c oxidase subunit 5B,0.0374,0.0616,0.0,0.0
+ENSG00000110955,ATP5F1B,ATP synthase F1 subunit beta,0.0374,0.0616,0.0,0.0
+ENSG00000132170,PPARG,peroxisome proliferator activated receptor gamma,0.0397,0.0614,0.0,0.0788
+ENSG00000085491,SLC25A24,solute carrier family 25 member 24,0.0369,0.0607,0.0,0.0
+ENSG00000186190,BPIFB3,BPI fold containing family B member 3,0.0369,0.0607,0.0,0.0
+ENSG00000178175,ZNF366,zinc finger protein 366,0.0367,0.0604,0.0,0.0
+ENSG00000147588,PMP2,peripheral myelin protein 2,0.0365,0.0601,0.0,0.0
+ENSG00000155961,RAB39B,"RAB39B, member RAS oncogene family",0.0365,0.06,0.0,0.0
+ENSG00000128342,LIF,LIF interleukin 6 family cytokine,0.0369,0.0597,0.0,0.0182
+ENSG00000120088,CRHR1,corticotropin releasing hormone receptor 1,0.0362,0.0595,0.0,0.0
+ENSG00000099985,OSM,oncostatin M,0.0356,0.0586,0.0,0.0
+ENSG00000134882,UBAC2,UBA domain containing 2,0.0353,0.058,0.0,0.0
+ENSG00000170035,UBE2E3,ubiquitin conjugating enzyme E2 E3,0.0351,0.0577,0.0,0.0
+ENSG00000138942,RNF185,ring finger protein 185,0.0349,0.0574,0.0,0.0
+ENSG00000108773,KAT2A,lysine acetyltransferase 2A,0.0349,0.0574,0.0,0.0
+ENSG00000254636,ARMS2,age-related maculopathy susceptibility 2,0.0348,0.0573,0.0,0.0
+ENSG00000145626,UGT3A1,UDP glycosyltransferase family 3 member A1,0.0347,0.0572,0.0,0.0
+ENSG00000144791,LIMD1,LIM domain containing 1,0.0342,0.0562,0.0,0.0
+ENSG00000077238,IL4R,interleukin 4 receptor,0.0336,0.0552,0.0,0.0
+ENSG00000142208,AKT1,AKT serine/threonine kinase 1,0.0363,0.0552,0.0,0.0889
+ENSG00000163820,FYCO1,FYVE and coiled-coil domain autophagy adaptor 1,0.0334,0.055,0.0,0.0
+ENSG00000236761,CTAGE9,CTAGE family member 9,0.0333,0.0547,0.0,0.0
+ENSG00000106004,HOXA5,homeobox A5,0.033,0.0543,0.0,0.0
+ENSG00000196290,NIF3L1,NGG1 interacting factor 3 like 1,0.033,0.0542,0.0,0.0
+ENSG00000133106,EPSTI1,epithelial stromal interaction 1,0.0328,0.054,0.0,0.0
+ENSG00000293488,CLECL1,C-type lectin like 1 ,0.0325,0.0535,0.0,0.0
+ENSG00000125245,GPR18,G protein-coupled receptor 18,0.0324,0.0534,0.0,0.0
+ENSG00000160613,PCSK7,proprotein convertase subtilisin/kexin type 7,0.0324,0.0533,0.0,0.0
+ENSG00000118689,FOXO3,forkhead box O3,0.0357,0.0531,0.0,0.1125
+ENSG00000139517,LNX2,ligand of numb-protein X 2,0.0319,0.0525,0.0,0.0
+ENSG00000071205,ARHGAP10,Rho GTPase activating protein 10,0.0315,0.0518,0.0,0.0
+ENSG00000205186,FABP9,fatty acid binding protein 9,0.031,0.051,0.0,0.0
+ENSG00000206052,DOK6,docking protein 6,0.031,0.0509,0.0,0.0
+ENSG00000257057,C11orf97,chromosome 11 open reading frame 97,0.0308,0.0507,0.0,0.0
+ENSG00000082996,RNF13,ring finger protein 13,0.0307,0.0505,0.0,0.0
+ENSG00000197919,IFNA1,interferon alpha 1,0.0324,0.0492,0.0,0.0826
+ENSG00000167257,RNF214,ring finger protein 214,0.0299,0.0491,0.0,0.0
+ENSG00000135482,ZC3H10,zinc finger CCCH-type containing 10,0.0298,0.0491,0.0,0.0
+ENSG00000173064,HECTD4,HECT domain E3 ubiquitin protein ligase 4,0.0306,0.0488,0.0,0.0304
+ENSG00000136352,NKX2-1,NK2 homeobox 1,0.0634,0.0487,0.0,0.0608
+ENSG00000110367,DDX6,DEAD-box helicase 6,0.0296,0.0487,0.0,0.0
+ENSG00000140968,IRF8,interferon regulatory factor 8,0.0294,0.0475,0.0,0.0182
+ENSG00000003402,CFLAR,CASP8 and FADD like apoptosis regulator,0.0286,0.047,0.0,0.0
+ENSG00000102962,CCL22,C-C motif chemokine ligand 22,0.0286,0.047,0.0,0.0
+ENSG00000213585,VDAC1,voltage dependent anion channel 1,0.0285,0.047,0.0,0.0
+ENSG00000113249,HAVCR1,hepatitis A virus cellular receptor 1,0.0282,0.0465,0.0,0.0
+ENSG00000229117,RPL41,ribosomal protein L41,0.0279,0.0459,0.0,0.0
+ENSG00000148572,NRBF2,nuclear receptor binding factor 2,0.0279,0.0458,0.0,0.0
+ENSG00000157765,SLC34A2,solute carrier family 34 member 2,0.0276,0.0454,0.0,0.0
+ENSG00000188452,CERKL,CERK like autophagy regulator,0.0276,0.0453,0.0,0.0
+ENSG00000168092,PAFAH1B2,platelet activating factor acetylhydrolase 1b catalytic subunit 2,0.0275,0.0452,0.0,0.0
+ENSG00000115694,STK25,serine/threonine kinase 25,0.0274,0.0451,0.0,0.0
+ENSG00000124614,RPS10,ribosomal protein S10,0.0274,0.045,0.0,0.0
+ENSG00000100325,ASCC2,activating signal cointegrator 1 complex subunit 2,0.0282,0.0448,0.0,0.0304
+ENSG00000013441,CLK1,CDC like kinase 1,0.0267,0.044,0.0,0.0
+ENSG00000135253,KCP,kielin cysteine rich BMP regulator,0.0266,0.0438,0.0,0.0
+ENSG00000023516,AKAP11,A-kinase anchoring protein 11,0.0264,0.0435,0.0,0.0
+ENSG00000145850,TIMD4,T cell immunoglobulin and mucin domain containing 4,0.0263,0.0433,0.0,0.0
+ENSG00000165071,TMEM71,transmembrane protein 71,0.0262,0.0431,0.0,0.0
+ENSG00000105355,PLIN3,perilipin 3,0.0262,0.043,0.0,0.0
+ENSG00000185522,LMNTD2,lamin tail domain containing 2,0.0261,0.0429,0.0,0.0
+ENSG00000140455,USP3,ubiquitin specific peptidase 3,0.026,0.0428,0.0,0.0
+ENSG00000133805,AMPD3,adenosine monophosphate deaminase 3,0.0259,0.0426,0.0,0.0
+ENSG00000230601,TEX48,testis expressed 48,0.0259,0.0425,0.0,0.0
+ENSG00000100916,BRMS1L,BRMS1 like transcriptional repressor,0.0258,0.0425,0.0,0.0
+ENSG00000121486,TRMT1L,tRNA methyltransferase 1L,0.0258,0.0424,0.0,0.0
+ENSG00000162992,NEUROD1,neuronal differentiation 1,0.0257,0.0423,0.0,0.0
+ENSG00000166569,CPLX4,complexin 4,0.0257,0.0422,0.0,0.0
+ENSG00000162604,TM2D1,TM2 domain containing 1,0.0253,0.0416,0.0,0.0
+ENSG00000141965,FEM1A,fem-1 homolog A,0.0253,0.0416,0.0,0.0
+ENSG00000126453,BCL2L12,BCL2 like 12,0.0253,0.0416,0.0,0.0
+ENSG00000197753,LHFPL5,LHFPL tetraspan subfamily member 5,0.0251,0.0413,0.0,0.0
+ENSG00000115677,HDLBP,high density lipoprotein binding protein,0.025,0.0411,0.0,0.0
+ENSG00000165556,CDX2,caudal type homeobox 2,0.025,0.0411,0.0,0.0
+ENSG00000197272,IL27,interleukin 27,0.0256,0.041,0.0,0.0228
+ENSG00000157343,ARMC12,armadillo repeat containing 12,0.0249,0.041,0.0,0.0
+ENSG00000185347,TEDC1,tubulin epsilon and delta complex 1,0.0249,0.0409,0.0,0.0
+ENSG00000154319,FAM167A,family with sequence similarity 167 member A,0.0249,0.0409,0.0,0.0
+ENSG00000184374,COLEC10,collectin subfamily member 10,0.0248,0.0407,0.0,0.0
+ENSG00000164168,TMEM184C,transmembrane protein 184C,0.0247,0.0406,0.0,0.0
+ENSG00000135341,MAP3K7,mitogen-activated protein kinase kinase kinase 7,0.0247,0.0406,0.0,0.0
+ENSG00000139218,SCAF11,SR-related CTD associated factor 11,0.0246,0.0404,0.0,0.0
+ENSG00000113583,C5orf15,chromosome 5 open reading frame 15,0.0245,0.0403,0.0,0.0
+ENSG00000120690,ELF1,E74 like ETS transcription factor 1,0.0243,0.04,0.0,0.0
+ENSG00000152527,PLEKHH2,"pleckstrin homology, MyTH4 and FERM domain containing H2",0.0243,0.0399,0.0,0.0
+ENSG00000204021,LIPK,lipase family member K,0.0242,0.0398,0.0,0.0
+ENSG00000139613,SMARCC2,SWI/SNF related BAF chromatin remodeling complex subunit C2,0.024,0.0394,0.0,0.0
+ENSG00000116030,SUMO1,small ubiquitin like modifier 1,0.024,0.0394,0.0,0.0
+ENSG00000174775,HRAS,"HRas proto-oncogene, GTPase",0.0243,0.0362,0.0,0.076

@@ -1,0 +1,7 @@
+drug,pso_total,hcp_total,hcp_hypo_per10k,Hypothyroidism_n,Hypothyroidism_per10k,Hyperthyroidism_n,Hyperthyroidism_per10k,Hypertension_NC_n,Hypertension_NC_per10k,Diabetes_NC_n,Diabetes_NC_per10k,Osteoarth_NC_n,Osteoarth_NC_per10k
+APREMILAST,66973,49507,2.4,15,2.2,9,1.3,264,39.4,171,25.5,58,8.7
+METHOTREXATE,13907,8263,13.3,21,15.1,2,1.4,320,230.1,244,175.5,142,102.1
+ADALIMUMAB,67678,18788,16.5,83,12.3,25,3.7,807,119.2,681,100.6,660,97.5
+SECUKINUMAB,0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+USTEKINUMAB,23950,15170,12.5,25,10.4,14,5.8,259,108.1,228,95.2,82,34.2
+DEUCRAVACITINIB,1,1,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
