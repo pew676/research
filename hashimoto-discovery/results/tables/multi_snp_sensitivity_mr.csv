@@ -1,0 +1,13 @@
+gene,r2_thresh,method,k_snps,mean_F,OR,CI_95,p_val,extra
+NR3C2,0.1,IVW (MRE),3,116.6,0.802,[0.780-0.825],2.00e-54,Q=0.96 (p=6.19e-01)
+NR3C2,0.1,Weighted Median,3,116.6,0.803,[0.780-0.827],5.43e-50,Robust up to 50% invalid IVs
+NR3C2,0.1,MR-Egger,3,116.6,0.821,[0.772-0.873],1.01e-01,Egger intercept=-0.0103 (p=5.63e-01)
+NR3C2,0.01,IVW (MRE),3,116.6,0.802,[0.780-0.825],2.00e-54,Q=0.96 (p=6.19e-01)
+NR3C2,0.01,Weighted Median,3,116.6,0.803,[0.780-0.827],5.43e-50,Robust up to 50% invalid IVs
+NR3C2,0.01,MR-Egger,3,116.6,0.821,[0.772-0.873],1.01e-01,Egger intercept=-0.0103 (p=5.63e-01)
+PDE8B,0.1,IVW (MRE),5,89.1,1.214,[1.076-1.371],1.70e-03,Q=134.84 (p=3.60e-28)
+PDE8B,0.1,Weighted Median,5,89.1,1.277,[1.244-1.311],8.49e-76,Robust up to 50% invalid IVs
+PDE8B,0.1,MR-Egger,5,89.1,1.393,[0.944-2.058],1.94e-01,Egger intercept=-0.0601 (p=5.17e-01)
+PDE8B,0.01,IVW (MRE),5,89.1,1.214,[1.076-1.371],1.70e-03,Q=134.84 (p=3.60e-28)
+PDE8B,0.01,Weighted Median,5,89.1,1.277,[1.244-1.311],8.49e-76,Robust up to 50% invalid IVs
+PDE8B,0.01,MR-Egger,5,89.1,1.393,[0.944-2.058],1.94e-01,Egger intercept=-0.0601 (p=5.17e-01)
