@@ -1,0 +1,139 @@
+=== PART 1: GTEx v8 BULK THYROID MEDIAN TPM ===
+   gene          gencodeId  Thyroid_TPM  Kidney_Cortex_TPM  Whole_Blood_TPM
+  NR3C2 ENSG00000151623.14        19.31               5.37             0.36
+HSD11B2  ENSG00000176387.6        22.90             284.08             0.09
+HSD11B1  ENSG00000117594.9         7.24               2.00             0.16
+  S1PR4  ENSG00000125910.5         4.83               1.10           252.82
+  S1PR1  ENSG00000170989.8        73.60              12.27            13.52
+   PAX8 ENSG00000125618.16      1192.66             170.04             0.38
+     TG ENSG00000042832.11      7302.16               0.80             0.83
+    TPO ENSG00000115705.20      1180.00               0.05             0.07
+  PDE8B ENSG00000113231.13       110.53               2.52             0.17
+
+=== PART 2: PREPARING GSE138198 & GSE29315 FOR FULL-ARRAY R limma ===
+
+[GSE138198] Platform=GPL6244 | Samples=36 | Probes=33297
+                       title geo_accession                                   source_name_ch1                char_0                                                                                                                                                                                     char_1 group
+         HT sample HT-1R-THY    GSM4101749                                      HT histology             gender: F sample type: Hashimoto's thyroiditis (HT), papillary thyroid carcinoma (PTC) with HT in background, PTC without HT in background, micro PTC (mPTC), and three normal thyroid samples (TN).    HT
+         HT sample HT-2R-THY    GSM4101750                                      HT histology             gender: F sample type: Hashimoto's thyroiditis (HT), papillary thyroid carcinoma (PTC) with HT in background, PTC without HT in background, micro PTC (mPTC), and three normal thyroid samples (TN).    HT
+         HT sample HT-3R-THY    GSM4101751                                      HT histology             gender: F sample type: Hashimoto's thyroiditis (HT), papillary thyroid carcinoma (PTC) with HT in background, PTC without HT in background, micro PTC (mPTC), and three normal thyroid samples (TN).    HT
+         HT sample HT-4R-THY    GSM4101752                                      HT histology             gender: F sample type: Hashimoto's thyroiditis (HT), papillary thyroid carcinoma (PTC) with HT in background, PTC without HT in background, micro PTC (mPTC), and three normal thyroid samples (TN).    HT
+         HT sample HT-5R-THY    GSM4101753                                      HT histology             gender: F sample type: Hashimoto's thyroiditis (HT), papillary thyroid carcinoma (PTC) with HT in background, PTC without HT in background, micro PTC (mPTC), and three normal thyroid samples (TN).    HT
+         HT sample HT-6R-THY    GSM4101754                                      HT histology             gender: F sample type: Hashimoto's thyroiditis (HT), papillary thyroid carcinoma (PTC) with HT in background, PTC without HT in background, micro PTC (mPTC), and three normal thyroid samples (TN).    HT
+         HT sample HT-7R-THY    GSM4101755                                      HT histology             gender: F sample type: Hashimoto's thyroiditis (HT), papillary thyroid carcinoma (PTC) with HT in background, PTC without HT in background, micro PTC (mPTC), and three normal thyroid samples (TN).    HT
+         HT sample HT-8R-THY    GSM4101756                                      HT histology             gender: F sample type: Hashimoto's thyroiditis (HT), papillary thyroid carcinoma (PTC) with HT in background, PTC without HT in background, micro PTC (mPTC), and three normal thyroid samples (TN).    HT
+         HT sample HT-9R-THY    GSM4101757                                      HT histology             gender: F sample type: Hashimoto's thyroiditis (HT), papillary thyroid carcinoma (PTC) with HT in background, PTC without HT in background, micro PTC (mPTC), and three normal thyroid samples (TN).    HT
+        HT sample HT-10R-THY    GSM4101758                                      HT histology             gender: F sample type: Hashimoto's thyroiditis (HT), papillary thyroid carcinoma (PTC) with HT in background, PTC without HT in background, micro PTC (mPTC), and three normal thyroid samples (TN).    HT
+        HT sample HT-11R-THY    GSM4101759                                      HT histology             gender: F sample type: Hashimoto's thyroiditis (HT), papillary thyroid carcinoma (PTC) with HT in background, PTC without HT in background, micro PTC (mPTC), and three normal thyroid samples (TN).    HT
+        HT sample HT-12R-THY    GSM4101760                                      HT histology             gender: F sample type: Hashimoto's thyroiditis (HT), papillary thyroid carcinoma (PTC) with HT in background, PTC without HT in background, micro PTC (mPTC), and three normal thyroid samples (TN).    HT
+        HT sample HT-13R-THY    GSM4101761                                      HT histology             gender: M sample type: Hashimoto's thyroiditis (HT), papillary thyroid carcinoma (PTC) with HT in background, PTC without HT in background, micro PTC (mPTC), and three normal thyroid samples (TN).    HT
+ PTC sample PTC w/ HT-1R-THY    GSM4101762     PTC histology (stage I) with HT in background             gender: F                                                                                                                       sample type: papillary thyroid carcinoma (PTC) with HT in background Other
+ PTC sample PTC w/ HT-2R-THY    GSM4101763     PTC histology (stage I) with HT in background             gender: M                                                                                                                       sample type: papillary thyroid carcinoma (PTC) with HT in background Other
+ PTC sample PTC w/ HT-3R-THY    GSM4101764     PTC histology (stage I) with HT in background             gender: F                                                                                                                       sample type: papillary thyroid carcinoma (PTC) with HT in background Other
+ PTC sample PTC w/ HT-4R-THY    GSM4101765     PTC histology (stage I) with HT in background             gender: F                                                                                                                       sample type: papillary thyroid carcinoma (PTC) with HT in background Other
+ PTC sample PTC w/ HT-5R-THY    GSM4101766     PTC histology (stage I) with HT in background             gender: M                                                                                                                       sample type: papillary thyroid carcinoma (PTC) with HT in background Other
+ PTC sample PTC w/ HT-6R-THY    GSM4101767     PTC histology (stage I) with HT in background             gender: F                                                                                                                       sample type: papillary thyroid carcinoma (PTC) with HT in background Other
+ PTC sample PTC w/ HT-7R-THY    GSM4101768     PTC histology (stage I) with HT in background             gender: F                                                                                                                       sample type: papillary thyroid carcinoma (PTC) with HT in background Other
+ PTC sample PTC w/ HT-8R-THY    GSM4101769     PTC histology (stage I) with HT in background             gender: F                                                                                                                       sample type: papillary thyroid carcinoma (PTC) with HT in background Other
+PTC sample PTC w/o HT-1R-THY    GSM4101770  PTC histology (stage I) without HT in background             gender: M                                                                                                                                                  sample type: PTC without HT in background Other
+PTC sample PTC w/o HT-2R-THY    GSM4101771  PTC histology (stage I) without HT in background             gender: F                                                                                                                                                  sample type: PTC without HT in background Other
+PTC sample PTC w/o HT-3R-THY    GSM4101772  PTC histology (stage I) without HT in background             gender: F                                                                                                                                                  sample type: PTC without HT in background Other
+PTC sample PTC w/o HT-4R-THY    GSM4101773  PTC histology (stage I) without HT in background             gender: F                                                                                                                                                  sample type: PTC without HT in background Other
+PTC sample PTC w/o HT-5R-THY    GSM4101774 PTC histology (stage II) without HT in background             gender: M                                                                                                                                                  sample type: PTC without HT in background Other
+PTC sample PTC w/o HT-6R-THY    GSM4101775  PTC histology (stage I) without HT in background             gender: M                                                                                                                                                  sample type: PTC without HT in background Other
+     mPTC sample mPTC-1R-THY    GSM4101776                          mPTC histology (stage I)             gender: F                                                                                                                                                              sample type: micro PTC (mPTC) Other
+     mPTC sample mPTC-2R-THY    GSM4101777                          mPTC histology (stage I)             gender: F                                                                                                                                                              sample type: micro PTC (mPTC) Other
+     mPTC sample mPTC-3R-THY    GSM4101778                          mPTC histology (stage I)             gender: F                                                                                                                                                              sample type: micro PTC (mPTC) Other
+     mPTC sample mPTC-4R-THY    GSM4101779                          mPTC histology (stage I)             gender: M                                                                                                                                                              sample type: micro PTC (mPTC) Other
+     mPTC sample mPTC-5R-THY    GSM4101780                          mPTC histology (stage I)             gender: F                                                                                                                                                              sample type: micro PTC (mPTC) Other
+     mPTC sample mPTC-6R-THY    GSM4101781                          mPTC histology (stage I)             gender: F                                                                                                                                                              sample type: micro PTC (mPTC) Other
+                 TN sample 1    GSM4101782                         Thyroid, normal histology gender: not available                                                                                                                                                   sample type: normal thyroid samples (TN)  Ctrl
+                 TN sample 2    GSM4101783                         Thyroid, normal histology gender: not available                                                                                                                                                   sample type: normal thyroid samples (TN)  Ctrl
+                 TN sample 3    GSM4101784                         Thyroid, normal histology gender: not available                                                                                                                                                   sample type: normal thyroid samples (TN)  Ctrl
+
+[GSE29315] Platform=GPL8300 | Samples=71 | Probes=12625
+     title geo_accession source_name_ch1                                                                  char_0 group
+     FA001     GSM724450           tumor                                clinical description: follicular adenoma Other
+     FA002     GSM724451           tumor                                clinical description: follicular adenoma Other
+     FA003     GSM724452           tumor                                clinical description: follicular adenoma Other
+     FA004     GSM724453           tumor                                clinical description: follicular adenoma Other
+     FA005     GSM724454           tumor                                clinical description: follicular adenoma Other
+     FA006     GSM724455           tumor                                clinical description: follicular adenoma Other
+     FA007     GSM724456           tumor                                clinical description: follicular adenoma Other
+     FA008     GSM724457           tumor                                clinical description: follicular adenoma Other
+     FA009     GSM724458           tumor                                clinical description: follicular adenoma Other
+     FA010     GSM724459           tumor                                clinical description: follicular adenoma Other
+     FA011     GSM724460           tumor                                clinical description: follicular adenoma Other
+     FA012     GSM724461           tumor                                clinical description: follicular adenoma Other
+     FA013     GSM724462           tumor                                clinical description: follicular adenoma Other
+     FA014     GSM724463           tumor                                clinical description: follicular adenoma Other
+     FA015     GSM724464           tumor                                clinical description: follicular adenoma Other
+     FA016     GSM724465           tumor                                clinical description: follicular adenoma Other
+     FA017     GSM724466           tumor                                clinical description: follicular adenoma Other
+    FTC001     GSM724467           tumor                      clinical description: follicular thyroid carcinoma Other
+    FTC002     GSM724468           tumor                      clinical description: follicular thyroid carcinoma Other
+    FTC003     GSM724469           tumor                      clinical description: follicular thyroid carcinoma Other
+    FTC004     GSM724470           tumor                      clinical description: follicular thyroid carcinoma Other
+    FTC005     GSM724471           tumor                      clinical description: follicular thyroid carcinoma Other
+    FTC008     GSM724472           tumor                      clinical description: follicular thyroid carcinoma Other
+    FTC009     GSM724473           tumor                      clinical description: follicular thyroid carcinoma Other
+  FVPTC008     GSM724474           tumor clinical description: follicular variant of papillary thyroid carcinoma Other
+  FVPTC009     GSM724475           tumor clinical description: follicular variant of papillary thyroid carcinoma Other
+  FVPTC001     GSM724476           tumor clinical description: follicular variant of papillary thyroid carcinoma Other
+  FVPTC002     GSM724477           tumor clinical description: follicular variant of papillary thyroid carcinoma Other
+  FVPTC003     GSM724478           tumor clinical description: follicular variant of papillary thyroid carcinoma Other
+  FVPTC004     GSM724479           tumor clinical description: follicular variant of papillary thyroid carcinoma Other
+  FVPTC005     GSM724480           tumor clinical description: follicular variant of papillary thyroid carcinoma Other
+  FVPTC006     GSM724481           tumor clinical description: follicular variant of papillary thyroid carcinoma Other
+  FVPTC007     GSM724482           tumor clinical description: follicular variant of papillary thyroid carcinoma Other
+  FVPTC010     GSM724483           tumor clinical description: follicular variant of papillary thyroid carcinoma Other
+  FVPTC011     GSM724484           tumor clinical description: follicular variant of papillary thyroid carcinoma Other
+  FVPTC012     GSM724485           tumor clinical description: follicular variant of papillary thyroid carcinoma Other
+  FVPTC013     GSM724486           tumor clinical description: follicular variant of papillary thyroid carcinoma Other
+    Ftc006     GSM724487           tumor                      clinical description: follicular thyroid carcinoma Other
+    Ftc007     GSM724488           tumor                      clinical description: follicular thyroid carcinoma Other
+     HS001     GSM724489           tumor                             clinical description: hashimoto thyroiditis    HT
+     HS002     GSM724490           tumor                             clinical description: hashimoto thyroiditis    HT
+     HS003     GSM724491           tumor                             clinical description: hashimoto thyroiditis    HT
+     HS004     GSM724492           tumor                             clinical description: hashimoto thyroiditis    HT
+     HS005     GSM724493           tumor                             clinical description: hashimoto thyroiditis    HT
+     HS006     GSM724494           tumor                             clinical description: hashimoto thyroiditis    HT
+    HYP001     GSM724495           tumor                                       clinical description: hyperplasia  Ctrl
+    HYP002     GSM724496           tumor                                       clinical description: hyperplasia  Ctrl
+    HYP005     GSM724497           tumor                                       clinical description: hyperplasia  Ctrl
+    HYP006     GSM724498           tumor                                       clinical description: hyperplasia  Ctrl
+    HYP007     GSM724499           tumor                                       clinical description: hyperplasia  Ctrl
+    HYP008     GSM724500           tumor                                       clinical description: hyperplasia  Ctrl
+    HYP009     GSM724501           tumor                                       clinical description: hyperplasia  Ctrl
+    HYP010     GSM724502           tumor                                       clinical description: hyperplasia  Ctrl
+Hurthle001     GSM724503           tumor                              clinical description: Hurthle cell adenoma Other
+Hurthle002     GSM724504           tumor                              clinical description: Hurthle cell adenoma Other
+Hurthle007     GSM724505           tumor                              clinical description: Hurthle cell adenoma Other
+Hurthle008     GSM724506           tumor                              clinical description: Hurthle cell adenoma Other
+Hurthle009     GSM724507           tumor                              clinical description: Hurthle cell adenoma Other
+Hurthle010     GSM724508           tumor                              clinical description: Hurthle cell adenoma Other
+Hurthle011     GSM724509           tumor                              clinical description: Hurthle cell adenoma Other
+Hurthle012     GSM724510           tumor                              clinical description: Hurthle cell adenoma Other
+Hurthle013     GSM724511           tumor                              clinical description: Hurthle cell adenoma Other
+    PTC004     GSM724512           tumor                       clinical description: papillary thyroid carcinoma Other
+    PTC005     GSM724513           tumor                       clinical description: papillary thyroid carcinoma Other
+    PTC006     GSM724514           tumor                       clinical description: papillary thyroid carcinoma Other
+    PTC007     GSM724515           tumor                       clinical description: papillary thyroid carcinoma Other
+    PTC008     GSM724516           tumor                       clinical description: papillary thyroid carcinoma Other
+    PTC009     GSM724517           tumor                       clinical description: papillary thyroid carcinoma Other
+    PTC010     GSM724518           tumor                       clinical description: papillary thyroid carcinoma Other
+    PTC011     GSM724519           tumor                       clinical description: papillary thyroid carcinoma Other
+    Ptc003     GSM724520           tumor                       clinical description: papillary thyroid carcinoma Other
+
+Running official R limma empirical Bayes + BH FDR...
+Error in lmFit(mat[is_ratio, , drop = FALSE], design) : 
+  expression matrix has zero rows
+Execution halted
+Traceback (most recent call last):
+  File "/workspaces/research/hashimoto-discovery/scripts/v2_03_transcriptomics_audit.py", line 153, in <module>
+    subprocess.run(["Rscript", "scripts/v2_03b_limma_bulk.R"], check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.14/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['Rscript', 'scripts/v2_03b_limma_bulk.R']' returned non-zero exit status 1.

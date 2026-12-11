@@ -1,0 +1,36 @@
+study_id,type,trait_or_gene,biosample,nCases,beta,se,p,PIP,method
+GCST90002340,gwas,Monocyte count,,0,-0.0104,,9.9e-16,0.9999,SuSiE-inf
+GCST90692933,gwas,Immature reticulocyte fraction (UKB data field 30280),,0,0.009,,2.0e-9,0.9996,SuSiE-inf
+GCST90692662,gwas,Platelet count (UKB data field 30080),,0,-0.0091,,2.0e-9,0.9987,SuSiE-inf
+GCST90013983,gwas,Monocyte count (UKB data field 30130),,0,-0.0114,,5.5e-14,0.9991,SuSiE-inf
+GCST90078997,gwas,Neutrophill percentage (UKB data field 30200),,0,0.081,0.01,6.1e-16,0.9999,PICS
+GCST004608,gwas,Granulocyte percentage of myeloid white cells,,0,0.0131,,1.1e-8,0.958,SuSiE-inf
+GCST90691826,gwas,Monocyte percentage (UKB data field 30190),,0,-0.0136,,4.8e-18,1.0,SuSiE-inf
+GCST004623,gwas,Neutrophil percentage of granulocytes,,0,0.0187,,3.3e-15,1.0,SuSiE-inf
+GCST90692833,gwas,Total protein levels,,0,-0.0087,,2.4e-8,0.992,SuSiE-inf
+GCST90474394,gwas,Non-albumin protein levels,,0,-0.0856,0.0105,3.7e-16,0.9999,PICS
+GCST90002346,gwas,Mean platelet volume,,0,-0.0104,,2.9e-14,0.9525,SuSiE-inf
+GCST90627750,gwas,Hypothyroidism,,0,-0.0959,0.0138,3.4e-12,1.0,PICS
+GCST90691822,gwas,Monocyte count (UKB data field 30130),,0,-0.0151,,3.5e-21,1.0,SuSiE-inf
+GCST90013982,gwas,Lymphocyte count (UKB data field 30120),,0,-0.0077,,4.9e-7,0.8198,SuSiE-inf
+GCST90002393,gwas,Monocyte count,,0,-0.0122,,2.2e-16,0.9937,SuSiE-inf
+GCST004617,gwas,Eosinophil percentage of granulocytes,,0,-0.021,,1.4e-18,1.0,SuSiE-inf
+GCST004633,gwas,Neutrophil percentage of white cells,,0,0.0132,,9.4e-9,0.9666,SuSiE-inf
+GCST004624,gwas,Sum eosinophil basophil counts,,0,-0.0171,,3.3e-13,1.0,SuSiE-inf
+GCST90002386,gwas,High light scatter reticulocyte percentage of red cells,,0,0.0111,,1.5e-13,1.0,SuSiE-inf
+GCST90692928,gwas,Lymphocyte count (UKB data field 30120),,0,-0.0107,,3.7e-12,0.9984,SuSiE-inf
+GCST90627749,gwas,Hypothyroidism,,221596,-0.0968,0.0139,3.8e-12,0.9994,PICS
+GCST90002388,gwas,Lymphocyte count,,0,-0.0084,,4.3e-8,0.2251,SuSiE-inf
+GCST90692934,gwas,High light scatter reticulocyte percentage (UKB data field 30290),,0,0.0096,,8.8e-11,0.999,SuSiE-inf
+GCST90078988,gwas,Platelet crit (UKB data field 30090),,0,-0.0778,0.0092,3.6e-17,1.0,PICS
+GCST90078989,gwas,Mean platelet thrombocyte volume (UKB data field 30100),,0,-0.0689,0.0089,9.7e-15,0.9998,PICS
+GCST90013981,gwas,Mean platelet thrombocyte volume (UKB data field 30100),,0,-0.0115,,3.2e-15,0.5883,SuSiE-inf
+GCST90837324,gwas,Autoimmune hypothyroidism,,81718,-0.0933,0.014,3.0e-11,0.999,PICS
+GCST90002349,gwas,Mean platelet volume,,0,,,1.0e-11,1.0,PICS
+GCST90134621,gwas,Eosinophil count,,0,-0.139,0.0176,3.0e-15,0.9999,PICS
+GCST90002302,gwas,Eosinophil count,,0,,,1.0e-39,1.0,PICS
+GCST90692926,gwas,Platelet crit (UKB data field 30090),,0,-0.0166,,4.2e-27,1.0,SuSiE-inf
+GCST90002381,gwas,Eosinophil count,,0,-0.0203,,1.5e-37,1.0,SuSiE-inf
+GCST004606,gwas,Eosinophil count,,0,-0.0196,,1.2e-16,1.0,SuSiE-inf
+GCST90691833,gwas,Immature reticulocyte fraction (UKB data field 30280),,0,0.0091,,2.5e-9,0.9995,SuSiE-inf
+GCST90691818,gwas,Platelet crit (UKB data field 30090),,0,-0.0168,,3.3e-27,1.0,SuSiE-inf

@@ -1,0 +1,12 @@
+=== TRUE GTEx v8 49-TISSUE SPECIFICITY & ALL-GENE PLEIOTROPY CHECK ===
+
+[NR3C2_rs28435578 | chr4_148725386_T_C_b38] Total significant GTEx v8 variant-gene-tissue pairs: 5
+  NR3C2              | Thyroid                          | NES=+0.6405 | p=1.21e-61
+  RP11-503L19.1      | Testis                           | NES=+0.4213 | p=2.44e-18
+  RP11-24I21.1       | Thyroid                          | NES=+0.2952 | p=8.20e-07
+  ARHGAP10           | Thyroid                          | NES=-0.1202 | p=6.53e-05
+  RP11-563M4.1       | Thyroid                          | NES=+0.2493 | p=6.89e-05
+
+[S1PR4_rs61731111 | chr19_3179519_C_T_b38] Total significant GTEx v8 variant-gene-tissue pairs: 0
+
+Saved -> results/v2_audit/gtex_49tissue_verified.csv

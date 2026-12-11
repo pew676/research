@@ -1,0 +1,2 @@
+gene,rsid,chr,pos,ref,alt,eqtl_beta,eqtl_se,eqtl_p,eqtl_maf,gwas_beta,gwas_se,gwas_p,gwas_eaf,n_eqtl,n_gwas_cases,n_gwas_ctrls,F_stat
+NR3C2,rs28435578,4,148725386,T,C,0.538299,0.0533823,4.40189e-22,0.232578,-0.136808,0.0107734,6.01451e-37,0.12226,574,54752,362639,101.68399083074853

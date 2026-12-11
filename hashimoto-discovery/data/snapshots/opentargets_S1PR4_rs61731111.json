@@ -1,0 +1,854 @@
+{
+  "data": {
+    "variant": {
+      "id": "19_3179519_C_T",
+      "rsIds": [
+        "rs61731111"
+      ],
+      "credibleSets": {
+        "rows": [
+          {
+            "studyLocusId": "000753203d121567fcbac324f5cba8e4",
+            "study": {
+              "id": "GCST90002340",
+              "traitFromSource": "Monocyte count",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 521594,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.010428363798899134,
+            "standardError": null,
+            "pValueMantissa": 9.899231910705566,
+            "pValueExponent": -16,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.99985776562598
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "045bf8cd7d9fc41f646ce3e715329cec",
+            "study": {
+              "id": "GCST90692933",
+              "traitFromSource": "Immature reticulocyte fraction (UKB data field 30280)",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 409659,
+              "biosample": null,
+              "target": null
+            },
+            "beta": 0.00902707283465536,
+            "standardError": null,
+            "pValueMantissa": 1.963140845298767,
+            "pValueExponent": -9,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9996213311824531
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "064a8fe28cf128d9d4ea956552bca4f7",
+            "study": {
+              "id": "GCST90692662",
+              "traitFromSource": "Platelet count (UKB data field 30080)",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 425437,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.009052583987337133,
+            "standardError": null,
+            "pValueMantissa": 2.0309908390045166,
+            "pValueExponent": -9,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9987453857323702
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "0762d15fcb31d0b2c3138fbb292d8c36",
+            "study": {
+              "id": "GCST90013983",
+              "traitFromSource": "Monocyte count (UKB data field 30130)",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 395949,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.011398043855220806,
+            "standardError": null,
+            "pValueMantissa": 5.504725456237793,
+            "pValueExponent": -14,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9990658736436333
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "07681692f9074470d7b345cff03b5439",
+            "study": {
+              "id": "GCST90078997",
+              "traitFromSource": "Neutrophill percentage (UKB data field 30200)",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 418454,
+              "biosample": null,
+              "target": null
+            },
+            "beta": 0.0810048,
+            "standardError": 0.0100164,
+            "pValueMantissa": 6.105999946594238,
+            "pValueExponent": -16,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9999199705925857
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "0b64e550b637b341866bb033d0172bc6",
+            "study": {
+              "id": "GCST004608",
+              "traitFromSource": "Granulocyte percentage of myeloid white cells",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 169545,
+              "biosample": null,
+              "target": null
+            },
+            "beta": 0.01309721851167357,
+            "standardError": null,
+            "pValueMantissa": 1.093018889427185,
+            "pValueExponent": -8,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9579576954476484
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "0ce718ec93b71663a7d3ae17a00544bf",
+            "study": {
+              "id": "GCST90691826",
+              "traitFromSource": "Monocyte percentage (UKB data field 30190)",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 407270,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.013558976230960822,
+            "standardError": null,
+            "pValueMantissa": 4.782801628112793,
+            "pValueExponent": -18,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9999996663854549
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "164fba5349e4a8ae3dd1993fbe63775d",
+            "study": {
+              "id": "GCST004623",
+              "traitFromSource": "Neutrophil percentage of granulocytes",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 170672,
+              "biosample": null,
+              "target": null
+            },
+            "beta": 0.018674239103086403,
+            "standardError": null,
+            "pValueMantissa": 3.2760074138641357,
+            "pValueExponent": -15,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9999893040997272
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "1ae6f5d17a32e1823be0815a5ddd6880",
+            "study": {
+              "id": "GCST90692833",
+              "traitFromSource": "Total protein levels",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 374454,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.008727673489010724,
+            "standardError": null,
+            "pValueMantissa": 2.402735710144043,
+            "pValueExponent": -8,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9920247045794076
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "2713442f7a9ee073c9ffa4700b67ad37",
+            "study": {
+              "id": "GCST90474394",
+              "traitFromSource": "Non-albumin protein levels",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 394851,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.085579,
+            "standardError": 0.0105039,
+            "pValueMantissa": 3.7190001010894775,
+            "pValueExponent": -16,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9999287653648238
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "282133e4f1058554c98a736f0c1566f2",
+            "study": {
+              "id": "GCST90002346",
+              "traitFromSource": "Mean platelet volume",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 460935,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.010376174752199527,
+            "standardError": null,
+            "pValueMantissa": 2.864236831665039,
+            "pValueExponent": -14,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9525447925126135
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "2926acc2440d36b1a48b420cc4a03a62",
+            "study": {
+              "id": "GCST90627750",
+              "traitFromSource": "Hypothyroidism",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 2444128,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.0959,
+            "standardError": 0.0138,
+            "pValueMantissa": 3.4010000228881836,
+            "pValueExponent": -12,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 1
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "2d0893074231b922f32a59e5d5048bf3",
+            "study": {
+              "id": "GCST90691822",
+              "traitFromSource": "Monocyte count (UKB data field 30130)",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 407265,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.015061316253435458,
+            "standardError": null,
+            "pValueMantissa": 3.5269031524658203,
+            "pValueExponent": -21,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9999999211915482
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "2d793f75a294f313c50f892cea7bf250",
+            "study": {
+              "id": "GCST90013982",
+              "traitFromSource": "Lymphocyte count (UKB data field 30120)",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 395949,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.007680185530107675,
+            "standardError": null,
+            "pValueMantissa": 4.924817085266113,
+            "pValueExponent": -7,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.8197886852609865
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "2d7cf2774f8742644170f00e143a8a47",
+            "study": {
+              "id": "GCST90002393",
+              "traitFromSource": "Monocyte count",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 408112,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.012197173867817396,
+            "standardError": null,
+            "pValueMantissa": 2.23750376701355,
+            "pValueExponent": -16,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9937141261551743
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "2e1ac86053889fe47f3f1bf2f8d7660d",
+            "study": {
+              "id": "GCST004617",
+              "traitFromSource": "Eosinophil percentage of granulocytes",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 170536,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.021017281655707123,
+            "standardError": null,
+            "pValueMantissa": 1.3535093069076538,
+            "pValueExponent": -18,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9999999224736302
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "30879c7b148d736a4cb954a8579d6351",
+            "study": {
+              "id": "GCST004633",
+              "traitFromSource": "Neutrophil percentage of white cells",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 171542,
+              "biosample": null,
+              "target": null
+            },
+            "beta": 0.0132295904683635,
+            "standardError": null,
+            "pValueMantissa": 9.373967170715332,
+            "pValueExponent": -9,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9666411504271142
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "32b29475ad12400dc47c801726eadebd",
+            "study": {
+              "id": "GCST004624",
+              "traitFromSource": "Sum eosinophil basophil counts",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 171771,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.01713865629648925,
+            "standardError": null,
+            "pValueMantissa": 3.3482565879821777,
+            "pValueExponent": -13,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9999993828889147
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "33a5dbb8dedc128f41fd40da9bdfda97",
+            "study": {
+              "id": "GCST90002386",
+              "traitFromSource": "High light scatter reticulocyte percentage of red cells",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 408112,
+              "biosample": null,
+              "target": null
+            },
+            "beta": 0.011064125765634498,
+            "standardError": null,
+            "pValueMantissa": 1.548305630683899,
+            "pValueExponent": -13,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9999905082158154
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "3513cd6ff827e24de7eb70e7afc6d8fe",
+            "study": {
+              "id": "GCST90692928",
+              "traitFromSource": "Lymphocyte count (UKB data field 30120)",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 415767,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.010728783177294221,
+            "standardError": null,
+            "pValueMantissa": 3.658107280731201,
+            "pValueExponent": -12,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9984458021387786
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "3c6547d320cd920c380b66f9277abfc2",
+            "study": {
+              "id": "GCST90627749",
+              "traitFromSource": "Hypothyroidism",
+              "studyType": "gwas",
+              "nCases": 221596,
+              "nSamples": 1786062,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.0968,
+            "standardError": 0.0139,
+            "pValueMantissa": 3.7780001163482666,
+            "pValueExponent": -12,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9993687832302177
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "3f40c0e4bf69987603ad318d918e2e5b",
+            "study": {
+              "id": "GCST90002388",
+              "traitFromSource": "Lymphocyte count",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 408112,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.008404639834271546,
+            "standardError": null,
+            "pValueMantissa": 4.263541221618652,
+            "pValueExponent": -8,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.22513439128737875
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "4089c5ec19425638440a6a231f331643",
+            "study": {
+              "id": "GCST90692934",
+              "traitFromSource": "High light scatter reticulocyte percentage (UKB data field 30290)",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 409660,
+              "biosample": null,
+              "target": null
+            },
+            "beta": 0.009584928335776205,
+            "standardError": null,
+            "pValueMantissa": 8.782377243041992,
+            "pValueExponent": -11,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9989616435211568
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "4096ef3bb5d712ae0ff386ae82d964dd",
+            "study": {
+              "id": "GCST90078988",
+              "traitFromSource": "Platelet crit (UKB data field 30090)",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 419060,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.0777945,
+            "standardError": 0.00923289,
+            "pValueMantissa": 3.5829999446868896,
+            "pValueExponent": -17,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9999588330753741
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "40cc1af00e664c01de1e6fc4460db896",
+            "study": {
+              "id": "GCST90078989",
+              "traitFromSource": "Mean platelet thrombocyte volume (UKB data field 30100)",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 419184,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.0689316,
+            "standardError": 0.00890159,
+            "pValueMantissa": 9.654000282287598,
+            "pValueExponent": -15,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9998467408824245
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "4597f9dcebff7f52f026f53f2752c912",
+            "study": {
+              "id": "GCST90013981",
+              "traitFromSource": "Mean platelet thrombocyte volume (UKB data field 30100)",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 396616,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.011528864081643454,
+            "standardError": null,
+            "pValueMantissa": 3.2086544036865234,
+            "pValueExponent": -15,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.5882958209920304
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "46a3b35461fa211c4a4adfbbcf085c13",
+            "study": {
+              "id": "GCST90837324",
+              "traitFromSource": "Autoimmune hypothyroidism",
+              "studyType": "gwas",
+              "nCases": 81718,
+              "nSamples": 814669,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.0933,
+            "standardError": 0.014037313613217861,
+            "pValueMantissa": 3,
+            "pValueExponent": -11,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9989640426441116
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "49b88496dd0b32703b83d36c4fcee922",
+            "study": {
+              "id": "GCST90002349",
+              "traitFromSource": "Mean platelet volume",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 484042,
+              "biosample": null,
+              "target": null
+            },
+            "beta": null,
+            "standardError": null,
+            "pValueMantissa": 1,
+            "pValueExponent": -11,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 1
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "50a70c7f9b034d27a3c11f3de6ac9af2",
+            "study": {
+              "id": "GCST90134621",
+              "traitFromSource": "Eosinophil count",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 365954,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.139,
+            "standardError": 0.017615213751761286,
+            "pValueMantissa": 3,
+            "pValueExponent": -15,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.999883635440016
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "5296aef8ea0cde5df7485bc88e41106a",
+            "study": {
+              "id": "GCST90002302",
+              "traitFromSource": "Eosinophil count",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 583850,
+              "biosample": null,
+              "target": null
+            },
+            "beta": null,
+            "standardError": null,
+            "pValueMantissa": 1,
+            "pValueExponent": -39,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 1
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "5a1c7148b6f9453a84a64211efc9b66b",
+            "study": {
+              "id": "GCST90692926",
+              "traitFromSource": "Platelet crit (UKB data field 30090)",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 416520,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.016604078088981608,
+            "standardError": null,
+            "pValueMantissa": 4.203802585601807,
+            "pValueExponent": -27,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9999999999999218
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "5d254c6a2b4a105d77bc05fe0525804f",
+            "study": {
+              "id": "GCST90002381",
+              "traitFromSource": "Eosinophil count",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 408112,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.020262899806746858,
+            "standardError": null,
+            "pValueMantissa": 1.5394152402877808,
+            "pValueExponent": -37,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9999999999999859
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "5d79ab733e1930ca93eff0abbfedc559",
+            "study": {
+              "id": "GCST004606",
+              "traitFromSource": "Eosinophil count",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 172275,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.019601261402877813,
+            "standardError": null,
+            "pValueMantissa": 1.220986008644104,
+            "pValueExponent": -16,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9999999922207011
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "5f0b3d197a04169372bdc7e8c3bf2cc0",
+            "study": {
+              "id": "GCST90691833",
+              "traitFromSource": "Immature reticulocyte fraction (UKB data field 30280)",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 401344,
+              "biosample": null,
+              "target": null
+            },
+            "beta": 0.009064901481361028,
+            "standardError": null,
+            "pValueMantissa": 2.4535202980041504,
+            "pValueExponent": -9,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9994814133220015
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "6098f4c8e6da36cf5be356c227a20873",
+            "study": {
+              "id": "GCST90691818",
+              "traitFromSource": "Platelet crit (UKB data field 30090)",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 407988,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.016776082392472146,
+            "standardError": null,
+            "pValueMantissa": 3.3470828533172607,
+            "pValueExponent": -27,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.9999999999975557
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

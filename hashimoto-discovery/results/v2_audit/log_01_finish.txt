@@ -1,0 +1,109 @@
+=== 1. RUNNING OFFICIAL R coloc.abf ON CACHED UNTRUNCATED ±500kb LOCI ===
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 3.25e-49  2.07e-33  1.03e-17  6.46e-02  9.35e-01 
+[1] "PP abf for shared variant: 93.5%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.06e-48  1.31e-32  6.53e-17  4.08e-01  5.92e-01 
+[1] "PP abf for shared variant: 59.2%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.94e-100  9.09e-79  1.70e-24  6.96e-03  9.93e-01 
+[1] "PP abf for shared variant: 99.3%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.83e-99  8.56e-78  1.60e-23  6.55e-02  9.35e-01 
+[1] "PP abf for shared variant: 93.5%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00469   0.01330   0.24900   0.70800   0.02470 
+[1] "PP abf for shared variant: 2.47%"
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+  0.00479   0.01360   0.25500   0.72400   0.00253 
+[1] "PP abf for shared variant: 0.253%"
+Warning messages:
+1: In check_dataset(d = dataset1, 1) : minimum p value is: 1.473e-06
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+2: In check_dataset(d = dataset1, 1) : minimum p value is: 1.473e-06
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+
+=== OFFICIAL R coloc.abf ON COMPLETE UNTRUNCATED ±500kb LOCI ===
+     gene n_snps_untruncated  PP_H0  PP_H1  PP_H2  PP_H3 PP_H4_p12_1e5
+   <char>              <int>  <num>  <num>  <num>  <num>         <num>
+1:  NR3C2               3365 0.0000 0.0000 0.0000 0.0646        0.9354
+2:  PDE8B               3785 0.0000 0.0000 0.0000 0.0070        0.9930
+3:  S1PR4               3719 0.0047 0.0133 0.2494 0.7079        0.0247
+   PP_H4_p12_1e6 top_coloc_snp top_snp_PP_H4
+           <num>        <char>         <num>
+1:        0.5917   4:148725386        0.2046
+2:        0.9345    5:77239986        0.4718
+3:        0.0025    19:3235088        0.4021
+
+=== 2. FETCHING OFFICIAL eQTL CATALOGUE SuSiE CREDIBLE SETS (GTEx v8 THYROID, QTD000341) ===
+  SuSiE credible set summary (total rows=18):
+ gene              cs_id            variant       rsid      pip         z  cs_size  cs_min_r2
+NR3C2 ENSG00000151623_L1 chr4_148725386_T_C rs28435578 0.156960 10.215570       11   0.904454
+NR3C2 ENSG00000151623_L1 chr4_148731458_C_G rs10028213 0.116949 10.181143       11   0.904454
+NR3C2 ENSG00000151623_L1 chr4_148743746_C_T rs10004961 0.116949 10.181143       11   0.904454
+PDE8B ENSG00000113231_L1  chr5_77236746_G_A  rs2127387 0.335078 11.584877        6   0.985594
+PDE8B ENSG00000113231_L1  chr5_77239986_T_G  rs2046045 0.218866 11.543658        6   0.985594
+PDE8B ENSG00000113231_L1  chr5_77234524_A_G  rs6885099 0.175709 11.521829        6   0.985594
+
+=== 3. VERIFYING TRUE ENSEMBL 1000G EUR LD CLUMPING, PAIRWISE LD, STEIGER & I2_GX ===
+  Pairwise 1000G EUR r2 among V1's 3 NR3C2 SNPs (rs11732089, rs17582815, rs4292311) + lead rs34334084:
+            rs34334084  rs11732089  rs17582815  rs4292311
+rs34334084      1.0000      1.0000      0.3191     0.1332
+rs11732089      1.0000      1.0000      0.3191     0.1332
+rs17582815      0.3191      0.3191      1.0000     0.1027
+rs4292311       0.1332      0.1332      0.1027     1.0000
+    [Ensembl LD note for rs28435578: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs10028213: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs10004961: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs6847675: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs11732089: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs6822359: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs6535630: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs10519980: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs28367132: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs17025017: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs10030849: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs7655915: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs59840922: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs17025007: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs10035079: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs10009601: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs17008423: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs6535627: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs10009291: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs28720370: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs11945082: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs6535633: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs7655751: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs6815267: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs7681551: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs10025865: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs6857687: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs1016313: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs9998600: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs10008491: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs9998592: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs2358648: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs10002630: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs10002451: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs4835536: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs11728154: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs11735370: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs34022876: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs76772558: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs4835537: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs11942028: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs17025117: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs10519984: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs6813888: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs17025085: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs7695440: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs6812848: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs7675267: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs6831153: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs13147759: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs11935941: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs10021637: HTTP 400 {"error":"Could not fetch variation object for id: id."}]
+    [Ensembl LD note for rs7698996: HTTP 400 {"error":"Could not fetch variation object for id: id."}]

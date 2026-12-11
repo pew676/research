@@ -1,0 +1,82 @@
+=== TEST 1: FINNGEN R12 CROSS-DISEASE SPECIFICITY (GRAVES vs HT vs AUTOIMMUNE vs CV) ===
+  Manifest columns: ['phenocode', 'phenotype', 'category', 'num_cases', 'num_controls', 'path_bucket', 'path_https']
+  Fetched E4_HYTHY_AI_STRICT   (cases= 54,752)
+  Fetched E4_GRAVES_STRICT     (cases=  3,962)
+  Fetched M13_RHEUMA           (cases= 16,314)
+  Fetched K11_UC_STRICT2       (cases=  7,220)
+  Fetched K11_CD_STRICT2       (cases=  2,489)
+  Fetched G6_MS                (cases=  2,926)
+  Fetched L12_PSORIASIS        (cases= 12,760)
+  Fetched I9_HYPTENS           (cases=154,630)
+  Fetched I9_HEARTFAIL         (cases= 37,653)
+
+--- FinnGen R12 Cross-Disease Profile: NR3C2_rs28435578 ---
+         phenocode                                  phenotype  n_cases  n_ctrls ref_alt    beta     se    OR         CI_95     pval
+E4_HYTHY_AI_STRICT          Hypothyroidism, strict autoimmune    54752   362639     T/C -0.1368 0.0108 0.872 [0.854-0.891] 6.01e-37
+  E4_GRAVES_STRICT          Graves disease, strict definition     3962   496386     T/C -0.0156 0.0349 0.984 [0.919-1.054] 6.54e-01
+        M13_RHEUMA                       Rheumatoid arthritis    16314   315115     T/C -0.0147 0.0181 0.985 [0.951-1.021] 4.17e-01
+    K11_UC_STRICT2 Ulcerative colitis (strict definition, req     7220   492160     T/C -0.0527 0.0260 0.949 [0.902-0.998] 4.25e-02
+    K11_CD_STRICT2 Crohn disease (strict definition, require      2489   497622     T/C -0.0588 0.0440 0.943 [0.865-1.028] 1.81e-01
+             G6_MS            MS-disease / Multiple Sclerosis     2926   495931     T/C  0.0086 0.0405 1.009 [0.932-1.092] 8.32e-01
+     L12_PSORIASIS                                  Psoriasis    12760   482181     T/C -0.0046 0.0197 0.995 [0.958-1.035] 8.15e-01
+        I9_HYPTENS                               Hypertension   154630   345634     T/C -0.0038 0.0078 0.996 [0.981-1.011] 6.24e-01
+      I9_HEARTFAIL                      Heart failure, strict    37653   462695     T/C  0.0257 0.0126 1.026 [1.001-1.052] 4.07e-02
+
+--- FinnGen R12 Cross-Disease Profile: S1PR4_rs61731111 ---
+         phenocode                                  phenotype  n_cases  n_ctrls ref_alt    beta     se    OR         CI_95     pval
+E4_HYTHY_AI_STRICT          Hypothyroidism, strict autoimmune    54752   362639     C/T -0.0888 0.0155 0.915 [0.888-0.943] 9.43e-09
+  E4_GRAVES_STRICT          Graves disease, strict definition     3962   496386     C/T -0.1504 0.0532 0.860 [0.775-0.955] 4.65e-03
+        M13_RHEUMA                       Rheumatoid arthritis    16314   315115     C/T -0.0026 0.0259 0.997 [0.948-1.049] 9.20e-01
+    K11_UC_STRICT2 Ulcerative colitis (strict definition, req     7220   492160     C/T  0.0882 0.0372 1.092 [1.015-1.175] 1.78e-02
+    K11_CD_STRICT2 Crohn disease (strict definition, require      2489   497622     C/T  0.0746 0.0635 1.077 [0.951-1.220] 2.40e-01
+             G6_MS            MS-disease / Multiple Sclerosis     2926   495931     C/T  0.0445 0.0594 1.046 [0.931-1.175] 4.54e-01
+     L12_PSORIASIS                                  Psoriasis    12760   482181     C/T  0.0654 0.0284 1.068 [1.010-1.129] 2.12e-02
+        I9_HYPTENS                               Hypertension   154630   345634     C/T -0.0244 0.0112 0.976 [0.955-0.998] 2.91e-02
+      I9_HEARTFAIL                      Heart failure, strict    37653   462695     C/T -0.0180 0.0181 0.982 [0.948-1.018] 3.20e-01
+
+=== TEST 2A: ALL 49 GTEx v8 TISSUES FOR NR3C2 (rs28435578) ===
+  Querying 49 GTEx v8 eQTL tissues for NR3C2 (rs28435578)...
+  Completed 49 tissues | Bonferroni-significant (p < 0.0010): 1 / 49
+  Top 10 tissues by p-value:
+                        tissue     nes  t_stat    p_str  bonf_sig_49
+                       Thyroid  0.6405  19.112 1.21e-61         True
+          Esophagus_Muscularis -0.0663  -2.372 1.82e-02        False
+          Adipose_Subcutaneous -0.0468  -2.257 2.44e-02        False
+                        Spleen -0.1134  -2.189 2.99e-02        False
+               Muscle_Skeletal  0.0574   2.041 4.16e-02        False
+Small_Intestine_Terminal_Ileum -0.0701  -1.796 7.48e-02        False
+    Cells_Cultured_fibroblasts  0.0757   1.750 8.09e-02        False
+                        Uterus -0.1261  -1.737 8.54e-02        False
+                 Kidney_Cortex  0.1539   1.641 1.07e-01        False
+         Breast_Mammary_Tissue -0.0422  -1.524 1.28e-01        False
+
+=== TEST 2B: ALL CIS-GENES (±1 Mb of chr4:148,725,386) IN GTEx v8 THYROID ===
+           gene               ensg        biotype  dist_bp       gtex_v8_status     nes        p_val
+          NR3C2 ENSG00000151623.14 protein_coding   279837               tested  0.6405 1.205911e-61
+      LINC02355  ENSG00000248210.1         lncRNA   374998               tested  0.2952 8.199238e-07
+       ARHGAP10 ENSG00000071205.11 protein_coding   652606               tested -0.1202 6.530058e-05
+ENSG00000249752  ENSG00000249752.1         lncRNA   302059               tested  0.2493 6.893135e-05
+ENSG00000287292    ENSG00000287292         lncRNA        0       not_in_gtex_v8     NaN          NaN
+ENSG00000250357  ENSG00000250357.1         lncRNA    24144 not_expressed_or_400     NaN          NaN
+ENSG00000301224    ENSG00000301224         lncRNA    26123       not_in_gtex_v8     NaN          NaN
+ENSG00000305747    ENSG00000305747         lncRNA    44900       not_in_gtex_v8     NaN          NaN
+ENSG00000249317  ENSG00000249317.1         lncRNA   215037 not_expressed_or_400     NaN          NaN
+ENSG00000303144    ENSG00000303144         lncRNA   401166       not_in_gtex_v8     NaN          NaN
+      LINC02430  ENSG00000250252.1         lncRNA   422407 not_expressed_or_400     NaN          NaN
+ENSG00000250354  ENSG00000250354.1         lncRNA   516506 not_expressed_or_400     NaN          NaN
+ENSG00000309551    ENSG00000309551         lncRNA   528890       not_in_gtex_v8     NaN          NaN
+           IQCM  ENSG00000234828.8 protein_coding   626323 not_expressed_or_400     NaN          NaN
+ENSG00000287565    ENSG00000287565         lncRNA   651871       not_in_gtex_v8     NaN          NaN
+ENSG00000250905  ENSG00000250905.1         lncRNA   940671 not_expressed_or_400     NaN          NaN
+ENSG00000305538    ENSG00000305538         lncRNA   998410       not_in_gtex_v8     NaN          NaN
+
+=== TEST 3: WHITE ET AL. (NAT GENET FEB 2026) HASHIMOTO'S GWAS (GCST90627771) CHECK ===
+  Checking Open Targets v4 for GCST90627771 (White et al. 2026 Lymphocytic Thyroiditis)...
+  [OT NR3C2_rs28435578] GCST90627769 | nCases=206532 | beta=-0.1116 | se=0.005 | p=1.559999942779541e-109 | Hypothyroidism
+  [OT NR3C2_rs28435578] GCST90627749 | nCases=221596 | beta=-0.1133 | se=0.0048 | p=1.0399999618530273e-121 | Hypothyroidism
+  [OT NR3C2_rs28435578] GCST90837324 | nCases=81718 | beta=-0.122 | se=0.005289008910459014 | p=1e-117 | Autoimmune hypothyroidism
+  [OT S1PR4_rs61731111] GCST90627750 | nCases=0 | beta=-0.0959 | se=0.0138 | p=3.4010000228881836e-12 | Hypothyroidism
+  [OT S1PR4_rs61731111] GCST90627749 | nCases=221596 | beta=-0.0968 | se=0.0139 | p=3.7780001163482666e-12 | Hypothyroidism
+  [OT S1PR4_rs61731111] GCST90837324 | nCases=81718 | beta=-0.0933 | se=0.014037313613217861 | p=3e-11 | Autoimmune hypothyroidism
+  [OT S1PR4_rs61731111] GCST90627769 | nCases=206532 | beta=-0.0921 | se=0.0143 | p=1.0429999828338623e-10 | Hypothyroidism
+  [OT S1PR4_rs61731111] GCST90627770 | nCases=0 | beta=-0.0916 | se=0.0141 | p=8.350000381469727e-11 | Hypothyroidism

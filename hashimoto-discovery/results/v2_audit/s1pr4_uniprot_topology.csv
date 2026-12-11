@@ -1,0 +1,17 @@
+type,start,end,desc,contains_R243
+Topological domain,1,50,Extracellular,False
+Transmembrane,51,71,Helical; Name=1,False
+Topological domain,72,84,Cytoplasmic,False
+Transmembrane,85,105,Helical; Name=2,False
+Topological domain,106,117,Extracellular,False
+Transmembrane,118,138,Helical; Name=3,False
+Topological domain,139,161,Cytoplasmic,False
+Transmembrane,162,182,Helical; Name=4,False
+Topological domain,183,206,Extracellular,False
+Transmembrane,207,227,Helical; Name=5,False
+Topological domain,228,252,Cytoplasmic,True
+Transmembrane,253,273,Helical; Name=6,False
+Topological domain,274,288,Extracellular,False
+Transmembrane,289,309,Helical; Name=7,False
+Topological domain,310,384,Cytoplasmic,False
+Natural variant,365,365,in dbSNP:rs3746072,False

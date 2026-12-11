@@ -1,0 +1,15 @@
+gene,variant,tissue,nes,t_stat,p_val
+NR3C2,rs28435578,Thyroid,0.6405,19.112,1.21e-61
+NR3C2,rs28435578,Adipose_Subcutaneous,-0.0468,-2.257,2.44e-02
+NR3C2,rs28435578,Spleen,-0.1134,-2.189,2.99e-02
+NR3C2,rs28435578,Kidney_Cortex,0.1539,1.641,1.07e-01
+NR3C2,rs28435578,Heart_Left_Ventricle,0.0369,1.304,1.93e-01
+NR3C2,rs28435578,Artery_Aorta,0.0239,0.933,3.51e-01
+NR3C2,rs28435578,Heart_Atrial_Appendage,0.0216,0.793,4.28e-01
+NR3C2,rs28435578,Liver,-0.0452,-0.769,4.43e-01
+NR3C2,rs28435578,Whole_Blood,-0.0165,-0.707,4.80e-01
+NR3C2,rs28435578,Adrenal_Gland,-0.0306,-0.543,5.87e-01
+NR3C2,rs28435578,Artery_Coronary,0.0185,0.435,6.64e-01
+NR3C2,rs28435578,Colon_Transverse,0.006,0.273,7.85e-01
+NR3C2,rs28435578,Lung,-0.002,-0.065,9.48e-01
+NR3C2,rs28435578,Pituitary,-0.0018,-0.036,9.71e-01

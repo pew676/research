@@ -1,0 +1,882 @@
+{
+  "data": {
+    "variant": {
+      "id": "4_148725386_T_C",
+      "rsIds": [
+        "rs28435578"
+      ],
+      "credibleSets": {
+        "rows": [
+          {
+            "studyLocusId": "03ad9efcb949b2c2a9224ad5e4bc9b60",
+            "study": {
+              "id": "GCST90474621",
+              "traitFromSource": "Standing height (UKB data field 50)",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 457377,
+              "biosample": null,
+              "target": null
+            },
+            "beta": 0.0143432,
+            "standardError": 0.00228753,
+            "pValueMantissa": 3.6070001125335693,
+            "pValueExponent": -10,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.005943641332217668
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "0443e68633360774ed8a07f269017058",
+            "study": {
+              "id": "GCST003988",
+              "traitFromSource": "Hypothyroidism",
+              "studyType": "gwas",
+              "nCases": 17558,
+              "nSamples": 134641,
+              "biosample": null,
+              "target": null
+            },
+            "beta": 0.13926207833350768,
+            "standardError": 0.01619403322248013,
+            "pValueMantissa": 8,
+            "pValueExponent": -18,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.019520401826657725
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "04bcf2dbc53863d9fde8334432275c52",
+            "study": {
+              "id": "gtex-v10_majiq_thyroid_ensg00000151623_t_148194746-148194862_148194862-148201039",
+              "traitFromSource": "ENSG00000151623:t:148194746-148194862:148194862-148201039",
+              "studyType": "sqtl",
+              "nCases": null,
+              "nSamples": 724,
+              "biosample": {
+                "biosampleName": "thyroid gland"
+              },
+              "target": {
+                "approvedSymbol": "NR3C2"
+              }
+            },
+            "beta": -0.375869,
+            "standardError": 0.0436196,
+            "pValueMantissa": 5.5320000648498535,
+            "pValueExponent": -17,
+            "finemappingMethod": "SuSie",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.08259013113001124
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "06dff1f7a13c98e56f7ac4d68f7e0eca",
+            "study": {
+              "id": "gtex-v10_majiq_thyroid_ensg00000151623_s_148194746-148194862_148120288-148194746",
+              "traitFromSource": "ENSG00000151623:s:148194746-148194862:148120288-148194746",
+              "studyType": "sqtl",
+              "nCases": null,
+              "nSamples": 724,
+              "biosample": {
+                "biosampleName": "thyroid gland"
+              },
+              "target": {
+                "approvedSymbol": "NR3C2"
+              }
+            },
+            "beta": -0.365587,
+            "standardError": 0.0471912,
+            "pValueMantissa": 3.7790000438690186,
+            "pValueExponent": -14,
+            "finemappingMethod": "SuSie",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.004491910020777595
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "07d4a56814eb68ac0d24ae79acf5c1c1",
+            "study": {
+              "id": "GCST90435692",
+              "traitFromSource": "Hypothyroidism (PheCode 244)",
+              "studyType": "gwas",
+              "nCases": 14871,
+              "nSamples": 406300,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.012749739824523813,
+            "standardError": null,
+            "pValueMantissa": 1.1375068426132202,
+            "pValueExponent": -16,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.004409326866576159
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "0cf658c4e8865a0e243107cfdf50d2c5",
+            "study": {
+              "id": "GCST90013893",
+              "traitFromSource": "Hypothyroidism or myxoedema (Firth correction)",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 405357,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.017721983166799512,
+            "standardError": null,
+            "pValueMantissa": 1.2181227207183838,
+            "pValueExponent": -30,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.014685851771940607
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "0ef37ac88cadbcd463ef8a5a05ab5135",
+            "study": {
+              "id": "GCST90479870",
+              "traitFromSource": "Hypothyroidism (PheCode 244)",
+              "studyType": "gwas",
+              "nCases": 76897,
+              "nSamples": 626411,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.0925791812930932,
+            "standardError": 0.007557372864268847,
+            "pValueMantissa": 2.319999933242798,
+            "pValueExponent": -34,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.00450870642949549
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "10eac3a1713b47a24548f7d0cf455ce9",
+            "study": {
+              "id": "GCST90018862",
+              "traitFromSource": "Hypothyroidism",
+              "studyType": "gwas",
+              "nCases": 31269,
+              "nSamples": 583911,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.1426,
+            "standardError": 0.0133,
+            "pValueMantissa": 5.131999969482422,
+            "pValueExponent": -27,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.005634645052847708
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "1de683d65dae3f471eb76710ec146531",
+            "study": {
+              "id": "gtex-v10_majiq_thyroid_ensg00000151623_s_148152417-148152613_148146757-148152469",
+              "traitFromSource": "ENSG00000151623:s:148152417-148152613:148146757-148152469",
+              "studyType": "sqtl",
+              "nCases": null,
+              "nSamples": 724,
+              "biosample": {
+                "biosampleName": "thyroid gland"
+              },
+              "target": {
+                "approvedSymbol": "NR3C2"
+              }
+            },
+            "beta": -0.269549,
+            "standardError": 0.050647,
+            "pValueMantissa": 1.4279999732971191,
+            "pValueExponent": -7,
+            "finemappingMethod": "SuSie",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.015262828373372436
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "20882cb954573d2fe5c3fe37a44c5572",
+            "study": {
+              "id": "gtex-v10_majiq_thyroid_ensg00000151623_t_148120158-148120288_148120288-148194746",
+              "traitFromSource": "ENSG00000151623:t:148120158-148120288:148120288-148194746",
+              "studyType": "sqtl",
+              "nCases": null,
+              "nSamples": 724,
+              "biosample": {
+                "biosampleName": "thyroid gland"
+              },
+              "target": {
+                "approvedSymbol": "NR3C2"
+              }
+            },
+            "beta": -0.335648,
+            "standardError": 0.0422724,
+            "pValueMantissa": 9.29800033569336,
+            "pValueExponent": -15,
+            "finemappingMethod": "SuSie",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.016638333089420244
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "2a4ed249783aee5a18d46bafc75c42ed",
+            "study": {
+              "id": "GCST90475277",
+              "traitFromSource": "Takes medication for Thyroid problems?",
+              "studyType": "gwas",
+              "nCases": 26295,
+              "nSamples": 315668,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.01572837235318129,
+            "standardError": null,
+            "pValueMantissa": 3.503999948501587,
+            "pValueExponent": -19,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.04693287463309351
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "314abfc376098173fb2603d7816fc20d",
+            "study": {
+              "id": "GCST90860403",
+              "traitFromSource": "Circulating TSHB levels",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 70851,
+              "biosample": null,
+              "target": null
+            },
+            "beta": null,
+            "standardError": null,
+            "pValueMantissa": 6,
+            "pValueExponent": -64,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.014320694902360733
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "3436cf5de9756dae8852e3c3d23ee841",
+            "study": {
+              "id": "GCST90627769",
+              "traitFromSource": "Hypothyroidism",
+              "studyType": "gwas",
+              "nCases": 206532,
+              "nSamples": 1713889,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.1116,
+            "standardError": 0.005,
+            "pValueMantissa": 1.559999942779541,
+            "pValueExponent": -109,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.4001426348427258
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "3853574db3ba68e3af83be8218b9f4d5",
+            "study": {
+              "id": "GCST010571",
+              "traitFromSource": "Autoimmune thyroid disease",
+              "studyType": "gwas",
+              "nCases": 30234,
+              "nSamples": 754406,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.12783333950988426,
+            "standardError": 0.011244506858800742,
+            "pValueMantissa": 6,
+            "pValueExponent": -30,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.004169499806167104
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "40756f24185b0d5a4892ec7966ab4de9",
+            "study": {
+              "id": "FINNGEN_R12_E4_THYROID",
+              "traitFromSource": "Disorders of the thyroid gland",
+              "studyType": "gwas",
+              "nCases": 76140,
+              "nSamples": 500348,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.00214959912630029,
+            "standardError": 0.00908686,
+            "pValueMantissa": 1.3980000019073486,
+            "pValueExponent": -29,
+            "finemappingMethod": "SuSie",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.0125963342382515
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "47b4e942950ca77a1c382a9445497af6",
+            "study": {
+              "id": "GCST007071",
+              "traitFromSource": "Autoimmune traits",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 459000,
+              "biosample": null,
+              "target": null
+            },
+            "beta": null,
+            "standardError": null,
+            "pValueMantissa": 4,
+            "pValueExponent": -15,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.01952477743772166
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "47cd41250ae310cbcb0f3d1330eb600e",
+            "study": {
+              "id": "gtex-v10_ge_thyroid_ensg00000287292",
+              "traitFromSource": "ENSG00000287292",
+              "studyType": "eqtl",
+              "nCases": null,
+              "nSamples": 724,
+              "biosample": {
+                "biosampleName": "thyroid gland"
+              },
+              "target": {
+                "approvedSymbol": "NR3C2-DT"
+              }
+            },
+            "beta": 0.444622,
+            "standardError": 0.0370449,
+            "pValueMantissa": 5.35699987411499,
+            "pValueExponent": -30,
+            "finemappingMethod": "SuSie",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.1601232146674361
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "4a26a0750103ce7373f12e56533b2ed5",
+            "study": {
+              "id": "GCST90627749",
+              "traitFromSource": "Hypothyroidism",
+              "studyType": "gwas",
+              "nCases": 221596,
+              "nSamples": 1786062,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.1133,
+            "standardError": 0.0048,
+            "pValueMantissa": 1.0399999618530273,
+            "pValueExponent": -121,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.4544211123331937
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "4c8c6c4e80283e47600d5296e5e81b5d",
+            "study": {
+              "id": "GCST90479597",
+              "traitFromSource": "Thyroid problems",
+              "studyType": "gwas",
+              "nCases": 39821,
+              "nSamples": 404034,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.08709470685093369,
+            "standardError": 0.010275475837055506,
+            "pValueMantissa": 1.8200000524520874,
+            "pValueExponent": -17,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.006037618067669568
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "4ca377b5f66d50b1d50b0c492ae11fb1",
+            "study": {
+              "id": "GCST004276",
+              "traitFromSource": "Plasma thyroid-stimulating hormone levels",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 1680,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.194,
+            "standardError": 0.028929217138331832,
+            "pValueMantissa": 2,
+            "pValueExponent": -11,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.004560842020149642
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "4d45afe3f69ea7a8c2b0d29320caa2ae",
+            "study": {
+              "id": "FINNGEN_R12_E4_HYTHY_AI_STRICT",
+              "traitFromSource": "Hypothyroidism, strict autoimmune",
+              "studyType": "gwas",
+              "nCases": 54752,
+              "nSamples": 417391,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.00306796451955838,
+            "standardError": 0.0107613,
+            "pValueMantissa": 3.1610000133514404,
+            "pValueExponent": -37,
+            "finemappingMethod": "SuSie",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.0141059427219633
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "5519ac43d277be7399db5d57315dbf32",
+            "study": {
+              "id": "GCST008165",
+              "traitFromSource": "Thyroid stimulating hormone levels",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 16335,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.166,
+            "standardError": 0.014092708430596592,
+            "pValueMantissa": 5,
+            "pValueExponent": -32,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.07522378158986295
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "56a558701da46201a232c1a537fbfb0b",
+            "study": {
+              "id": "gtex-v10_ge_thyroid_ensg00000151623",
+              "traitFromSource": "ENSG00000151623",
+              "studyType": "eqtl",
+              "nCases": null,
+              "nSamples": 724,
+              "biosample": {
+                "biosampleName": "thyroid gland"
+              },
+              "target": {
+                "approvedSymbol": "NR3C2"
+              }
+            },
+            "beta": 0.629716,
+            "standardError": 0.0312713,
+            "pValueMantissa": 8.114999771118164,
+            "pValueExponent": -70,
+            "finemappingMethod": "SuSie",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.04777592455206889
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "6622bd83b197c7164f860ce37d9fde80",
+            "study": {
+              "id": "GCST90479869",
+              "traitFromSource": "Hypothyroidism NOS (PheCode 244.4)",
+              "studyType": "gwas",
+              "nCases": 73864,
+              "nSamples": 626668,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.09803374027136545,
+            "standardError": 0.007950746925665008,
+            "pValueMantissa": 5.309999942779541,
+            "pValueExponent": -35,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.03021049341272927
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "69741617ac6a0256fb2c23bb72a66fdf",
+            "study": {
+              "id": "FINNGEN_R12_AUTOIMMUNE",
+              "traitFromSource": "Autoimmune diseases",
+              "studyType": "gwas",
+              "nCases": 128075,
+              "nSamples": 500348,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.000956264522199832,
+            "standardError": 0.00729944,
+            "pValueMantissa": 5.019999980926514,
+            "pValueExponent": -14,
+            "finemappingMethod": "SuSie",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.00893657078466716
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "6eb641ca6368bdefd85ff0d523d2807d",
+            "study": {
+              "id": "GCST90448634",
+              "traitFromSource": "Thyroid stimulating hormone levels",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 38000,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.07278167590704436,
+            "standardError": null,
+            "pValueMantissa": 9.910862922668457,
+            "pValueExponent": -46,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.026280018703726402
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "6f1990d2b70e2c6c84d32c63dbad148e",
+            "study": {
+              "id": "GCST90249990",
+              "traitFromSource": "Thyroid stimulating hormone levels",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 10708,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.129,
+            "standardError": 0.01666826819973592,
+            "pValueMantissa": 1,
+            "pValueExponent": -14,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.006306536572849046
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "73c3e0069f342bb52b50b963c3771a46",
+            "study": {
+              "id": "GCST90473152",
+              "traitFromSource": "ICD10 E00-E07: Disorders of thyroid gland",
+              "studyType": "gwas",
+              "nCases": 45375,
+              "nSamples": 458440,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.115326,
+            "standardError": 0.00912462,
+            "pValueMantissa": 1.2860000133514404,
+            "pValueExponent": -36,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.025733258035034675
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "74c6e36548835a8827b00885fa32ac81",
+            "study": {
+              "id": "GCST90662868",
+              "traitFromSource": "Thyroid-stimulating hormone levels",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 153950,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.185422,
+            "standardError": 0.008979779725683907,
+            "pValueMantissa": 1,
+            "pValueExponent": -94,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.05710962763592614
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "78ffabf3110d9d2d5aa2ab0f5da7f5b7",
+            "study": {
+              "id": "GCST90239650",
+              "traitFromSource": "High density lipoprotein cholesterol levels",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 99432,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.0623109,
+            "standardError": 0.00850674,
+            "pValueMantissa": 2.390000104904175,
+            "pValueExponent": -13,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.009381134591131154
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "7bf7d8b0ff118189cf993fbf28621e10",
+            "study": {
+              "id": "GCST90435412",
+              "traitFromSource": "Height",
+              "studyType": "gwas",
+              "nCases": 0,
+              "nSamples": 404900,
+              "biosample": null,
+              "target": null
+            },
+            "beta": null,
+            "standardError": null,
+            "pValueMantissa": 9,
+            "pValueExponent": -11,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.00593341395592689
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "837d2e2c5338e2a868a3b013479610ee",
+            "study": {
+              "id": "GCST90479596",
+              "traitFromSource": "Takes medication for Thyroid problems?",
+              "studyType": "gwas",
+              "nCases": 30753,
+              "nSamples": 400487,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.09075436326846407,
+            "standardError": 0.011238842957509407,
+            "pValueMantissa": 5.960000038146973,
+            "pValueExponent": -16,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.006593232197957007
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "86420fc1e7c908d8a7f23a636b62488a",
+            "study": {
+              "id": "GCST90837324",
+              "traitFromSource": "Autoimmune hypothyroidism",
+              "studyType": "gwas",
+              "nCases": 81718,
+              "nSamples": 814669,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.122,
+            "standardError": 0.005289008910459014,
+            "pValueMantissa": 1,
+            "pValueExponent": -117,
+            "finemappingMethod": "PICS",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.06859266354864725
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "86e133ae932034aed45154b2fd17c0c6",
+            "study": {
+              "id": "GCST90475276",
+              "traitFromSource": "Thyroid problems",
+              "studyType": "gwas",
+              "nCases": 33335,
+              "nSamples": 315668,
+              "biosample": null,
+              "target": null
+            },
+            "beta": -0.016512271872569817,
+            "standardError": null,
+            "pValueMantissa": 5.132999897003174,
+            "pValueExponent": -21,
+            "finemappingMethod": "SuSiE-inf",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.042453520236852484
+                }
+              ]
+            }
+          },
+          {
+            "studyLocusId": "884bcad21e119d882e419e91c55366a7",
+            "study": {
+              "id": "gtex-v10_exon_thyroid_ensg00000151623_15_4_148078765_148080192",
+              "traitFromSource": "ENSG00000151623.15_4_148078765_148080192",
+              "studyType": "eqtl",
+              "nCases": null,
+              "nSamples": 724,
+              "biosample": {
+                "biosampleName": "thyroid gland"
+              },
+              "target": {
+                "approvedSymbol": "NR3C2"
+              }
+            },
+            "beta": 0.640202,
+            "standardError": 0.0337932,
+            "pValueMantissa": 1.5679999589920044,
+            "pValueExponent": -63,
+            "finemappingMethod": "SuSie",
+            "locus": {
+              "rows": [
+                {
+                  "posteriorProbability": 0.030787931542781675
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

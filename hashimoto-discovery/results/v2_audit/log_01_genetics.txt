@@ -1,0 +1,27 @@
+=== 0. CHECKING FINNGEN R12 MANIFEST ===
+[Manifest] E4_HYTHY_AI_STRICT: cases=54,752, controls=362,639
+
+=== 1A. FETCHING UNTRUNCATED GTEx v8 THYROID VIA HTTPS TABIX-RANGE (QTD000341) ===
+  Parsed .tbi index: 23 contigs (sample: ['1', '10', '11', '12', '13'])
+  Columns (19): ['molecular_trait_id', 'chromosome', 'position', 'ref', 'alt', 'variant', 'ma_samples', 'maf', 'pvalue', 'beta', 'se', 'type', 'ac', 'an', 'r2', 'molecular_trait_object_id', 'gene_id', 'median_tpm', 'rsid']
+  -> NR3C2: fetched 0.78 MB over HTTPS -> 4,068 untruncated biallelic eQTL SNPs
+  -> PDE8B: fetched 1.34 MB over HTTPS -> 4,250 untruncated biallelic eQTL SNPs
+  -> S1PR4: fetched 7.49 MB over HTTPS -> 4,426 untruncated biallelic eQTL SNPs
+
+=== 2. HARMONIZING UNTRUNCATED eQTLs WITH FINNGEN R12 ===
+  NR3C2: 3,365 harmonized SNPs (dropped 43 ambiguous palindromes)
+  PDE8B: 3,785 harmonized SNPs (dropped 85 ambiguous palindromes)
+  S1PR4: 3,719 harmonized SNPs (dropped 43 ambiguous palindromes)
+
+=== 3. STRICT MULTI-SNP MR, PAIRWISE LD MATRIX, STEIGER & I2_GX ===
+
+--- NR3C2 (Untruncated GTEx Thyroid -> FinnGen R12) | k = 0 SNPs (r2 < 0.01, p < 5e-8) ---
+Traceback (most recent call last):
+  File "/workspaces/research/hashimoto-discovery/scripts/v2_01_genetics_mr_coloc.py", line 439, in <module>
+    rsids = clumped["rsid"].tolist()
+            ~~~~~~~^^^^^^^^
+  File "/workspaces/research/hashimoto-discovery/.venv/lib/python3.14/site-packages/pandas/core/frame.py", line 4330, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "/workspaces/research/hashimoto-discovery/.venv/lib/python3.14/site-packages/pandas/core/indexes/range.py", line 549, in get_loc
+    raise KeyError(key)
+KeyError: 'rsid'

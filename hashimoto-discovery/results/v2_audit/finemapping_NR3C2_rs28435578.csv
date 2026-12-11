@@ -1,0 +1,36 @@
+study_id,type,trait_or_gene,biosample,nCases,beta,se,p,PIP,method
+GCST90474621,gwas,Standing height (UKB data field 50),,0.0,0.0143,0.0023,3.6e-10,0.0059,PICS
+GCST003988,gwas,Hypothyroidism,,17558.0,0.1393,0.0162,8.0e-18,0.0195,PICS
+gtex-v10_majiq_thyroid_ensg00000151623_t_148194746-148194862_148194862-148201039,sqtl,ENSG00000151623:t:148194746-148194862:148194862-148201039,thyroid gland,,-0.3759,0.0436,5.5e-17,0.0826,SuSie
+gtex-v10_majiq_thyroid_ensg00000151623_s_148194746-148194862_148120288-148194746,sqtl,ENSG00000151623:s:148194746-148194862:148120288-148194746,thyroid gland,,-0.3656,0.0472,3.8e-14,0.0045,SuSie
+GCST90435692,gwas,Hypothyroidism (PheCode 244),,14871.0,-0.0127,,1.1e-16,0.0044,SuSiE-inf
+GCST90013893,gwas,Hypothyroidism or myxoedema (Firth correction),,0.0,-0.0177,,1.2e-30,0.0147,SuSiE-inf
+GCST90479870,gwas,Hypothyroidism (PheCode 244),,76897.0,-0.0926,0.0076,2.3e-34,0.0045,PICS
+GCST90018862,gwas,Hypothyroidism,,31269.0,-0.1426,0.0133,5.1e-27,0.0056,PICS
+gtex-v10_majiq_thyroid_ensg00000151623_s_148152417-148152613_148146757-148152469,sqtl,ENSG00000151623:s:148152417-148152613:148146757-148152469,thyroid gland,,-0.2695,0.0506,1.4e-7,0.0153,SuSie
+gtex-v10_majiq_thyroid_ensg00000151623_t_148120158-148120288_148120288-148194746,sqtl,ENSG00000151623:t:148120158-148120288:148120288-148194746,thyroid gland,,-0.3356,0.0423,9.3e-15,0.0166,SuSie
+GCST90475277,gwas,Takes medication for Thyroid problems?,,26295.0,-0.0157,,3.5e-19,0.0469,SuSiE-inf
+GCST90860403,gwas,Circulating TSHB levels,,0.0,,,6.0e-64,0.0143,PICS
+GCST90627769,gwas,Hypothyroidism,,206532.0,-0.1116,0.005,1.6e-109,0.4001,PICS
+GCST010571,gwas,Autoimmune thyroid disease,,30234.0,-0.1278,0.0112,6.0e-30,0.0042,PICS
+FINNGEN_R12_E4_THYROID,gwas,Disorders of the thyroid gland,,76140.0,-0.0021,0.0091,1.4e-29,0.0126,SuSie
+GCST007071,gwas,Autoimmune traits,,0.0,,,4.0e-15,0.0195,PICS
+gtex-v10_ge_thyroid_ensg00000287292,eqtl,ENSG00000287292,thyroid gland,,0.4446,0.037,5.4e-30,0.1601,SuSie
+GCST90627749,gwas,Hypothyroidism,,221596.0,-0.1133,0.0048,1.0e-121,0.4544,PICS
+GCST90479597,gwas,Thyroid problems,,39821.0,-0.0871,0.0103,1.8e-17,0.006,PICS
+GCST004276,gwas,Plasma thyroid-stimulating hormone levels,,0.0,-0.194,0.0289,2.0e-11,0.0046,PICS
+FINNGEN_R12_E4_HYTHY_AI_STRICT,gwas,"Hypothyroidism, strict autoimmune",,54752.0,-0.0031,0.0108,3.2e-37,0.0141,SuSie
+GCST008165,gwas,Thyroid stimulating hormone levels,,0.0,-0.166,0.0141,5.0e-32,0.0752,PICS
+gtex-v10_ge_thyroid_ensg00000151623,eqtl,ENSG00000151623,thyroid gland,,0.6297,0.0313,8.1e-70,0.0478,SuSie
+GCST90479869,gwas,Hypothyroidism NOS (PheCode 244.4),,73864.0,-0.098,0.008,5.3e-35,0.0302,PICS
+FINNGEN_R12_AUTOIMMUNE,gwas,Autoimmune diseases,,128075.0,-0.001,0.0073,5.0e-14,0.0089,SuSie
+GCST90448634,gwas,Thyroid stimulating hormone levels,,0.0,-0.0728,,9.9e-46,0.0263,SuSiE-inf
+GCST90249990,gwas,Thyroid stimulating hormone levels,,0.0,-0.129,0.0167,1.0e-14,0.0063,PICS
+GCST90473152,gwas,ICD10 E00-E07: Disorders of thyroid gland,,45375.0,-0.1153,0.0091,1.3e-36,0.0257,PICS
+GCST90662868,gwas,Thyroid-stimulating hormone levels,,0.0,-0.1854,0.009,1.0e-94,0.0571,PICS
+GCST90239650,gwas,High density lipoprotein cholesterol levels,,0.0,-0.0623,0.0085,2.4e-13,0.0094,PICS
+GCST90435412,gwas,Height,,0.0,,,9.0e-11,0.0059,PICS
+GCST90479596,gwas,Takes medication for Thyroid problems?,,30753.0,-0.0908,0.0112,6.0e-16,0.0066,PICS
+GCST90837324,gwas,Autoimmune hypothyroidism,,81718.0,-0.122,0.0053,1.0e-117,0.0686,PICS
+GCST90475276,gwas,Thyroid problems,,33335.0,-0.0165,,5.1e-21,0.0425,SuSiE-inf
+gtex-v10_exon_thyroid_ensg00000151623_15_4_148078765_148080192,eqtl,ENSG00000151623.15_4_148078765_148080192,thyroid gland,,0.6402,0.0338,1.6e-63,0.0308,SuSie

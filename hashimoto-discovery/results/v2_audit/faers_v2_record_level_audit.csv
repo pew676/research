@@ -1,0 +1,3 @@
+drug,raw_records,unique_safetyreportid,unique_demo_date_keys,same_drug_indication_verified,role_1_primary_suspect,role_2_concomitant,role_3_interacting,top_leaked_indications
+SPIRONOLACTONE,60,60,57,39,22,36,2,"[('MISSING', 9), ('OEDEMA', 5), ('PRODUCT USED FOR UNKNOWN INDICATION', 3), ('FLUID RETENTION', 1), ('DIURETIC THERAPY', 1)]"
+EPLERENONE,19,19,19,8,13,6,0,"[('MISSING', 7), ('PRODUCT USED FOR UNKNOWN INDICATION', 4)]"

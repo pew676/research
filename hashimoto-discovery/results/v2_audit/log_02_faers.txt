@@ -1,0 +1,91 @@
+=== PART 1: MUTUALLY EXCLUSIVE, INDICATION-STRATIFIED FAERS AUDIT ===
+
+--- Cohort: HF_ONLY ---
+  SPIRONOLACTONE_ONLY  | ALL      | N= 1,935 | Hypo=  17 ( 87.9/10k)
+  SPIRONOLACTONE_ONLY  | HCP_ONLY | N= 1,364 | Hypo=  14 (102.6/10k)
+  SPIRONOLACTONE_ONLY  | FEMALE   | N=   712 | Hypo=   8 (112.4/10k)
+  SPIRONOLACTONE_ONLY  | MALE     | N= 1,116 | Hypo=   6 ( 53.8/10k)
+  EPLERENONE_ONLY      | ALL      | N=   667 | Hypo=   5 ( 75.0/10k)
+  EPLERENONE_ONLY      | HCP_ONLY | N=   541 | Hypo=   3 ( 55.5/10k)
+  EPLERENONE_ONLY      | FEMALE   | N=   130 | Hypo=   4 (307.7/10k)
+  EPLERENONE_ONLY      | MALE     | N=   509 | Hypo=   1 ( 19.6/10k)
+  LOOP_DIURETIC_CTRL   | ALL      | N=13,944 | Hypo=  51 ( 36.6/10k)
+  LOOP_DIURETIC_CTRL   | HCP_ONLY | N= 9,790 | Hypo=  34 ( 34.7/10k)
+  LOOP_DIURETIC_CTRL   | FEMALE   | N= 6,109 | Hypo=  19 ( 31.1/10k)
+  LOOP_DIURETIC_CTRL   | MALE     | N= 7,010 | Hypo=  29 ( 41.4/10k)
+  SPIRO_PLUS_LOOP      | ALL      | N= 3,308 | Hypo=  20 ( 60.5/10k)
+  SPIRO_PLUS_LOOP      | HCP_ONLY | N= 2,281 | Hypo=  14 ( 61.4/10k)
+  SPIRO_PLUS_LOOP      | FEMALE   | N= 1,346 | Hypo=  14 (104.0/10k)
+  SPIRO_PLUS_LOOP      | MALE     | N= 1,775 | Hypo=   5 ( 28.2/10k)
+  EPLER_PLUS_LOOP      | ALL      | N=   719 | Hypo=  12 (166.9/10k)
+  EPLER_PLUS_LOOP      | HCP_ONLY | N=   583 | Hypo=  11 (188.7/10k)
+  EPLER_PLUS_LOOP      | FEMALE   | N=   126 | Hypo=   0 (  0.0/10k)
+  EPLER_PLUS_LOOP      | MALE     | N=   545 | Hypo=   8 (146.8/10k)
+
+--- Cohort: HTN_ONLY ---
+  SPIRONOLACTONE_ONLY  | ALL      | N= 4,202 | Hypo=  19 ( 45.2/10k)
+  SPIRONOLACTONE_ONLY  | HCP_ONLY | N= 2,466 | Hypo=  14 ( 56.8/10k)
+  SPIRONOLACTONE_ONLY  | FEMALE   | N= 2,446 | Hypo=  12 ( 49.1/10k)
+  SPIRONOLACTONE_ONLY  | MALE     | N= 1,513 | Hypo=   4 ( 26.4/10k)
+  EPLERENONE_ONLY      | ALL      | N=   498 | Hypo=   1 ( 20.1/10k)
+  EPLERENONE_ONLY      | HCP_ONLY | N=   331 | Hypo=   0 (  0.0/10k)
+  EPLERENONE_ONLY      | FEMALE   | N=   163 | Hypo=   1 ( 61.3/10k)
+  EPLERENONE_ONLY      | MALE     | N=   306 | Hypo=   0 (  0.0/10k)
+  THIAZIDE_CTRL        | ALL      | N=24,832 | Hypo=  78 ( 31.4/10k)
+  THIAZIDE_CTRL        | HCP_ONLY | N=11,263 | Hypo=  34 ( 30.2/10k)
+  THIAZIDE_CTRL        | FEMALE   | N=14,724 | Hypo=  57 ( 38.7/10k)
+  THIAZIDE_CTRL        | MALE     | N= 8,899 | Hypo=  17 ( 19.1/10k)
+
+--- Cohort: CKD_T2D_FINERENONE ---
+  FINERENONE_ONLY      | ALL      | N=     4 | Hypo=   0 (  0.0/10k)
+  FINERENONE_ONLY      | HCP_ONLY | N=     4 | Hypo=   0 (  0.0/10k)
+  FINERENONE_ONLY      | FEMALE   | N=     0 | Hypo=   0 (  0.0/10k)
+  FINERENONE_ONLY      | MALE     | N=     2 | Hypo=   0 (  0.0/10k)
+  SGLT2I_CTRL          | ALL      | N=17,537 | Hypo=   8 (  4.6/10k)
+  SGLT2I_CTRL          | HCP_ONLY | N= 9,574 | Hypo=   4 (  4.2/10k)
+  SGLT2I_CTRL          | FEMALE   | N= 8,066 | Hypo=   6 (  7.4/10k)
+  SGLT2I_CTRL          | MALE     | N= 8,747 | Hypo=   2 (  2.3/10k)
+
+=== KEY MUTUALLY EXCLUSIVE HYPOTHYROIDISM RORs ===
+            cohort                 arm  stratum  a_cases  n_arm  rate_arm_10k  rate_ctrl_10k      ROR            CI_95    p_val
+           HF_ONLY SPIRONOLACTONE_ONLY      ALL       17   1935          87.9           36.6    2.414      [1.39-4.19] 4.19e-03
+           HF_ONLY     EPLERENONE_ONLY      ALL        5    667          75.0           36.6    2.057      [0.82-5.17] 1.11e-01
+           HF_ONLY     SPIRO_PLUS_LOOP      ALL       20   3308          60.5           36.6    1.657      [0.99-2.78] 6.81e-02
+           HF_ONLY     EPLER_PLUS_LOOP      ALL       12    719         166.9           36.6    4.624      [2.45-8.71] 4.69e-05
+           HF_ONLY SPIRONOLACTONE_ONLY HCP_ONLY       14   1364         102.6           34.7    2.976      [1.59-5.56] 1.34e-03
+           HF_ONLY     EPLERENONE_ONLY HCP_ONLY        3    541          55.5           34.7    1.600      [0.49-5.23] 4.42e-01
+           HF_ONLY     SPIRO_PLUS_LOOP HCP_ONLY       14   2281          61.4           34.7    1.772      [0.95-3.31] 9.32e-02
+           HF_ONLY     EPLER_PLUS_LOOP HCP_ONLY       11    583         188.7           34.7    5.518     [2.78-10.95] 2.83e-05
+           HF_ONLY SPIRONOLACTONE_ONLY   FEMALE        8    712         112.4           31.1    3.642      [1.59-8.35] 4.95e-03
+           HF_ONLY     EPLERENONE_ONLY   FEMALE        4    130         307.7           31.1   10.175     [3.41-30.34] 1.17e-03
+           HF_ONLY     SPIRO_PLUS_LOOP   FEMALE       14   1346         104.0           31.1    3.369      [1.69-6.74] 9.69e-04
+           HF_ONLY     EPLER_PLUS_LOOP   FEMALE        0    126           0.0           31.1    1.235     [0.07-20.56] 1.00e+00
+           HF_ONLY SPIRONOLACTONE_ONLY     MALE        6   1116          53.8           41.4    1.301      [0.54-3.14] 6.20e-01
+           HF_ONLY     EPLERENONE_ONLY     MALE        1    509          19.6           41.4    0.474      [0.06-3.49] 7.19e-01
+           HF_ONLY     SPIRO_PLUS_LOOP     MALE        5   1775          28.2           41.4    0.680      [0.26-1.76] 5.25e-01
+           HF_ONLY     EPLER_PLUS_LOOP     MALE        8    545         146.8           41.4    3.586      [1.63-7.88] 4.15e-03
+          HTN_ONLY SPIRONOLACTONE_ONLY      ALL       19   4202          45.2           31.4    1.442      [0.87-2.38] 1.49e-01
+          HTN_ONLY     EPLERENONE_ONLY      ALL        1    498          20.1           31.4    0.639      [0.09-4.60] 1.00e+00
+          HTN_ONLY SPIRONOLACTONE_ONLY HCP_ONLY       14   2466          56.8           30.2    1.886      [1.01-3.52] 5.71e-02
+          HTN_ONLY     EPLERENONE_ONLY HCP_ONLY        0    331           0.0           30.2    0.491      [0.03-8.03] 6.26e-01
+          HTN_ONLY SPIRONOLACTONE_ONLY   FEMALE       12   2446          49.1           38.7    1.269      [0.68-2.37] 4.88e-01
+          HTN_ONLY     EPLERENONE_ONLY   FEMALE        1    163          61.3           38.7    1.588     [0.22-11.54] 4.73e-01
+          HTN_ONLY SPIRONOLACTONE_ONLY     MALE        4   1513          26.4           19.1    1.385      [0.47-4.12] 5.34e-01
+          HTN_ONLY     EPLERENONE_ONLY     MALE        0    306           0.0           19.1    0.828     [0.05-13.80] 1.00e+00
+CKD_T2D_FINERENONE     FINERENONE_ONLY      ALL        0      4           0.0            4.6  229.144  [11.43-4594.09] 1.00e+00
+CKD_T2D_FINERENONE     FINERENONE_ONLY HCP_ONLY        0      4           0.0            4.2  236.309  [11.03-5062.47] 1.00e+00
+CKD_T2D_FINERENONE     FINERENONE_ONLY   FEMALE        0      0           0.0            7.4 1240.077 [22.83-67350.24] 1.00e+00
+CKD_T2D_FINERENONE     FINERENONE_ONLY     MALE        0      2           0.0            2.3  699.640 [26.33-18589.28] 1.00e+00
+
+=== PART 2: RECORD-LEVEL DEDUPLICATION & SAME-DRUG-OBJECT BINDING AUDIT ===
+          drug  raw_records  unique_safetyreportid  unique_demo_date_keys  same_drug_indication_verified  role_1_primary_suspect  role_2_concomitant  role_3_interacting                                                                                                       top_leaked_indications
+SPIRONOLACTONE           60                     60                     57                             39                      22                  36                   2 [('MISSING', 9), ('OEDEMA', 5), ('PRODUCT USED FOR UNKNOWN INDICATION', 3), ('FLUID RETENTION', 1), ('DIURETIC THERAPY', 1)]
+    EPLERENONE           19                     19                     19                              8                      13                   6                   0                                                                 [('MISSING', 7), ('PRODUCT USED FOR UNKNOWN INDICATION', 4)]
+
+=== PART 3: MUTUALLY EXCLUSIVE APREMILAST PSORIASIS AUDIT ===
+        outcome  ap_cases  ap_n  ctrl_cases  ctrl_n   ROR       CI_95     p_val
+ Hypothyroidism        11 63822         112   94515 0.145 [0.08-0.27]  8.29e-15
+Hyperthyroidism         9 63822          39   94515 0.342 [0.17-0.70]  1.84e-03
+Hypertension_NC       208 63822        1046   94515 0.292 [0.25-0.34]  3.59e-74
+    Diabetes_NC       127 63822         835   94515 0.224 [0.19-0.27]  1.76e-76
+   Osteoarth_NC        40 63822         734   94515 0.080 [0.06-0.11] 4.25e-114
