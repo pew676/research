@@ -1,0 +1,414 @@
+{
+  "n_cases": 39,
+  "literature_ref_counts": [
+    [
+      "Golonko J, Bien B. Falls in an elderly person with multiple diseases. Medycyna po dyplomie. 2021;11:98-105",
+      2
+    ],
+    [
+      "Golonko J, Bien B. Falls in an elderly person with multiple diseases. MEDICINE AFTER DIPLOMA. 2021 Nov 30;98-105.",
+      2
+    ],
+    [
+      "Golonko.J,Bien B. Falls in an elderly person with multiple diseases. Medycyna po dyplomie. 2021;11:98-105",
+      1
+    ],
+    [
+      "Golonko J, Bien B. Falls in the elderly with multimorbidity.. Postgraduate Medicine. 2021;30(11):98-105",
+      1
+    ],
+    [
+      "Golonko J, Bien B. Falls in an older comorbid woman. Medycyna po Dyplomie. 2021;30(11)",
+      1
+    ],
+    [
+      "Golonko J, Bien B, Justya G. Upadki u starszej osoby z wielochorobowoscia [Falls in an older multimorbid woman/ Upadki in an elderly person ",
+      1
+    ],
+    [
+      "GOLONKO J, BIEN B. Falls in an elderly person with multiple diseases. MEDICINE AFTER DIPLOMA. 2021;98-105.",
+      1
+    ],
+    [
+      "Golonko J, Bien B. Falls in an elderly person with multiple diseases. Medical Tribune Polska Sp.. 2021;unk:98-105",
+      1
+    ],
+    [
+      "Unknown. Falls in an elderly person with multiple diseases. MEDYCYNA PO DYPLOMIE.. 2021;(11):36836",
+      1
+    ],
+    [
+      "Golonko J, Bien B. Upadki u starszej osoby z wielochorobowo?ci?. Medycyna po Dyplomie. 2021 NOV 30;98-105.",
+      1
+    ],
+    [
+      "Golonkoi J, Bien B. Falls in an older comorbid woman. Medicine after Diploma. 2021;30(11):",
+      1
+    ],
+    [
+      "Golonkoi J, Bien B. Falls in an older comorbid woman. Medycyna po Dyplomie. 2021;30(11):",
+      1
+    ],
+    [
+      "Golonko J.. Falls in an elderly person with multiple diseases. MEDICINE AFTER DIPLOMA. 2021;11:36836; Golonko J, Bien B. Upadki u starszej o",
+      1
+    ],
+    [
+      "Golonko J.Falls in an elderly person with multiple diseases.MEDICINE AFTER DIPLOMA. 2021;11:.",
+      1
+    ]
+  ],
+  "cases": [
+    {
+      "safetyreportid": "10935401",
+      "receivedate": "20150320",
+      "country": "DE",
+      "sender": "FDA-Public Use",
+      "companynumb": "DE-ARIAD-2014DE003406",
+      "qualification": "1",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "19258605",
+      "receivedate": "20210514",
+      "country": "CA",
+      "sender": "FDA-Public Use",
+      "companynumb": "CA-JNJFOC-20210517814",
+      "qualification": "3",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "20116083",
+      "receivedate": "20211126",
+      "country": "EU",
+      "sender": "AUROBINDO",
+      "companynumb": "EU-BAUSCH-BL-2021-036935",
+      "qualification": "1",
+      "literaturereference": "Golonko.J,Bien B. Falls in an elderly person with multiple diseases. Medycyna po dyplomie. 2021;11:98-105"
+    },
+    {
+      "safetyreportid": "20156848",
+      "receivedate": "20211207",
+      "country": "PL",
+      "sender": "BOEHRINGER INGELHEIM",
+      "companynumb": "PL-BAUSCH-BL-2021-036935",
+      "qualification": "1",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "20161035",
+      "receivedate": "20211208",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": "PL-MYLANLABS-2021M1088905",
+      "qualification": "3",
+      "literaturereference": "Golonko J, Bien B. Falls in the elderly with multimorbidity.. Postgraduate Medicine. 2021;30(11):98-105"
+    },
+    {
+      "safetyreportid": "20168229",
+      "receivedate": "20211210",
+      "country": "EU",
+      "sender": "RANBAXY",
+      "companynumb": "EU-SUN PHARMACEUTICAL INDUSTRIES LTD-2021RR-320022",
+      "qualification": "1",
+      "literaturereference": "Golonko J, Bien B. Falls in an older comorbid woman. Medycyna po Dyplomie. 2021;30(11)"
+    },
+    {
+      "safetyreportid": "20189768",
+      "receivedate": "20211215",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": "PL-NOVARTISPH-NVSC2021PL276127",
+      "qualification": "3",
+      "literaturereference": "Golonko J, Bien B, Justya G. Upadki u starszej osoby z wielochorobowoscia [Falls in an older multimorbid woman/ Upadki in an elderly person with multiple]. MEDICINE AFTER DIPLOMA [MEDYCYNA PO DYPLOMIE]. 2021;30(11):1231-812"
+    },
+    {
+      "safetyreportid": "20198664",
+      "receivedate": "20211217",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": "PL-LUPIN PHARMACEUTICALS INC.-2021-24580",
+      "qualification": "3",
+      "literaturereference": "Golonko J, Bien B. Falls in an elderly person with multiple diseases. Medycyna po dyplomie. 2021;11:98-105"
+    },
+    {
+      "safetyreportid": "20221436",
+      "receivedate": "20211223",
+      "country": "EU",
+      "sender": "SANOFI AVENTIS",
+      "companynumb": "EU-SA-SAC20211207000263",
+      "qualification": "3",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "20221696",
+      "receivedate": "20211223",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": "PL-EMA-DD-20211210-shaik_i-100348",
+      "qualification": "1",
+      "literaturereference": "GOLONKO J, BIEN B. Falls in an elderly person with multiple diseases. MEDICINE AFTER DIPLOMA. 2021;98-105."
+    },
+    {
+      "safetyreportid": "20223656",
+      "receivedate": "20211223",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": "PL-TopRidge-2021TR003891",
+      "qualification": "1",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "20232786",
+      "receivedate": "20211227",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": "PL-GLAXOSMITHKLINE-PLCH2021GSK086459",
+      "qualification": "1",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "20235937",
+      "receivedate": "20211228",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": "PL-TEVA-2021-PL-1994457",
+      "qualification": "1",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "20237544",
+      "receivedate": "20211228",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": "PL-NOVARTISPH-NVSC2021PL292530",
+      "qualification": "1",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "20245077",
+      "receivedate": "20211229",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": "PL-VALIDUS PHARMACEUTICALS LLC-PL-VDP-2021-014735",
+      "qualification": "3",
+      "literaturereference": "Golonko J, Bien B. Falls in an elderly person with multiple diseases. Medical Tribune Polska Sp.. 2021;unk:98-105"
+    },
+    {
+      "safetyreportid": "20257515",
+      "receivedate": "20211230",
+      "country": "NL",
+      "sender": "FDA-Public Use",
+      "companynumb": "PL-GLAXOSMITHKLINE-PL2021EME244207",
+      "qualification": "3",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "20281162",
+      "receivedate": "20220103",
+      "country": "EU",
+      "sender": "INSUD PHARMA",
+      "companynumb": null,
+      "qualification": "1",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "20290850",
+      "receivedate": "20220104",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": "PL-TEVA-2021-PL-1994928",
+      "qualification": "1",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "20310967",
+      "receivedate": "20220107",
+      "country": "EU",
+      "sender": "BAUSCH AND LOMB",
+      "companynumb": "EU-BAUSCH-BL-2021-036935",
+      "qualification": "1",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "20398568",
+      "receivedate": "20220131",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": null,
+      "qualification": "1",
+      "literaturereference": "Unknown. Falls in an elderly person with multiple diseases. MEDYCYNA PO DYPLOMIE.. 2021;(11):36836"
+    },
+    {
+      "safetyreportid": "20478894",
+      "receivedate": "20220216",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": null,
+      "qualification": "3",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "20591871",
+      "receivedate": "20220314",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": "PL-KRKA-PL2021K16243LIT",
+      "qualification": "1",
+      "literaturereference": "Golonko J, Bien B. Upadki u starszej osoby z wielochorobowo?ci?. Medycyna po Dyplomie. 2021 NOV 30;98-105."
+    },
+    {
+      "safetyreportid": "20697924",
+      "receivedate": "20220412",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": "PL-TopRidge-C2022TR000140",
+      "qualification": "1",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "21921653",
+      "receivedate": "20230127",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": "PL-GLAXOSMITHKLINE-PL2021EME244207",
+      "qualification": "1",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "22699957",
+      "receivedate": "20230713",
+      "country": "EU",
+      "sender": "EMD SERONO INC",
+      "companynumb": null,
+      "qualification": "1",
+      "literaturereference": "Golonkoi J, Bien B. Falls in an older comorbid woman. Medicine after Diploma. 2021;30(11):"
+    },
+    {
+      "safetyreportid": "22701702",
+      "receivedate": "20230713",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": "PL-KRKA-PL2021K16243LIT",
+      "qualification": "1",
+      "literaturereference": "Golonkoi J, Bien B. Falls in an older comorbid woman. Medycyna po Dyplomie. 2021;30(11):"
+    },
+    {
+      "safetyreportid": "22710508",
+      "receivedate": "20230717",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": "PL-LUPIN PHARMACEUTICALS INC.-2021-24580",
+      "qualification": "3",
+      "literaturereference": "Golonko J, Bien B. Falls in an elderly person with multiple diseases. Medycyna po dyplomie. 2021;11:98-105"
+    },
+    {
+      "safetyreportid": "22954627",
+      "receivedate": "20230918",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": "PL-EMA-DD-20211210-shaik_i-100348",
+      "qualification": "1",
+      "literaturereference": "Golonko J, Bien B. Falls in an elderly person with multiple diseases. MEDICINE AFTER DIPLOMA. 2021 Nov 30;98-105."
+    },
+    {
+      "safetyreportid": "22958829",
+      "receivedate": "20230919",
+      "country": "PL",
+      "sender": "FDA-Public Use",
+      "companynumb": "PL-EMA-DD-20211210-shaik_i-100348",
+      "qualification": "1",
+      "literaturereference": "Golonko J, Bien B. Falls in an elderly person with multiple diseases. MEDICINE AFTER DIPLOMA. 2021 Nov 30;98-105."
+    },
+    {
+      "safetyreportid": "23130071",
+      "receivedate": "20231031",
+      "country": "PL",
+      "sender": "SANDOZ",
+      "companynumb": "PL-002147023-NVSC2021PL276127",
+      "qualification": "1",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "25041511",
+      "receivedate": "20250305",
+      "country": "PL",
+      "sender": "Haleon PLC",
+      "companynumb": "PL-GLAXOSMITHKLINE-PLCH2021GSK086459",
+      "qualification": "1",
+      "literaturereference": "Golonko J.. Falls in an elderly person with multiple diseases. MEDICINE AFTER DIPLOMA. 2021;11:36836; Golonko J, Bien B. Upadki u starszej osoby z wielochorobowo ci . Medycyna po Dyplomie. 2021 NOV 30;98-105.??.; Golonko J.Falls in an elderly person with multiple diseases..MEDICINE AFTER DIPLOMA.2021.11; Golonko J, Bien B.Upadki u starszej osoby z wielochorobowosci.Medycyna po Dyplomie.2021.98-105"
+    },
+    {
+      "safetyreportid": "26050849",
+      "receivedate": "20251116",
+      "country": "EU",
+      "sender": "BAXTER",
+      "companynumb": "EU-AstraZeneca-2022A009159",
+      "qualification": "3",
+      "literaturereference": "Golonko J.Falls in an elderly person with multiple diseases.MEDICINE AFTER DIPLOMA. 2021;11:."
+    },
+    {
+      "safetyreportid": "26074967",
+      "receivedate": "20251121",
+      "country": "EU",
+      "sender": "COSETTE PHARMACEUTICALS INC",
+      "companynumb": "EU-SA-SAC20211207000263",
+      "qualification": "1",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "27127407",
+      "receivedate": "20260816",
+      "country": "EU",
+      "sender": "SANDOZ",
+      "companynumb": "EU-BAUSCH-BL-2021-036935",
+      "qualification": "3",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "4463873-2",
+      "receivedate": "20040929",
+      "country": null,
+      "sender": "FDA-Public Use",
+      "companynumb": "PERI00201004051",
+      "qualification": "1",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "6304113-9",
+      "receivedate": "20090806",
+      "country": "UNITED STATES",
+      "sender": "FDA-Public Use",
+      "companynumb": "2008AL010635",
+      "qualification": null,
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "6902545-9",
+      "receivedate": "20100730",
+      "country": "UNITED STATES",
+      "sender": "FDA-Public Use",
+      "companynumb": "2010AC000479",
+      "qualification": null,
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "7290211-2",
+      "receivedate": "20110214",
+      "country": "FRANCE",
+      "sender": "FDA-Public Use",
+      "companynumb": "PHHY2011FR10542",
+      "qualification": "3",
+      "literaturereference": ""
+    },
+    {
+      "safetyreportid": "7299648-9",
+      "receivedate": "20110209",
+      "country": "DENMARK",
+      "sender": "FDA-Public Use",
+      "companynumb": "1000018680",
+      "qualification": "3",
+      "literaturereference": ""
+    }
+  ]
+}

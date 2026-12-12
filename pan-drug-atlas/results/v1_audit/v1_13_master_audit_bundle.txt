@@ -1,0 +1,82 @@
+========================================================================================
+PAN-DRUG GENETIC & PHARMACOVIGILANCE ATLAS — MASTER AUDIT BUNDLE (v1_13)
+========================================================================================
+
+[1] UNIVERSE & STRICT CIS-GATE ATTRITION (v1_01, v1_05, v1_06)
+  Open Targets Release          : 26.12
+  Approved Drugs Screened       : 2,655
+  Unique Human Drug Targets     : 1,042
+  Clinical Diseases Screened    : 214 (32 nodes mapped to 16 Tier-2 Silent Killer slots)
+  Raw Coloc Rows (H4 >= 0.70)   : 345,658
+  Strict Cis Rows (±500 kb)     : 296,349
+    - eqtl  : raw=145,891 | cis=145,235 | purged=   656 (  0.4%)
+    - sqtl  : raw=112,105 | cis=111,757 | purged=   348 (  0.3%)
+    - pqtl  : raw= 49,530 | cis=  1,388 | purged=48,142 ( 97.2%)
+    - sceqtl: raw= 38,132 | cis= 37,969 | purged=   163 (  0.4%)
+  Unique Cis Gene-Disease Pairs : 4,166 (667 genes x 184 diseases)
+  Tier-2 L2G Attrition          : {"L2G_DOMINANT_STRONG": 132, "L2G_LIKELY_BYSTANDER": 87, "L2G_DOMINANT_MODERATE": 28, "L2G_SECONDARY_CANDIDATE": 5}
+  Atlas Polarity Audit          : {"EQTL_ONLY": 1077, "WEAK_OR_MIXED_SIGN": 292, "CONCORDANT_PQTL_AND_EQTL": 37, "PQTL_ONLY_CHECK_SHEDDING": 36, "PQTL_EQTL_SIGN_CONFLICT": 24}
+  Tier-2 Gold Silent Killers    : 80 (Repurposing=47, Safety=33)
+  Tier-1 Clean L2G Atlas Pairs  : 636
+
+[2] FLAGSHIP COHORT-OVERLAP INDEPENDENCE AUDIT (v1_11)
+  ACE      -> Alzheimer disease            | studies=13 (FG_R12=0, NonFG=9) | maxCases=128,681 | maxH4=0.9999
+  EGFR     -> Alzheimer disease            | studies= 4 (FG_R12=0, NonFG=2) | maxCases=128,681 | maxH4=0.9974
+  GHR      -> atrial fibrillation          | studies= 6 (FG_R12=2, NonFG=1) | maxCases=275,950 | maxH4=0.9994
+  IGF1R    -> atrial fibrillation          | studies=11 (FG_R12=0, NonFG=6) | maxCases=275,950 | maxH4=0.9915
+  MME      -> Alzheimer disease            | studies= 3 (FG_R12=0, NonFG=1) | maxCases=128,681 | maxH4=1.0000
+  PCSK9    -> abdominal aortic aneurysm    | studies= 2 (FG_R12=0, NonFG=2) | maxCases= 39,221 | maxH4=1.0000
+  TNFSF11  -> hypothyroidism               | studies=13 (FG_R12=0, NonFG=6) | maxCases=221,596 | maxH4=0.9927
+
+[3] UNTRUNCATED ±500 kb OFFICIAL R coloc::coloc.abf 5-POINT PRIOR GRIDS (v1_12 + v1_12c)
+  GHR_AFib_Atrial            | I9_AF x QTD000251 | nSNPs=3071 | H4(1e-5)=0.0399 | H4(1e-6)=0.0041 | H4(5e-7)=0.0021 | BF=  0.35 | IV=rs1158294 (F=13.6) OR=1.252 [1.075-1.458]
+  GHR_AFib_LV                | I9_AF x QTD000256 | nSNPs=3065 | H4(1e-5)=0.0575 | H4(1e-6)=0.0061 | H4(5e-7)=0.0030 | BF=  0.94 | IV=rs2972781 (F=8.1) OR=1.011 [0.901-1.134]
+  IGF1R_AFib_LV              | I9_AF x QTD000256 | nSNPs=4291 | H4(1e-5)=0.9779 | H4(1e-6)=0.8157 | H4(5e-7)=0.6888 | BF=209.83 | IV=rs7166287 (F=25.7) OR=0.872 [0.810-0.938]
+  ACE_AD_Cortex              | G6_ALZHEIMER x QTD000181 | nSNPs=1324 | H4(1e-5)=0.4162 | H4(1e-6)=0.0665 | H4(5e-7)=0.0344 | BF=  7.08 | IV=rs4293 (F=12.1) OR=0.820 [0.712-0.944]
+  ACE_AD_Blood               | G6_ALZHEIMER x QTD000356 | nSNPs=1601 | H4(1e-5)=0.1346 | H4(1e-6)=0.0153 | H4(5e-7)=0.0077 | BF=  2.48 | IV=rs147985248 (F=10.1) OR=0.852 [0.712-1.018]
+  EGFR_AD_Cortex             | G6_ALZHEIMER x QTD000181 | nSNPs=3465 | H4(1e-5)=0.0069 | H4(1e-6)=0.0007 | H4(5e-7)=0.0003 | BF=  1.08 | IV=rs79806077 (F=7.3) OR=1.302 [0.965-1.758]
+  PCSK9_AAA_Liver            | I9_ABAORTANEUR x QTD000266 | nSNPs=3341 | H4(1e-5)=0.1591 | H4(1e-6)=0.0186 | H4(5e-7)=0.0094 | BF=  1.79 | IV=rs1165287 (F=22.3) OR=1.179 [1.044-1.332]
+  TNFSF11_AIHT_Blood         | status=INSUFFICIENT_SNPS | nSNPs=0
+  TNFSF11_AIHT_Thyroid       | status=INSUFFICIENT_SNPS | nSNPs=0
+  ACE_AD_NerveTibial         | G6_ALZHEIMER x QTD000286 | nSNPs=1595 | H4(1e-5)=0.9641 | H4(1e-6)=0.7289 | H4(5e-7)=0.5734 | BF= 50.07 | IV=rs7213524 (F=26.9) OR=0.957 [0.845-1.084]
+  ACE_AD_Cerebellum          | G6_ALZHEIMER x QTD000166 | nSNPs=1512 | H4(1e-5)=0.9742 | H4(1e-6)=0.7909 | H4(5e-7)=0.6541 | BF=101.86 | IV=rs4308 (F=22.0) OR=0.837 [0.758-0.925]
+  ACE_AD_SkinSuprapubic      | G6_ALZHEIMER x QTD000311 | nSNPs=1595 | H4(1e-5)=0.5659 | H4(1e-6)=0.1153 | H4(5e-7)=0.0612 | BF= 10.28 | IV=rs4311 (F=14.6) OR=0.708 [0.563-0.891]
+  TNFSF11_AIHT_LCL           | E4_HYTHY_AI_STRICT x QTD000221 | nSNPs=2760 | H4(1e-5)=0.9155 | H4(1e-6)=0.5199 | H4(5e-7)=0.3513 | BF= 47.69 | IV=rs9533095 (F=23.0) OR=0.962 [0.932-0.994]
+  GHR_AFib_ColonTransverse   | I9_AF x QTD000231 | nSNPs=3055 | H4(1e-5)=0.0859 | H4(1e-6)=0.0093 | H4(5e-7)=0.0047 | BF=  1.43 | IV=rs112396412 (F=8.8) OR=1.075 [0.971-1.189]
+  EGFR_AD_Cerebellum         | G6_ALZHEIMER x QTD000166 | nSNPs=3557 | H4(1e-5)=0.0539 | H4(1e-6)=0.0057 | H4(5e-7)=0.0028 | BF=  4.51 | IV=rs78031751 (F=17.9) OR=1.188 [1.028-1.372]
+
+[4] V4-GRADE STREAMED FAERS KEY CONTRASTS (v1_09 + v1_11 GATE 7)
+  Demographics:
+    HF_Sacubitril       : N=34,261, medAge=69.0, %F=35.4, %HCP=44.3, %Role1=94.2
+    HF_ACEi_Only        : N=9,277, medAge=73.0, %F=42.2, %HCP=74.7, %Role1=39.5
+    HF_ARB_Only         : N=5,769, medAge=75.0, %F=46.7, %HCP=74.4, %Role1=38.3
+    Acro_Pegv_Only      : N=1,761, medAge=57.0, %F=60.2, %HCP=55.9, %Role1=98.4
+    Acro_Pegv_Plus_SSA  : N=1,000, medAge=53.0, %F=55.3, %HCP=60.0, %Role1=65.5
+    Acro_SSA_Only       : N=6,675, medAge=56.0, %F=58.6, %HCP=47.2, %Role1=99.3
+  Key ROR Contrasts:
+    HF_Sacubitril_vs_ARB             | ALL_dedup           | Strict_Dementia_AD | 110/33786 vs  12/ 5644 | ROR= 1.53 [0.84-2.78] p=1.94e-01
+    HF_Sacubitril_vs_ARB             | HCP_dedup           | Strict_Dementia_AD |  56/14992 vs   7/ 4191 | ROR= 2.24 [1.02-4.92] p=4.55e-02
+    HF_Sacubitril_vs_ARB             | Age65plus_HCP_dedup | Strict_Dementia_AD |  27/ 6410 vs   7/ 2820 | ROR= 1.70 [0.74-3.91] p=2.64e-01
+    HF_Sacubitril_vs_ARB             | Role1_dedup         | Strict_Dementia_AD | 107/31861 vs   4/ 2148 | ROR= 1.81 [0.67-4.91] p=3.26e-01
+    HF_Sacubitril_vs_ARB             | Role1_HCP_dedup     | Broad_Cognitive    | 182/13568 vs   8/ 1759 | ROR= 2.98 [1.46-6.05] p=7.76e-04
+    HF_ACEi_NonCNS_vs_ARB            | ALL_dedup           | Strict_Dementia_AD |  11/ 4925 vs  12/ 5644 | ROR= 1.05 [0.46-2.38] p=1.00e+00
+    HF_ACEi_NonCNS_vs_ARB            | Age65plus_HCP_dedup | Strict_Dementia_AD |   5/ 1894 vs   7/ 2820 | ROR= 1.06 [0.34-3.36] p=1.00e+00
+    HF_ACEi_NonCNS_vs_ARB            | Role1_HCP_dedup     | Strict_Dementia_AD |   1/ 1399 vs   2/ 1759 | ROR= 0.63 [0.06-6.94] p=1.00e+00
+    HF_ACEi_CNS_Penetrating_vs_ARB   | HCP_dedup           | Strict_Dementia_AD |  37/ 3334 vs   7/ 4191 | ROR= 6.71 [2.99-15.07] p=1.01e-07
+    HF_ACEi_CNS_Penetrating_vs_ARB   | Age65plus_HCP_dedup | Strict_Dementia_AD |  32/ 2119 vs   7/ 2820 | ROR= 6.16 [2.71-13.99] p=7.01e-07
+    HF_ACEi_CNS_Penetrating_vs_ARB   | Role1_HCP_dedup     | Strict_Dementia_AD |  16/ 1503 vs   2/ 1759 | ROR= 9.45 [2.17-41.18] p=2.10e-04
+    HF_ACEi_CNS_vs_NonCNS_Direct     | Role1_HCP_dedup     | Strict_Dementia_AD |  16/ 1503 vs   1/ 1399 | ROR=15.04 [1.99-113.58] p=3.02e-04
+    Acro_PegvPlusSSA_vs_SSAOnly      | ALL_dedup           | AFib_Flutter       |  48/  998 vs  36/ 6486 | ROR= 9.05 [5.84-14.02] p=2.14e-21
+    Acro_PegvPlusSSA_vs_SSAOnly      | HCP_dedup           | AFib_Flutter       |  33/  599 vs  19/ 3017 | ROR= 9.20 [5.19-16.29] p=2.60e-14
+    Acro_PegvPlusSSA_vs_SSAOnly      | Role1_dedup         | AFib_Flutter       |   2/  655 vs  34/ 6439 | ROR= 0.58 [0.14-2.41] p=7.70e-01
+    Acro_PegvPlusSSA_vs_SSAOnly      | Role1_HCP_dedup     | AFib_Flutter       |   1/  375 vs  19/ 2979 | ROR= 0.42 [0.06-3.12] p=7.18e-01
+    Acro_PegvOnly_vs_SSAOnly         | Role1_dedup         | AFib_Flutter       |   8/ 1724 vs  34/ 6439 | ROR= 0.88 [0.41-1.90] p=8.51e-01
+
+[5] GATE 7 EXACT FORENSIC COUNTS (HF CNS-ACEi STRICT DEMENTIA)
+  Total=39 | Poland(PL)=22 | Generic EU=9 | Other=8 | AnyLitRef=16 | Golonko&Bien2021=16 | Dec2021=13 | DistinctCompanyPrefixes(Golonko)=11
+
+[6] GENERATED PUBLICATION FIGURES (300 DPI PNG + PDF)
+  fig1_genetic_audit_funnel.png                  |  293.5 KB
+  fig2_untruncated_coloc_and_mr.png              |  482.8 KB
+  fig3_faers_gates5_and_6_forensics.png          |  388.6 KB
+  fig4_gate7_ramipril_literature_forensics.png   |  403.3 KB
