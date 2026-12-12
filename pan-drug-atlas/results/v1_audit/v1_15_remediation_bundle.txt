@@ -1,0 +1,213 @@
+========================================================================================
+PAN-DRUG ATLAS V1.1 PEER-REVIEW REMEDIATION BUNDLE (v1_15)
+========================================================================================
+
+========================================================================================
+[MODULE 1] GATE 1-2 LOCUS-LEVEL AUDIT, APPROVED-PAIR ENRICHMENT, S1 & S2 VERIFICATION
+========================================================================================
+
+--- 1A. Row-Level vs. Unique Pair & Unique QTL-Locus Cis-Purge Audit ---
+  pqtl   | Rows:   1,388/ 49,530 ( 97.2% purged) | Unique Gene-Disease:  382/7,949 ( 95.2% purged) | Unique Gene-LeadVar:   187/1,290 ( 85.5% purged)
+  eqtl   | Rows: 145,235/145,891 (  0.4% purged) | Unique Gene-Disease: 3,444/3,658 (  5.9% purged) | Unique Gene-LeadVar: 7,262/7,366 (  1.4% purged)
+  sqtl   | Rows: 111,757/112,105 (  0.3% purged) | Unique Gene-Disease: 2,065/2,178 (  5.2% purged) | Unique Gene-LeadVar: 4,780/4,836 (  1.2% purged)
+  sceqtl | Rows:  37,969/ 38,132 (  0.4% purged) | Unique Gene-Disease: 1,427/1,473 (  3.1% purged) | Unique Gene-LeadVar: 1,713/1,740 (  1.6% purged)
+
+--- 1B. Empirical Trans-pQTL Pleiotropy Hubs (Top 10 Lead Variants by # Distinct Targets) ---
+  17_7176997_C_T           | distinct_druggable_proteins= 28 | diseases=  2 | coloc_rows=   84
+  2_27508073_T_C           | distinct_druggable_proteins= 24 | diseases= 36 | coloc_rows=4,428
+  17_7203059_G_A           | distinct_druggable_proteins= 24 | diseases=  2 | coloc_rows=   48
+  8_105569300_A_T          | distinct_druggable_proteins= 20 | diseases=  4 | coloc_rows=  500
+  12_111446804_T_C         | distinct_druggable_proteins= 18 | diseases= 76 | coloc_rows=7,723
+  14_94378610_C_T          | distinct_druggable_proteins= 13 | diseases= 19 | coloc_rows=  954
+  10_17833858_T_G          | distinct_druggable_proteins= 11 | diseases=  1 | coloc_rows=   11
+  1_179557079_C_T          | distinct_druggable_proteins= 10 | diseases=  1 | coloc_rows=   10
+  12_111388673_A_AAATT     | distinct_druggable_proteins=  9 | diseases= 76 | coloc_rows=3,179
+  19_55027704_T_G          | distinct_druggable_proteins=  9 | diseases=  2 | coloc_rows=   60
+
+--- 1C. Positive-Control Enrichment: Known Approved Gene-Disease Pairs Before vs After Gates 1 & 2 ---
+  Stage0_Raw_Coloc_AllModalities_H4>=0.70    | total_pairs=11,821 | approved_known= 700 ( 5.92%)
+  Stage0b_Raw_pQTL_Only_H4>=0.70             | total_pairs=7,949 | approved_known= 402 ( 5.06%)
+  Stage1_StrictCis_AllModalities_H4>=0.70    | total_pairs=4,166 | approved_known= 367 ( 8.81%)
+  Stage1b_StrictCis_pQTL_Only_H4>=0.70       | total_pairs=  382 | approved_known=  55 (14.40%)
+  Stage2_Cis_H4>=0.80_Replicated_AllL2G      | total_pairs=1,630 | approved_known= 191 (11.72%)
+  Stage3_Cis_Repl_L2G_Dom>=0.25              | total_pairs=  874 | approved_known= 148 (16.93%)
+  Stage3b_Cis_Repl_L2G_Strong>=0.50          | total_pairs=  713 | approved_known= 135 (18.93%)
+  Stage3c_L2G_Bystanders_Only                | total_pairs=  707 | approved_known=  40 ( 5.66%)
+
+--- 1D. Exact Funnel Accounting & S1 Consistency Check (PSMA4, ESR2, ERBB2, L2G>=0.50) ---
+  Cis unique gene-disease pairs (raw v1_05)                   : 4,166
+  After non-disease trait purge (v1_06 audited)               : 4,146
+  H4 >= 0.80 & Replicated (FG+nonFG or >=2 nonFG)             : 1,630
+  + Strictly NOVEL (ontology-checked) & not withdrawn         : 1,444
+  + Directional clinical role (Repurp or Safety)              : 852
+  + L2G Dominant (Strong or Moderate, >=0.25) [unique gene-dis]: 450
+  Tier-1 CSV rows (gene x disease x role)                     : 636
+  Tier-1 unique gene-disease pairs (ignoring dual-MoA split)  : 450
+  Tier-1 rows with L2G >= 0.50                                : 550
+  Tier-2 Gold CSV rows (slot x gene x role)                   : 80
+  Tier-2 Gold unique (slot x gene)                            : 71
+  Tier-2 Gold rows with L2G >= 0.50                           : 67
+
+  Checking PSMA4 / ESR2 / ERBB2 / CHRNA3 / HMGCR / PCSK9 inside S1 (v1_06_tier2_gold_shortlist.csv):
+    coronary_artery_disease | PCSK9   | REPURPOSING_CANDIDATE | L2G=0.93 | top_gene=PCSK9:0.93 | verdict=L2G_DOMINANT_STRONG
+    chronic_kidney_disease | ERBB2   | REPURPOSING_CANDIDATE | L2G=0.85 | top_gene=ERBB2:0.85 | verdict=L2G_DOMINANT_STRONG
+    aortic_aneurysm        | PCSK9   | REPURPOSING_CANDIDATE | L2G=0.84 | top_gene=PCSK9:0.84 | verdict=L2G_DOMINANT_STRONG
+    lung_cancer            | CHRNA3  | ON_TARGET_SAFETY_RISK | L2G=0.89 | top_gene=CHRNA5:0.89 | verdict=L2G_DOMINANT_STRONG
+    lung_cancer            | CHRNA4  | REPURPOSING_CANDIDATE | L2G=0.80 | top_gene=CHRNA4:0.80 | verdict=L2G_DOMINANT_STRONG
+    atrial_fibrillation    | ESR2    | ON_TARGET_SAFETY_RISK | L2G=0.64 | top_gene=SYNE2:0.66 | verdict=L2G_DOMINANT_STRONG
+    heart_failure          | ALDH2   | REPURPOSING_CANDIDATE | L2G=0.54 | top_gene=SH2B3:0.97 | verdict=L2G_DOMINANT_STRONG
+    coronary_artery_disease | ALDH2   | REPURPOSING_CANDIDATE | L2G=0.42 | top_gene=SH2B3:0.99 | verdict=L2G_DOMINANT_MODERATE
+    ischemic_stroke        | ALDH2   | REPURPOSING_CANDIDATE | L2G=0.39 | top_gene=SH2B3:0.98 | verdict=L2G_DOMINANT_MODERATE
+    aortic_aneurysm        | PSMA4   | REPURPOSING_CANDIDATE | L2G=0.33 | top_gene=CHRNA5:0.41 | verdict=L2G_DOMINANT_MODERATE
+    coronary_artery_disease | HMGCR   | REPURPOSING_CANDIDATE | L2G=0.78 | top_gene=HMGCR:0.78 | verdict=L2G_DOMINANT_STRONG
+    lung_cancer            | PSMA4   | REPURPOSING_CANDIDATE | L2G=0.66 | top_gene=CHRNA3:0.89 | verdict=L2G_DOMINANT_STRONG
+    aortic_aneurysm        | HMGCR   | ON_TARGET_SAFETY_RISK | L2G=0.56 | top_gene=HMGCR:0.56 | verdict=L2G_DOMINANT_STRONG
+    pneumonia_sepsis       | PSMA4   | REPURPOSING_CANDIDATE | L2G=0.41 | top_gene=CHRNA5:0.58 | verdict=L2G_DOMINANT_MODERATE
+    aortic_aneurysm        | CHRNA3  | ON_TARGET_SAFETY_RISK | L2G=0.26 | top_gene=CHRNA5:0.41 | verdict=L2G_DOMINANT_MODERATE
+
+  Rows in S1 where max-score top_l2g_gene != gene_symbol (mixed dominance across studies): 13/80
+    MIXED_L2G: lung_cancer            | CHRNA3   (L2G=0.89) vs peak_top=CHRNA5 (0.89)
+    MIXED_L2G: atrial_fibrillation    | ESR2     (L2G=0.64) vs peak_top=SYNE2 (0.66)
+    MIXED_L2G: atrial_fibrillation    | PSMB7    (L2G=0.62) vs peak_top=NEK6 (0.67)
+    MIXED_L2G: heart_failure          | ALDH2    (L2G=0.54) vs peak_top=SH2B3 (0.97)
+    MIXED_L2G: coronary_artery_disease | DHODH    (L2G=0.52) vs peak_top=HP (0.97)
+    MIXED_L2G: coronary_artery_disease | ALDH2    (L2G=0.42) vs peak_top=SH2B3 (0.99)
+    MIXED_L2G: ischemic_stroke        | ALDH2    (L2G=0.39) vs peak_top=SH2B3 (0.98)
+    MIXED_L2G: aortic_aneurysm        | PSMA4    (L2G=0.33) vs peak_top=CHRNA5 (0.41)
+    MIXED_L2G: coronary_artery_disease | GGCX     (L2G=0.27) vs peak_top=VAMP8 (0.32)
+    MIXED_L2G: lung_cancer            | PSMA4    (L2G=0.66) vs peak_top=CHRNA3 (0.89)
+    MIXED_L2G: coronary_artery_disease | CHRNB4   (L2G=0.47) vs peak_top=ADAMTS7 (0.67)
+    MIXED_L2G: pneumonia_sepsis       | PSMA4    (L2G=0.41) vs peak_top=CHRNA5 (0.58)
+    MIXED_L2G: aortic_aneurysm        | CHRNA3   (L2G=0.26) vs peak_top=CHRNA5 (0.41)
+
+--- 1E. S2 Flagship GWAS Deduplication by Publication/Consortium (Fixing Nested Meta-Analysis Counting) ---
+  ACE      -> Alzheimer disease          | raw_studies=13 (nonFG= 9) | distinct_nonFG_pubs= 8 ['Bellenguez C_2022', 'Bone WP_2021', 'EADB_2026', 'Nicolas A_2025', 'Marioni RE_2018'] | FG_R12=0
+  EGFR     -> Alzheimer disease          | raw_studies= 4 (nonFG= 2) | distinct_nonFG_pubs= 2 ['Bellenguez C_2022', 'Ge YJ_2024'] | FG_R12=0
+  GHR      -> atrial fibrillation        | raw_studies= 6 (nonFG= 1) | distinct_nonFG_pubs= 1 ['Verma A_2024'] | FG_R12=2
+  IGF1R    -> atrial fibrillation        | raw_studies=11 (nonFG= 6) | distinct_nonFG_pubs= 5 ['Verma A_2024', 'Roselli C_2018', 'Nielsen JB_2018', 'Koskeridis F_2024', 'Carcel-Marquez J_2022'] | FG_R12=0
+  MME      -> Alzheimer disease          | raw_studies= 3 (nonFG= 1) | distinct_nonFG_pubs= 1 ['EADB_2026'] | FG_R12=0
+  PCSK9    -> abdominal aortic aneurysm  | raw_studies= 2 (nonFG= 2) | distinct_nonFG_pubs= 2 ['Roychowdhury T_2023', 'Klarin D_2020'] | FG_R12=0
+  TNFSF11  -> hypothyroidism             | raw_studies=13 (nonFG= 6) | distinct_nonFG_pubs= 5 ['Liu R_2024', 'Verma A_2024', 'UK Biobank Whole-Genome Sequencing Consortium_2025', 'Mbatchou J_2021', 'Kichaev G_2018'] | FG_R12=0
+
+========================================================================================
+[MODULE 2] GATE 7 COMPLETE SENSITIVITY LADDER, SYMMETRIC COMPARATOR AUDIT & MH ADJUSTMENT
+========================================================================================
+
+--- 2A. Deep Inspection of Remaining PL/EU Non-Literature CNS-ACEi Dementia Cases ---
+  Golonko lit IDs=16 | Non-lit PL/EU=15 | Non-lit Other countries=8
+    PL/EU_NONLIT id=20156848 | date=20211207 | ctry=PL | age=83.0 | sex=2 | hcp=True | role1=True | comp=PL-BAUSCH-BL-2021-036935
+    PL/EU_NONLIT id=20221436 | date=20211223 | ctry=EU | age=83.0 | sex=2 | hcp=True | role1=False | comp=EU-SA-SAC20211207000263
+    PL/EU_NONLIT id=20223656 | date=20211223 | ctry=PL | age=None | sex=2 | hcp=True | role1=True | comp=PL-TopRidge-2021TR003891
+    PL/EU_NONLIT id=20232786 | date=20211227 | ctry=PL | age=83.0 | sex=2 | hcp=True | role1=True | comp=PL-GLAXOSMITHKLINE-PLCH2
+    PL/EU_NONLIT id=20235937 | date=20211228 | ctry=PL | age=None | sex=2 | hcp=True | role1=True | comp=PL-TEVA-2021-PL-1994457
+    PL/EU_NONLIT id=20237544 | date=20211228 | ctry=PL | age=None | sex=2 | hcp=True | role1=True | comp=PL-NOVARTISPH-NVSC2021PL
+    PL/EU_NONLIT id=20281162 | date=20220103 | ctry=EU | age=83.0 | sex=2 | hcp=True | role1=False | comp=None
+    PL/EU_NONLIT id=20290850 | date=20220104 | ctry=PL | age=83.0 | sex=2 | hcp=True | role1=True | comp=PL-TEVA-2021-PL-1994928
+    PL/EU_NONLIT id=20310967 | date=20220107 | ctry=EU | age=83.0 | sex=2 | hcp=True | role1=False | comp=EU-BAUSCH-BL-2021-036935
+    PL/EU_NONLIT id=20478894 | date=20220216 | ctry=PL | age=83.0 | sex=2 | hcp=True | role1=False | comp=None
+    PL/EU_NONLIT id=20697924 | date=20220412 | ctry=PL | age=83.0 | sex=2 | hcp=True | role1=True | comp=PL-TopRidge-C2022TR00014
+    PL/EU_NONLIT id=21921653 | date=20230127 | ctry=PL | age=83.0 | sex=2 | hcp=True | role1=True | comp=PL-GLAXOSMITHKLINE-PL202
+    PL/EU_NONLIT id=23130071 | date=20231031 | ctry=PL | age=83.0 | sex=2 | hcp=True | role1=False | comp=PL-002147023-NVSC2021PL2
+    PL/EU_NONLIT id=26074967 | date=20251121 | ctry=EU | age=83.0 | sex=2 | hcp=True | role1=False | comp=EU-SA-SAC20211207000263
+    PL/EU_NONLIT id=27127407 | date=20260816 | ctry=EU | age=83.0 | sex=2 | hcp=True | role1=True | comp=EU-BAUSCH-BL-2021-036935
+  Non-lit OTHER-COUNTRY CNS-ACEi strict dementia cases:
+    OTHER_NONLIT id=4463873-2 | date=20040929 | ctry=None | age=74.0 | sex=1 | hcp=True | role1=True | comp=PERI00201004051
+    OTHER_NONLIT id=6304113-9 | date=20090806 | ctry=UNITED STATES | age=85.0 | sex=2 | hcp=False | role1=False | comp=2008AL010635
+    OTHER_NONLIT id=6902545-9 | date=20100730 | ctry=UNITED STATES | age=85.0 | sex=2 | hcp=False | role1=False | comp=2010AC000479
+    OTHER_NONLIT id=7299648-9 | date=20110209 | ctry=DENMARK | age=80.0 | sex=2 | hcp=True | role1=False | comp=1000018680
+    OTHER_NONLIT id=7290211-2 | date=20110214 | ctry=FRANCE | age=None | sex=1 | hcp=True | role1=False | comp=PHHY2011FR10542
+    OTHER_NONLIT id=10935401 | date=20150320 | ctry=DE | age=75.0 | sex=2 | hcp=True | role1=False | comp=DE-ARIAD-2014DE003406
+    OTHER_NONLIT id=19258605 | date=20210514 | ctry=CA | age=67.0 | sex=2 | hcp=True | role1=False | comp=CA-JNJFOC-20210517814
+    OTHER_NONLIT id=20257515 | date=20211230 | ctry=NL | age=83.0 | sex=2 | hcp=True | role1=True | comp=PL-GLAXOSMITHKLINE-PL202
+  Concomitant anti-dementia meds breakdown: total=21/39 | in Golonko=14/16 | in non-lit PL/EU=5/15 | in Other=2/8
+
+--- 2B. Symmetric Gate 7 Audit on Comparator Arms (HF ARB & Non-CNS ACEi Strict Dementia) ---
+  [HF_ARB_StrictDem] n=12 | lit_refs=0 | countries=[('JP', 2), ('DE', 1), ('CH', 1), ('BR', 1), ('US', 1)] | top_YYYYMM=[('201512', 1), ('201610', 1), ('202002', 1), ('202003', 1)] | top_comp=[('JP-B.I. PHAR', 2), ('', 2), ('DE-B.I. PHAR', 1), ('CH-PFIZER IN', 1)]
+  [HF_NonCNS_ACEi_StrictDem] n=11 | lit_refs=0 | countries=[('US', 3), ('UNITED STATES', 3), ('JP', 2), ('', 2), ('RU', 1)] | top_YYYYMM=[('201712', 1), ('201802', 1), ('201902', 1), ('202507', 1)] | top_comp=[('US-PFIZER IN', 2), ('US-BRISTOL-M', 1), ('RU-PFIZER IN', 1), ('JP-NBI-2025-', 1)]
+
+--- 2C. Exact Gate 7 Sensitivity Ladder (HF CNS-ACEi vs. HF ARB & vs. Non-CNS ACEi) ---
+  [HCP_dedup]
+    Rung0_Baseline                         | vsARB: 37/3334 vs  7/4191 ROR= 6.71 [2.99-15.07] p=1.01e-07 | vsNonCNS: 37/3334 vs  6/3329 ROR= 6.22 [2.62-14.75] p=1.52e-06
+    Rung1_Excl_16_GolonkoLit               | vsARB: 21/3318 vs  7/4191 ROR= 3.81 [1.62-8.97] p=1.71e-03 | vsNonCNS: 21/3318 vs  6/3329 ROR= 3.53 [1.42-8.75] p=3.60e-03
+    Rung2_Excl_All_PL_Country              | vsARB: 15/3210 vs  7/4142 ROR= 2.77 [1.13-6.81] p=2.92e-02 | vsNonCNS: 15/3210 vs  6/3319 ROR= 2.59 [1.00-6.69] p=4.89e-02
+    Rung3_Excl_PL_and_GenericEU            | vsARB:  6/3022 vs  7/3937 ROR= 1.12 [0.37-3.33] p=1.00e+00 | vsNonCNS:  6/3022 vs  6/3238 ROR= 1.07 [0.35-3.33] p=1.00e+00
+    Rung4_Excl_Golonko_AND_CoDementiaMeds  | vsARB: 16/3313 vs  7/4191 ROR= 2.90 [1.19-7.06] p=1.91e-02 | vsNonCNS: 16/3313 vs  6/3329 ROR= 2.69 [1.05-6.88] p=3.40e-02
+    Rung5_Excl_2021_2023_PL_EU_Cluster     | vsARB: 10/3307 vs  7/4191 ROR= 1.81 [0.69-4.77] p=2.32e-01 | vsNonCNS: 10/3307 vs  6/3329 ROR= 1.68 [0.61-4.63] p=3.30e-01
+  [Role1_HCP_dedup]
+    Rung0_Baseline                         | vsARB: 16/1503 vs  2/1759 ROR= 9.45 [2.17-41.18] p=2.10e-04 | vsNonCNS: 16/1503 vs  1/1399 ROR=15.04 [1.99-113.58] p=3.02e-04
+    Rung1_Excl_16_GolonkoLit               | vsARB: 11/1498 vs  2/1759 ROR= 6.50 [1.44-29.37] p=8.99e-03 | vsNonCNS: 11/1498 vs  1/1399 ROR=10.34 [1.33-80.21] p=6.59e-03
+    Rung2_Excl_All_PL_Country              | vsARB:  5/1422 vs  2/1724 ROR= 3.04 [0.59-15.68] p=2.56e-01 | vsNonCNS:  5/1422 vs  1/1393 ROR= 4.91 [0.57-42.10] p=2.18e-01
+    Rung3_Excl_PL_and_GenericEU            | vsARB:  2/1328 vs  2/1645 ROR= 1.24 [0.17-8.81] p=1.00e+00 | vsNonCNS:  2/1328 vs  1/1354 ROR= 2.04 [0.18-22.53] p=6.21e-01
+    Rung4_Excl_Golonko_AND_CoDementiaMeds  | vsARB:  8/1495 vs  2/1759 ROR= 4.73 [1.00-22.29] p=5.13e-02 | vsNonCNS:  8/1495 vs  1/1399 ROR= 7.52 [0.94-60.21] p=3.97e-02
+    Rung5_Excl_2021_2023_PL_EU_Cluster     | vsARB:  4/1491 vs  2/1759 ROR= 2.36 [0.43-12.92] p=4.23e-01 | vsNonCNS:  4/1491 vs  1/1399 ROR= 3.76 [0.42-33.69] p=3.76e-01
+
+--- 2D. Mantel-Haenszel Stratified ORs (AgeBin x Sex x HCP x Region x Era) ---
+  HF_Sacubitril vs ARB (StrictDem, ALL_dedup)                | OR_MH=1.76 [0.93-3.35] (informative strata=40)
+  HF_Sacubitril vs ARB (BroadCog, ALL_dedup)                 | OR_MH=1.28 [0.95-1.72] (informative strata=69)
+  HF_NonCNS_ACEi vs ARB (StrictDem, ALL_dedup)               | OR_MH=1.19 [0.5-2.83] (informative strata=13)
+  HF_CNS_ACEi vs ARB (StrictDem, ALL_dedup)                  | OR_MH=3.27 [1.68-6.35] (informative strata=14)
+  HF_CNS_ACEi(excl PL+EU) vs ARB(excl PL+EU) (StrictDem)     | OR_MH=0.92 [0.39-2.19] (informative strata=11)
+
+--- 2E. External Hypertension Check: Ramipril Only vs. ARB Only (HCP, OpenFDA) ---
+  HTN_Ramipril_vs_ARB (HCP) | 41/22,801 (18.0/10k) vs 181/63,782 (28.4/10k) | ROR=0.63 [0.45-0.89] p=7.42e-03
+
+========================================================================================
+[MODULE 3] GATE 6 ACROMEGALY: SSA-ROLE-1 COMPLEMENT, CANADA-EXCLUDED & SYMMETRIC FORENSICS
+========================================================================================
+
+--- 3A. SSA-Role-1 Complement & Canada-Excluded Sensitivity (Pegv+SSA vs. SSA-Only) ---
+  ALL_dedup (Full)                                 | 48/ 998 (481.0) vs 36/6486 ( 55.5) | ROR= 9.05 [5.84-14.02] p=2.14e-21
+  SSA_Role1_Complement (SSA=Role1 in BOTH arms)    | 47/ 555 (846.8) vs 34/6439 ( 52.8) | ROR=17.43 [11.11-27.35] p=1.81e-31
+  SSA_Role1_Complement_HCP                         | 32/ 325 (984.6) vs 19/2979 ( 63.8) | ROR=17.01 [9.52-30.40] p=1.22e-20
+  Pegv_Role1_vs_SSA_Role1 (Original Gate 6)        |  2/ 655 ( 30.5) vs 34/6439 ( 52.8) | ROR= 0.58 [0.14-2.41] p=7.70e-01
+  EXCLUDE_CANADA_ALL_dedup                         |  4/ 617 ( 64.8) vs 23/5517 ( 41.7) | ROR= 1.56 [0.54-4.52] p=3.42e-01
+  EXCLUDE_CANADA_HCP_dedup                         |  3/ 385 ( 77.9) vs 13/2471 ( 52.6) | ROR= 1.48 [0.42-5.24] p=4.66e-01
+  EXCLUDE_CANADA_SSA_Role1_Complement              |  3/ 286 (104.9) vs 21/5478 ( 38.3) | ROR= 2.75 [0.82-9.29] p=1.14e-01
+  CANADA_ONLY_ALL_dedup                            | 44/ 381 (1154.9) vs 13/ 969 (134.2) | ROR= 9.60 [5.11-18.05] p=5.66e-15
+
+--- 3B. Symmetric Case-Level Forensics on Acromegaly AFib Cases (Pegv+SSA vs. SSA-Only) ---
+  [Acro_PegvPlusSSA_AFib] fetched=49 | lit=0 | reporttype(1=Spont,2=Study)={'2': 13, '1': 33, '3': 2, 'NA': 1}
+    countries=[('CA', 44), ('US', 2), ('NL', 1), ('UNITED STATES', 1), ('DE', 1)] | senders=[('FDA-Public Use', 39), ('NOVARTIS', 4), ('AUROBINDO', 1), ('APOTEX', 1)] | comp_prefixes=[('CA-BAUSCH-BL', 5), ('CA-NOVARTISP', 5), ('CA-002147023', 5), ('CA-VALIDUS P', 4)]
+    SSA_drug_mentions={'OCTREOTIDE': 238, 'LANREOTIDE': 1}
+  [Acro_SSAOnly_AFib] fetched=36 | lit=0 | reporttype(1=Spont,2=Study)={'1': 13, '2': 18, '3': 1, 'NA': 4}
+    countries=[('CA', 13), ('US', 9), ('JP', 2), ('IL', 2), ('', 2)] | senders=[('FDA-Public Use', 34), ('SANDOZ', 2)] | comp_prefixes=[('US-IPSEN BIO', 3), ('PHEH2016US00', 2), ('CA-002147023', 2), ('PHHY2013JP15', 1)]
+    SSA_drug_mentions={'OCTREOTIDE': 53, 'LANREOTIDE': 8, 'PASIREOTIDE': 5}
+  [Acro_PegvOnly_AFib] fetched=8 | lit=0 | reporttype(1=Spont,2=Study)={'1': 7, 'NA': 1}
+    countries=[('US', 6), ('CA', 1), ('NETHERLANDS', 1)] | senders=[('FDA-Public Use', 6), ('PFIZER', 2)] | comp_prefixes=[('US-PFIZER IN', 5), ('', 1), ('CA-PFIZER IN', 1), ('NL-PFIZER IN', 1)]
+    SSA_drug_mentions={}
+
+--- 3C. Pegv-Only vs. SSA-Only Negative-Control Baseline Check (Addressing Dilution Consistency) ---
+  HCP_dedup | afib     |  4/ 981 vs  19/3017 | ROR=0.65 [0.22-1.90] p=6.27e-01
+  HCP_dedup | nc_oa    |  1/ 981 vs  88/3017 | ROR=0.03 [0.00-0.24] p=4.01e-10
+  HCP_dedup | nc_cat   |  2/ 981 vs  51/3017 | ROR=0.12 [0.03-0.49] p=7.68e-05
+  HCP_dedup | nc_bp    | 11/ 981 vs 215/3017 | ROR=0.15 [0.08-0.27] p=9.14e-16
+  HCP_dedup | nc_hypo  |  3/ 981 vs  42/3017 | ROR=0.22 [0.07-0.70] p=2.79e-03
+  Geometric mean of 4 HCP negative-control RORs = 0.104 (AFib ROR 0.65 / NC_gmean = 6.2x relative to depressed NC baseline)
+
+========================================================================================
+[MODULE 4] UNTRUNCATED R coloc.abf ADDITIONS (MME & IGF1R ATRIAL), FULL PP.H0-H4, min_p12 & p2 SENSITIVITY
+========================================================================================
+
+  Complete 20-Locus Summary (Default p1=p2=1e-4, p12=1e-5; plus exact min_p12 & p2=1e-3 sensitivity):
+  GHR_AFib_Atrial            | SNPs=3071 | H0=0.000 H1=0.610 H2=0.000 H3=0.350 H4=0.0399 | min_p12(0.8)=9.62e-04 | H4(p2=1e-3)=0.0096 | BF=  0.35 | IV_pGW=3.46e-06 IV_pEQ=2.63e-04 OR=1.252[1.075-1.458]
+  GHR_AFib_LV                | SNPs=3065 | H0=0.000 H1=0.755 H2=0.000 H3=0.188 H4=0.0575 | min_p12(0.8)=6.55e-04 | H4(p2=1e-3)=0.0214 | BF=  0.94 | IV_pGW=8.54e-01 IV_pEQ=4.80e-03 OR=1.011[0.901-1.134]
+  IGF1R_AFib_LV              | SNPs=4291 | H0=0.000 H1=0.002 H2=0.000 H3=0.020 H4=0.9779 | min_p12(0.8)=9.03e-07 | H4(p2=1e-3)=0.8267 | BF=209.83 | IV_pGW=1.23e-07 IV_pEQ=6.32e-07 OR=0.872[0.810-0.938]
+  ACE_AD_Cortex              | SNPs=1324 | H0=0.009 H1=0.495 H2=0.001 H3=0.078 H4=0.4162 | min_p12(0.8)=5.61e-05 | H4(p2=1e-3)=0.2430 | BF=  7.08 | IV_pGW=5.47e-06 IV_pEQ=6.55e-04 OR=0.820[0.712-0.944]
+  ACE_AD_Blood               | SNPs=1601 | H0=0.014 H1=0.763 H2=0.002 H3=0.087 H4=0.1346 | min_p12(0.8)=2.57e-04 | H4(p2=1e-3)=0.0750 | BF=  2.48 | IV_pGW=3.43e-02 IV_pEQ=1.58e-03 OR=0.852[0.712-1.018]
+  EGFR_AD_Cortex             | SNPs=3465 | H0=0.696 H1=0.079 H2=0.196 H3=0.022 H4=0.0069 | min_p12(0.8)=5.73e-03 | H4(p2=1e-3)=0.0023 | BF=  1.08 | IV_pGW=2.45e-02 IV_pEQ=7.83e-03 OR=1.302[0.965-1.758]
+  PCSK9_AAA_Liver            | SNPs=3341 | H0=0.133 H1=0.260 H2=0.152 H3=0.297 H4=0.1591 | min_p12(0.8)=2.11e-04 | H4(p2=1e-3)=0.0316 | BF=  1.79 | IV_pGW=1.35e-03 IV_pEQ=4.57e-06 OR=1.179[1.044-1.332]
+  TNFSF11_AIHT_Blood         | status=INSUFFICIENT_SNPS | nSNPs=0
+  TNFSF11_AIHT_Thyroid       | status=INSUFFICIENT_SNPS | nSNPs=0
+  ACE_AD_NerveTibial         | SNPs=1595 | H0=0.000 H1=0.005 H2=0.001 H3=0.031 H4=0.9641 | min_p12(0.8)=1.49e-06 | H4(p2=1e-3)=0.7524 | BF= 50.07 | IV_pGW=4.87e-01 IV_pEQ=3.06e-07 OR=0.957[0.845-1.084]
+  ACE_AD_Cerebellum          | SNPs=1512 | H0=0.000 H1=0.011 H2=0.000 H3=0.014 H4=0.9742 | min_p12(0.8)=1.06e-06 | H4(p2=1e-3)=0.8597 | BF=101.86 | IV_pGW=1.32e-07 IV_pEQ=5.24e-06 OR=0.837[0.758-0.925]
+  ACE_AD_SkinSuprapubic      | SNPs=1595 | H0=0.006 H1=0.338 H2=0.002 H3=0.088 H4=0.5659 | min_p12(0.8)=3.07e-05 | H4(p2=1e-3)=0.3137 | BF= 10.28 | IV_pGW=3.52e-06 IV_pEQ=1.52e-04 OR=0.708[0.563-0.891]
+  TNFSF11_AIHT_LCL           | SNPs=2760 | H0=0.000 H1=0.031 H2=0.000 H3=0.053 H4=0.9155 | min_p12(0.8)=3.69e-06 | H4(p2=1e-3)=0.6193 | BF= 47.69 | IV_pGW=6.98e-03 IV_pEQ=4.22e-06 OR=0.962[0.932-0.994]
+  GHR_AFib_ColonTransverse   | SNPs=3055 | H0=0.000 H1=0.731 H2=0.000 H3=0.183 H4=0.0859 | min_p12(0.8)=4.25e-04 | H4(p2=1e-3)=0.0325 | BF=  1.43 | IV_pGW=1.14e-01 IV_pEQ=3.13e-03 OR=1.075[0.971-1.189]
+  EGFR_AD_Cerebellum         | SNPs=3557 | H0=0.498 H1=0.061 H2=0.344 H3=0.042 H4=0.0539 | min_p12(0.8)=7.02e-04 | H4(p2=1e-3)=0.0120 | BF=  4.51 | IV_pGW=5.07e-03 IV_pEQ=3.65e-05 OR=1.188[1.028-1.372]
+  IGF1R_AFib_Atrial          | SNPs=4288 | H0=0.010 H1=0.622 H2=0.005 H3=0.317 H4=0.0468 | min_p12(0.8)=8.14e-04 | H4(p2=1e-3)=0.0120 | BF=  0.63 | IV_pGW=7.55e-01 IV_pEQ=1.30e-03 OR=1.014[0.930-1.105]
+  MME_AD_Cortex              | SNPs=2611 | H0=0.722 H1=0.078 H2=0.174 H3=0.019 H4=0.0074 | min_p12(0.8)=5.37e-03 | H4(p2=1e-3)=0.0027 | BF=  1.03 | IV_pGW=4.72e-02 IV_pEQ=1.37e-04 OR=1.056[0.994-1.123]
+  MME_AD_Hippocampus         | SNPs=2576 | H0=0.706 H1=0.081 H2=0.183 H3=0.021 H4=0.0082 | min_p12(0.8)=4.83e-03 | H4(p2=1e-3)=0.0029 | BF=  1.01 | IV_pGW=7.30e-01 IV_pEQ=1.22e-05 OR=1.018[0.917-1.131]
+  MME_AD_Cerebellum          | SNPs=2657 | H0=0.554 H1=0.066 H2=0.332 H3=0.040 H4=0.0083 | min_p12(0.8)=4.80e-03 | H4(p2=1e-3)=0.0019 | BF=  0.55 | IV_pGW=2.84e-01 IV_pEQ=4.97e-05 OR=0.972[0.920-1.026]
+  MME_AD_NerveTibial         | SNPs=2837 | H0=0.559 H1=0.072 H2=0.319 H3=0.041 H4=0.0089 | min_p12(0.8)=4.44e-03 | H4(p2=1e-3)=0.0021 | BF=  0.62 | IV_pGW=8.18e-01 IV_pEQ=5.63e-05 OR=1.015[0.894-1.152]
+
+Elapsed: 106.5s

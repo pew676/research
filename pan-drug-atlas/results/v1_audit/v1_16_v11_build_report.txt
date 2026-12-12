@@ -1,0 +1,16 @@
+====================================================================================
+PAN-DRUG ATLAS V1.1 MEDRXIV RELEASE BUILD REPORT (v1_16)
+====================================================================================
+Author          : Samer Althaqafi (0009-0003-9706-8481)
+Affiliation     : College of Medicine, Taif University, Taif, Saudi Arabia
+Portal URL      : https://pew676.github.io/research/
+Main PDF (V1.1) : /workspaces/research/pan-drug-atlas/manuscript/Pan_Drug_Atlas_V1.1_Manuscript.pdf (8 pages, 1516.3 KB)
+Supplement V1.1 : /workspaces/research/pan-drug-atlas/manuscript/Pan_Drug_Atlas_V1.1_Supplement.pdf (10 pages, 34.3 KB)
+V1.1 Figures    : fig1_v11..fig4_v11 (all 300 DPI PNG + PDF generated)
+Coloc Loci      : 20 total (4 PP.H4>0.80 default; 2 robust at p2=1e-3; 16 inconclusive/unexpressed)
+Tier-2 S1 Audit : 80 rows (71 unique slot-gene; 67 strict peak-L2G dominant; 13 mixed-dominance flagged)
+Gate 6 Verified : SSA-Role-1 ROR=17.43; Canada-only ROR=9.60; Excl. Canada ROR=1.56 [0.54-4.52] p=0.342
+Gate 7 Verified : 32/39 same 83F patient (16 explicit lit + 16 unlabeled); Excl. PL+EU ROR=1.12 (OR_MH=0.92)
+Declarations    : Ethics/IRB Exemption, Funding, Competing Interests, Snapshot Dates, Split Refs 7&8
+Python/Env      : Python 3.14.2, DuckDB 2.0.1
+Elapsed         : 8.4s
