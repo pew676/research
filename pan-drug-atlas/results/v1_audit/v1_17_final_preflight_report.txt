@@ -1,0 +1,12 @@
+======================================================================================
+PAN-DRUG ATLAS — FINAL MEDRXIV PREFLIGHT & BUILD REPORT (v1_17)
+======================================================================================
+Main PDF        : /workspaces/research/pan-drug-atlas/manuscript/Pan_Drug_Atlas_Final_Manuscript.pdf (9 pages, 1531.6 KB)
+Supplement PDF  : /workspaces/research/pan-drug-atlas/manuscript/Pan_Drug_Atlas_Final_Supplement.pdf (7 pages, 33.7 KB)
+Figures         : fig1_final..fig4_final (300 DPI PNG + PDF)
+Portal Synced   : /workspaces/research/docs/index.html & atlas_data.json
+Env Frozen      : /workspaces/research/pan-drug-atlas/requirements_frozen.txt (Python 3.14.2, DuckDB 2.0.1, SciPy 1.18.1, R 4.3.3, coloc 5.2.3)
+Gate 7 Rung 4   : Excl. all 32 linked copies -> vs ARB 5/3,302 vs 7/4,191 ROR=0.91 [0.29-2.86] p=1.000 | vs NonCNS ROR=0.84 p=1.000
+S1 0/1 Audit    : 6 aortic_aneurysm rows (['HMGCR', 'PDGFRA', 'TGFB2', 'TGFB3', 'VEGFA'])
+medRxiv Checks  : Age-band only (no exact 83F), YYYY-MM dates, Dec 2026 snapshot, Funding 3rd-party clause, Non-trial note, Author Contributions, Citations [1]-[12] verified
+Elapsed         : 10.5s
