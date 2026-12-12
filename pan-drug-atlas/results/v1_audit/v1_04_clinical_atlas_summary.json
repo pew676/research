@@ -1,0 +1,199 @@
+{
+  "n_clinical_diseases": 17789,
+  "tier2_resolved": [
+    {
+      "slot": "coronary_artery_disease",
+      "disease_id": "MONDO_0005068",
+      "disease_name": "myocardial infarction",
+      "n_druggable_genes": 48,
+      "n_finngen": 3,
+      "n_non_finngen": 81,
+      "max_cases": 61505
+    },
+    {
+      "slot": "heart_failure",
+      "disease_id": "MONDO_0005252",
+      "disease_name": "heart failure",
+      "n_druggable_genes": 56,
+      "n_finngen": 15,
+      "n_non_finngen": 65,
+      "max_cases": 207346
+    },
+    {
+      "slot": "atrial_fibrillation",
+      "disease_id": "MONDO_0004981",
+      "disease_name": "atrial fibrillation",
+      "n_druggable_genes": 163,
+      "n_finngen": 8,
+      "n_non_finngen": 80,
+      "max_cases": 275950
+    },
+    {
+      "slot": "ischemic_stroke",
+      "disease_id": "MONDO_1060198",
+      "disease_name": "ischemic stroke",
+      "n_druggable_genes": 39,
+      "n_finngen": 1,
+      "n_non_finngen": 68,
+      "max_cases": 86668
+    },
+    {
+      "slot": "venous_thromboembolism",
+      "disease_id": "MONDO_0005399",
+      "disease_name": "venous thromboembolism",
+      "n_druggable_genes": 50,
+      "n_finngen": 10,
+      "n_non_finngen": 55,
+      "max_cases": 81669
+    },
+    {
+      "slot": "venous_thromboembolism",
+      "disease_id": "MONDO_0005279",
+      "disease_name": "pulmonary embolism",
+      "n_druggable_genes": 22,
+      "n_finngen": 1,
+      "n_non_finngen": 35,
+      "max_cases": 15151
+    },
+    {
+      "slot": "abdominal_aortic_aneurysm",
+      "disease_id": "MONDO_0005350",
+      "disease_name": "abdominal aortic aneurysm",
+      "n_druggable_genes": 35,
+      "n_finngen": 5,
+      "n_non_finngen": 16,
+      "max_cases": 39221
+    },
+    {
+      "slot": "abdominal_aortic_aneurysm",
+      "disease_id": "MONDO_0005160",
+      "disease_name": "aortic aneurysm",
+      "n_druggable_genes": 24,
+      "n_finngen": 2,
+      "n_non_finngen": 16,
+      "max_cases": 25945
+    },
+    {
+      "slot": "alzheimers_disease",
+      "disease_id": "MONDO_0004975",
+      "disease_name": "Alzheimer disease",
+      "n_druggable_genes": 130,
+      "n_finngen": 24,
+      "n_non_finngen": 239,
+      "max_cases": 162055
+    },
+    {
+      "slot": "parkinsons_disease",
+      "disease_id": "MONDO_0005180",
+      "disease_name": "Parkinson disease",
+      "n_druggable_genes": 31,
+      "n_finngen": 6,
+      "n_non_finngen": 108,
+      "max_cases": 67667
+    },
+    {
+      "slot": "chronic_kidney_disease",
+      "disease_id": "MONDO_0005300",
+      "disease_name": "chronic kidney disease",
+      "n_druggable_genes": 60,
+      "n_finngen": 4,
+      "n_non_finngen": 121,
+      "max_cases": 67403
+    },
+    {
+      "slot": "chronic_kidney_disease",
+      "disease_id": "MONDO_0005016",
+      "disease_name": "diabetic kidney disease",
+      "n_druggable_genes": 2,
+      "n_finngen": 3,
+      "n_non_finngen": 48,
+      "max_cases": 9650
+    },
+    {
+      "slot": "liver_cirrhosis_mash",
+      "disease_id": "MONDO_0013209",
+      "disease_name": "metabolic dysfunction-associated steatotic liver disease",
+      "n_druggable_genes": 25,
+      "n_finngen": 3,
+      "n_non_finngen": 37,
+      "max_cases": 28396
+    },
+    {
+      "slot": "pulmonary_fibrosis",
+      "disease_id": "EFO_0000768",
+      "disease_name": "idiopathic pulmonary fibrosis",
+      "n_druggable_genes": 29,
+      "n_finngen": 7,
+      "n_non_finngen": 20,
+      "max_cases": 61111
+    },
+    {
+      "slot": "pulmonary_fibrosis",
+      "disease_id": "MONDO_0002771",
+      "disease_name": "pulmonary fibrosis",
+      "n_druggable_genes": 3,
+      "n_finngen": 2,
+      "n_non_finngen": 3,
+      "max_cases": 2700
+    },
+    {
+      "slot": "lung_cancer",
+      "disease_id": "MONDO_0005138",
+      "disease_name": "lung carcinoma",
+      "n_druggable_genes": 9,
+      "n_finngen": 2,
+      "n_non_finngen": 64,
+      "max_cases": 61851
+    },
+    {
+      "slot": "lung_cancer",
+      "disease_id": "MONDO_0005233",
+      "disease_name": "non-small cell lung carcinoma",
+      "n_druggable_genes": 4,
+      "n_finngen": 0,
+      "n_non_finngen": 23,
+      "max_cases": 27120
+    },
+    {
+      "slot": "pancreatic_cancer",
+      "disease_id": "MONDO_0005184",
+      "disease_name": "pancreatic ductal adenocarcinoma",
+      "n_druggable_genes": 0,
+      "n_finngen": 0,
+      "n_non_finngen": 2,
+      "max_cases": 7207
+    },
+    {
+      "slot": "colorectal_cancer",
+      "disease_id": "MONDO_0005575",
+      "disease_name": "colorectal cancer",
+      "n_druggable_genes": 35,
+      "n_finngen": 3,
+      "n_non_finngen": 199,
+      "max_cases": 107739
+    },
+    {
+      "slot": "colorectal_cancer",
+      "disease_id": "MONDO_0024331",
+      "disease_name": "colorectal carcinoma",
+      "n_druggable_genes": 9,
+      "n_finngen": 0,
+      "n_non_finngen": 16,
+      "max_cases": 116382
+    },
+    {
+      "slot": "sepsis_or_sle",
+      "disease_id": "MONDO_0007915",
+      "disease_name": "systemic lupus erythematosus",
+      "n_druggable_genes": 74,
+      "n_finngen": 4,
+      "n_non_finngen": 82,
+      "max_cases": 129835
+    }
+  ],
+  "n_burden_hits_total": 6662,
+  "n_burden_hits_novel": 3988,
+  "n_druggable_qtl_cs": 179855,
+  "remote_coloc_1file_sec": 30.02,
+  "elapsed_sec": 34.6
+}

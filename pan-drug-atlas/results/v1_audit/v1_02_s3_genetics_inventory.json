@@ -1,0 +1,179 @@
+{
+  "all_folders": [
+    "association_by_datasource_direct",
+    "association_by_datasource_indirect",
+    "association_by_datatype_direct",
+    "association_by_datatype_indirect",
+    "association_overall_direct",
+    "association_overall_indirect",
+    "baseline_expression",
+    "biosample",
+    "chembl_bioactivity",
+    "chemical_probe",
+    "clinical_indication",
+    "clinical_report",
+    "clinical_target",
+    "colocalisation",
+    "credible_set",
+    "credible_set_variant",
+    "disease",
+    "disease_hpo",
+    "disease_phenotype",
+    "drug_mechanism_of_action",
+    "drug_molecule",
+    "drug_warning",
+    "enhancer_to_gene",
+    "evidence_cancer_biomarkers",
+    "evidence_cancer_gene_census",
+    "evidence_clingen",
+    "evidence_clinical_precedence",
+    "evidence_crispr",
+    "evidence_crispr_screen",
+    "evidence_europepmc",
+    "evidence_eva",
+    "evidence_eva_somatic",
+    "evidence_expression_atlas",
+    "evidence_gene2phenotype",
+    "evidence_gene_burden",
+    "evidence_genomics_england",
+    "evidence_gwas_credible_sets",
+    "evidence_impc",
+    "evidence_intogen",
+    "evidence_orphanet",
+    "evidence_reactome",
+    "evidence_uniprot_literature",
+    "evidence_uniprot_variants",
+    "gene_sets",
+    "go",
+    "homology",
+    "interaction",
+    "interaction_evidence",
+    "l2g_prediction",
+    "literature_entity_lut",
+    "literature_vector",
+    "mouse_phenotype",
+    "pharmacogenomics",
+    "pharmacovigilance",
+    "reactome",
+    "so",
+    "study",
+    "target",
+    "target_essentiality",
+    "target_prioritisation",
+    "target_safety_event",
+    "target_tractability",
+    "transcript",
+    "variant"
+  ],
+  "measured_folders": {
+    "biosample": {
+      "n_parquet_files": 1,
+      "total_mb": 8.24,
+      "truncated_listing": false,
+      "sample_key": "platform/26.12/output/biosample/00000000.parquet"
+    },
+    "colocalisation": {
+      "n_parquet_files": 200,
+      "total_mb": 11602.61,
+      "truncated_listing": false,
+      "sample_key": "platform/26.12/output/colocalisation/part-00000-5f99ff51-f48b-4741-ac17-6008c98154b2-c000.zstd.parquet"
+    },
+    "credible_set": {
+      "n_parquet_files": 1,
+      "total_mb": 337.96,
+      "truncated_listing": false,
+      "sample_key": "platform/26.12/output/credible_set/00000000.parquet"
+    },
+    "credible_set_variant": {
+      "n_parquet_files": 20,
+      "total_mb": 4082.33,
+      "truncated_listing": false,
+      "sample_key": "platform/26.12/output/credible_set_variant/00000000.parquet"
+    },
+    "disease": {
+      "n_parquet_files": 1,
+      "total_mb": 6.43,
+      "truncated_listing": false,
+      "sample_key": "platform/26.12/output/disease/00000000.parquet"
+    },
+    "disease_hpo": {
+      "n_parquet_files": 1,
+      "total_mb": 1.6,
+      "truncated_listing": false,
+      "sample_key": "platform/26.12/output/disease_hpo/00000000.parquet"
+    },
+    "disease_phenotype": {
+      "n_parquet_files": 1,
+      "total_mb": 6.31,
+      "truncated_listing": false,
+      "sample_key": "platform/26.12/output/disease_phenotype/00000000.parquet"
+    },
+    "drug_mechanism_of_action": {
+      "n_parquet_files": 1,
+      "total_mb": 0.41,
+      "truncated_listing": false,
+      "sample_key": "platform/26.12/output/drug_mechanism_of_action/00000000.parquet"
+    },
+    "drug_molecule": {
+      "n_parquet_files": 1,
+      "total_mb": 6.68,
+      "truncated_listing": false,
+      "sample_key": "platform/26.12/output/drug_molecule/00000000.parquet"
+    },
+    "drug_warning": {
+      "n_parquet_files": 1,
+      "total_mb": 0.16,
+      "truncated_listing": false,
+      "sample_key": "platform/26.12/output/drug_warning/00000000.parquet"
+    },
+    "evidence_gwas_credible_sets": {
+      "n_parquet_files": 1,
+      "total_mb": 183.45,
+      "truncated_listing": false,
+      "sample_key": "platform/26.12/output/evidence_gwas_credible_sets/00000000.parquet"
+    },
+    "evidence_uniprot_variants": {
+      "n_parquet_files": 1,
+      "total_mb": 1.68,
+      "truncated_listing": false,
+      "sample_key": "platform/26.12/output/evidence_uniprot_variants/00000000.parquet"
+    },
+    "l2g_prediction": {
+      "n_parquet_files": 3,
+      "total_mb": 632.72,
+      "truncated_listing": false,
+      "sample_key": "platform/26.12/output/l2g_prediction/00000000.parquet"
+    },
+    "pharmacogenomics": {
+      "n_parquet_files": 1,
+      "total_mb": 1.39,
+      "truncated_listing": false,
+      "sample_key": "platform/26.12/output/pharmacogenomics/00000000.parquet"
+    },
+    "pharmacovigilance": {
+      "n_parquet_files": 1,
+      "total_mb": 1.22,
+      "truncated_listing": false,
+      "sample_key": "platform/26.12/output/pharmacovigilance/00000000.parquet"
+    },
+    "study": {
+      "n_parquet_files": 2,
+      "total_mb": 106.57,
+      "truncated_listing": false,
+      "sample_key": "platform/26.12/output/study/00000000.parquet"
+    },
+    "variant": {
+      "n_parquet_files": 183,
+      "total_mb": 2098.97,
+      "truncated_listing": false,
+      "sample_key": "platform/26.12/output/variant/part-00000-00000.parquet"
+    }
+  },
+  "downloaded_local": {
+    "disease": "/workspaces/research/pan-drug-atlas/data/raw_ot/disease",
+    "drug_warning": "/workspaces/research/pan-drug-atlas/data/raw_ot/drug_warning",
+    "study": "/workspaces/research/pan-drug-atlas/data/raw_ot/study",
+    "biosample": "/workspaces/research/pan-drug-atlas/data/raw_ot/biosample"
+  },
+  "duckdb_httpfs_ok": true
+}

@@ -1,0 +1,66 @@
+{
+  "coronary_artery_disease": [
+    "MONDO_0005010",
+    "MONDO_0005068",
+    "MONDO_0021661"
+  ],
+  "heart_failure": [
+    "MONDO_0005252"
+  ],
+  "atrial_fibrillation": [
+    "MONDO_0004981"
+  ],
+  "ischemic_stroke": [
+    "MONDO_1060198",
+    "MONDO_0005098"
+  ],
+  "venous_thromboembolism": [
+    "MONDO_0005399",
+    "MONDO_0005279"
+  ],
+  "aortic_aneurysm": [
+    "MONDO_0005350",
+    "MONDO_0005160"
+  ],
+  "alzheimers_disease": [
+    "MONDO_0004975"
+  ],
+  "parkinsons_disease": [
+    "MONDO_0005180"
+  ],
+  "chronic_kidney_disease": [
+    "MONDO_0005300",
+    "MONDO_0005016"
+  ],
+  "liver_cirrhosis_mash": [
+    "MONDO_0005155",
+    "MONDO_0013209"
+  ],
+  "pulmonary_fibrosis": [
+    "EFO_0000768",
+    "MONDO_0002771"
+  ],
+  "lung_cancer": [
+    "MONDO_0008903",
+    "MONDO_0005138",
+    "MONDO_0005061",
+    "MONDO_0005097"
+  ],
+  "pancreatic_cancer": [
+    "MONDO_0005192",
+    "MONDO_0005184"
+  ],
+  "colorectal_cancer": [
+    "MONDO_0005575",
+    "MONDO_0024331"
+  ],
+  "pneumonia_sepsis": [
+    "MONDO_0005249",
+    "MONDO_0005229",
+    "MONDO_0004652",
+    "HP_0100806"
+  ],
+  "systemic_lupus": [
+    "MONDO_0007915"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "tier2_l2g_attrition": {
+    "L2G_DOMINANT_STRONG": 132,
+    "L2G_LIKELY_BYSTANDER": 87,
+    "L2G_DOMINANT_MODERATE": 28,
+    "L2G_SECONDARY_CANDIDATE": 5
+  },
+  "atlas_polarity_audit": {
+    "EQTL_ONLY": 1077,
+    "WEAK_OR_MIXED_SIGN": 292,
+    "CONCORDANT_PQTL_AND_EQTL": 37,
+    "PQTL_ONLY_CHECK_SHEDDING": 36,
+    "PQTL_EQTL_SIGN_CONFLICT": 24
+  },
+  "n_tier2_gold_pairs": 80,
+  "n_tier1_clean_atlas_pairs": 636,
+  "elapsed_sec": 9.2
+}

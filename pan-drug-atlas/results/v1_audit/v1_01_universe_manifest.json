@@ -1,0 +1,34 @@
+{
+  "opentargets_release": "26.12",
+  "s3_source": "https://open-targets-public-data-releases.s3.eu-west-1.amazonaws.com/platform/26.12/output/",
+  "dataset_prefixes": {
+    "molecule": "platform/26.12/output/drug_molecule/",
+    "moa": "platform/26.12/output/drug_mechanism_of_action/",
+    "target": "platform/26.12/output/target/",
+    "indication": "platform/26.12/output/clinical_indication/"
+  },
+  "n_approved_drugs_total": 4854,
+  "n_approved_drugs_with_human_target": 2655,
+  "n_unique_human_drug_targets": 1042,
+  "n_drug_target_pairs": 8200,
+  "n_known_indication_pairs": 44318,
+  "indication_stage_breakdown": {
+    "PHASE_2": 14466,
+    "APPROVAL": 10065,
+    "PHASE_3": 9238,
+    "UNKNOWN": 3012,
+    "PHASE_1": 2660,
+    "PHASE_1_2": 2343,
+    "PHASE_2_3": 1751,
+    "EARLY_PHASE_1": 588,
+    "IND": 135,
+    "PRECLINICAL": 34,
+    "PREAPPROVAL": 26
+  },
+  "polarity_breakdown": {
+    "-1": 5217,
+    "0": 534,
+    "1": 2449
+  },
+  "elapsed_sec": 3.1
+}

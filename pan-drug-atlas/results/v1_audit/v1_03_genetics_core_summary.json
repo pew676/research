@@ -1,0 +1,160 @@
+{
+  "schemas": {
+    "credible_set": [
+      "id",
+      "chromosome",
+      "locusStart",
+      "locusEnd",
+      "studyId",
+      "studyType",
+      "leadVariantId",
+      "fineMappingMethod",
+      "logBayesFactor",
+      "confidence",
+      "purityMeanR2",
+      "purityMinR2",
+      "qualityControls"
+    ],
+    "evidence_gwas_credible_sets": [
+      "id",
+      "targetFromSourceId",
+      "diseaseFromSourceMappedId",
+      "datatypeId",
+      "datasourceId",
+      "resourceScore",
+      "curationDate",
+      "studyLocusId",
+      "literature",
+      "qualityControls",
+      "diseaseId",
+      "targetId",
+      "publicationDate",
+      "evidenceDate",
+      "score"
+    ],
+    "pharmacovigilance": [
+      "chembl_id",
+      "event",
+      "count",
+      "llr",
+      "critval",
+      "meddraCode"
+    ],
+    "target_safety_event": [
+      "targetId",
+      "event",
+      "eventId",
+      "effects",
+      "biosamples",
+      "datasource",
+      "literature",
+      "url",
+      "studies"
+    ],
+    "evidence_gene_burden": [
+      "targetId",
+      "id",
+      "targetFromSourceId",
+      "diseaseFromSourceMappedId",
+      "datasourceId",
+      "datatypeId",
+      "allelicRequirements",
+      "diseaseFromSource",
+      "pValueMantissa",
+      "pValueExponent",
+      "beta",
+      "betaConfidenceIntervalLower",
+      "betaConfidenceIntervalUpper",
+      "oddsRatio",
+      "oddsRatioConfidenceIntervalLower",
+      "oddsRatioConfidenceIntervalUpper",
+      "resourceScore",
+      "ancestry",
+      "ancestryId",
+      "literature",
+      "projectId",
+      "cohortId",
+      "releaseVersion",
+      "studySampleSize",
+      "studyCases",
+      "studyCasesWithQualifyingVariants",
+      "statisticalMethod",
+      "statisticalMethodOverview",
+      "urls",
+      "sex",
+      "diseaseFromSourceId",
+      "qualityControls",
+      "diseaseId",
+      "publicationDate",
+      "evidenceDate",
+      "score",
+      "directionOnTrait",
+      "directionOnTarget"
+    ],
+    "evidence_uniprot_variants": [
+      "id",
+      "targetFromSourceId",
+      "diseaseFromSourceMappedId",
+      "confidence",
+      "datasourceId",
+      "datatypeId",
+      "diseaseFromSource",
+      "diseaseFromSourceId",
+      "literature",
+      "targetModulation",
+      "variantId",
+      "variantRsId",
+      "qualityControls",
+      "diseaseId",
+      "targetId",
+      "publicationDate",
+      "evidenceDate",
+      "score"
+    ]
+  },
+  "colocalisation_cols": [
+    "leftLocusId",
+    "rightLocusId",
+    "rightStudyType",
+    "chromosome",
+    "colocalisationMethod",
+    "numberColocalisingVariants",
+    "h3",
+    "h4",
+    "clpp",
+    "betaRatioSignAverage"
+  ],
+  "pqtl_projects": [
+    [
+      "UKB_PPP_EUR",
+      2953,
+      2933
+    ],
+    [
+      "Sun_2018",
+      801,
+      746
+    ]
+  ],
+  "gwas_projects": [
+    [
+      "GCST",
+      165830
+    ],
+    [
+      "FINNGEN_R12",
+      2336
+    ]
+  ],
+  "coverage": {
+    "n_druggable_genes_total": 1042,
+    "druggable_genes_with_pqtl_study": 296,
+    "druggable_genes_with_eqtl_study": 1018,
+    "druggable_genes_with_sqtl_study": 877,
+    "druggable_genes_with_sceqtl_study": 761,
+    "druggable_genes_in_gwas_evidence": 1026,
+    "distinct_diseases_hitting_druggable_genes": 6111,
+    "druggable_genes_in_gene_burden": 232
+  },
+  "elapsed_sec": 19.4
+}

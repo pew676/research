@@ -1,0 +1,589 @@
+{
+  "tissue_polarity_audit": {
+    "ACE_MONDO_0004975": [
+      {
+        "qtl_type": "pqtl",
+        "tissue": "blood plasma",
+        "n_gwas": 3,
+        "n_fg": 1,
+        "n_nonfg": 2,
+        "max_h4": 0.953,
+        "avg_sign": -1.0,
+        "var": "17_63483402_T_C"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "tibial nerve",
+        "n_gwas": 13,
+        "n_fg": 4,
+        "n_nonfg": 9,
+        "max_h4": 0.999,
+        "avg_sign": -1.0,
+        "var": "17_63483402_T_C"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "dorsolateral prefrontal cortex",
+        "n_gwas": 13,
+        "n_fg": 4,
+        "n_nonfg": 9,
+        "max_h4": 0.998,
+        "avg_sign": -0.64,
+        "var": "17_63483402_T_C"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "adipose tissue",
+        "n_gwas": 13,
+        "n_fg": 4,
+        "n_nonfg": 9,
+        "max_h4": 0.997,
+        "avg_sign": -0.75,
+        "var": "17_63476980_C_T"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "cerebellum",
+        "n_gwas": 13,
+        "n_fg": 4,
+        "n_nonfg": 9,
+        "max_h4": 0.995,
+        "avg_sign": -1.0,
+        "var": "17_63471557_C_T"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "induced pluripotent stem cell",
+        "n_gwas": 13,
+        "n_fg": 4,
+        "n_nonfg": 9,
+        "max_h4": 0.971,
+        "avg_sign": -0.4,
+        "var": "17_63483402_T_C"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "transverse colon",
+        "n_gwas": 12,
+        "n_fg": 3,
+        "n_nonfg": 9,
+        "max_h4": 1.0,
+        "avg_sign": 0.6,
+        "var": "17_63471557_C_T"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "skin of body",
+        "n_gwas": 12,
+        "n_fg": 3,
+        "n_nonfg": 9,
+        "max_h4": 0.997,
+        "avg_sign": -1.0,
+        "var": "17_63483402_T_C"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "fibroblast",
+        "n_gwas": 12,
+        "n_fg": 3,
+        "n_nonfg": 9,
+        "max_h4": 0.997,
+        "avg_sign": -0.44,
+        "var": "17_63482264_A_G"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "suprapubic skin",
+        "n_gwas": 10,
+        "n_fg": 3,
+        "n_nonfg": 7,
+        "max_h4": 1.0,
+        "avg_sign": -1.0,
+        "var": "17_63482264_A_G"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "CD14-low, CD16-positive monocyte",
+        "n_gwas": 10,
+        "n_fg": 3,
+        "n_nonfg": 7,
+        "max_h4": 0.997,
+        "avg_sign": -1.0,
+        "var": "17_63476980_C_T"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "blood",
+        "n_gwas": 10,
+        "n_fg": 3,
+        "n_nonfg": 7,
+        "max_h4": 0.997,
+        "avg_sign": -1.0,
+        "var": "17_63482264_A_G"
+      }
+    ],
+    "MME_MONDO_0004975": [
+      {
+        "qtl_type": "pqtl",
+        "tissue": "blood plasma",
+        "n_gwas": 3,
+        "n_fg": 2,
+        "n_nonfg": 1,
+        "max_h4": 1.0,
+        "avg_sign": -1.0,
+        "var": "3_155084189_A_G"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "testis",
+        "n_gwas": 3,
+        "n_fg": 2,
+        "n_nonfg": 1,
+        "max_h4": 0.975,
+        "avg_sign": -1.0,
+        "var": "3_155038911_T_C"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "fibroblast",
+        "n_gwas": 1,
+        "n_fg": 0,
+        "n_nonfg": 1,
+        "max_h4": 0.8,
+        "avg_sign": 1.0,
+        "var": "3_155029947_C_G"
+      }
+    ],
+    "EGFR_MONDO_0004975": [
+      {
+        "qtl_type": "eqtl",
+        "tissue": "frontal cortex",
+        "n_gwas": 4,
+        "n_fg": 2,
+        "n_nonfg": 2,
+        "max_h4": 0.997,
+        "avg_sign": 1.0,
+        "var": "7_55169387_T_C"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "cerebellum",
+        "n_gwas": 4,
+        "n_fg": 2,
+        "n_nonfg": 2,
+        "max_h4": 0.996,
+        "avg_sign": 1.0,
+        "var": "7_55169387_T_C"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "nucleus accumbens",
+        "n_gwas": 4,
+        "n_fg": 2,
+        "n_nonfg": 2,
+        "max_h4": 0.996,
+        "avg_sign": 1.0,
+        "var": "7_54881563_A_G"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "caudate nucleus",
+        "n_gwas": 4,
+        "n_fg": 2,
+        "n_nonfg": 2,
+        "max_h4": 0.995,
+        "avg_sign": 1.0,
+        "var": "7_55169387_T_C"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "putamen",
+        "n_gwas": 3,
+        "n_fg": 2,
+        "n_nonfg": 1,
+        "max_h4": 0.997,
+        "avg_sign": 1.0,
+        "var": "7_54881563_A_G"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "dorsolateral prefrontal cortex",
+        "n_gwas": 3,
+        "n_fg": 2,
+        "n_nonfg": 1,
+        "max_h4": 0.997,
+        "avg_sign": 1.0,
+        "var": "7_54881563_A_G"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "anterior cingulate cortex",
+        "n_gwas": 3,
+        "n_fg": 2,
+        "n_nonfg": 1,
+        "max_h4": 0.997,
+        "avg_sign": 1.0,
+        "var": "7_54881563_A_G"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "hypothalamus",
+        "n_gwas": 3,
+        "n_fg": 2,
+        "n_nonfg": 1,
+        "max_h4": 0.995,
+        "avg_sign": 1.0,
+        "var": "7_54881563_A_G"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "omental fat pad",
+        "n_gwas": 1,
+        "n_fg": 0,
+        "n_nonfg": 1,
+        "max_h4": 0.996,
+        "avg_sign": 1.0,
+        "var": "7_55169387_T_C"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "ascending aorta",
+        "n_gwas": 1,
+        "n_fg": 0,
+        "n_nonfg": 1,
+        "max_h4": 0.995,
+        "avg_sign": 1.0,
+        "var": "7_55169387_T_C"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "tibial nerve",
+        "n_gwas": 1,
+        "n_fg": 0,
+        "n_nonfg": 1,
+        "max_h4": 0.993,
+        "avg_sign": null,
+        "var": "7_55169387_T_C"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "adipose tissue",
+        "n_gwas": 1,
+        "n_fg": 0,
+        "n_nonfg": 1,
+        "max_h4": 0.993,
+        "avg_sign": null,
+        "var": "7_55169387_T_C"
+      }
+    ],
+    "GHR_MONDO_0004981": [
+      {
+        "qtl_type": "pqtl",
+        "tissue": "blood plasma",
+        "n_gwas": 3,
+        "n_fg": 3,
+        "n_nonfg": 0,
+        "max_h4": 0.999,
+        "avg_sign": -1.0,
+        "var": "5_42331778_G_T"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "dorsolateral prefrontal cortex",
+        "n_gwas": 4,
+        "n_fg": 4,
+        "n_nonfg": 0,
+        "max_h4": 0.963,
+        "avg_sign": -1.0,
+        "var": "5_42597377_T_C"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "transverse colon",
+        "n_gwas": 2,
+        "n_fg": 1,
+        "n_nonfg": 1,
+        "max_h4": 0.838,
+        "avg_sign": -1.0,
+        "var": "5_42590378_T_G"
+      },
+      {
+        "qtl_type": "sceqtl",
+        "tissue": "floor plate",
+        "n_gwas": 3,
+        "n_fg": 2,
+        "n_nonfg": 1,
+        "max_h4": 0.941,
+        "avg_sign": -1.0,
+        "var": "5_42597377_T_C"
+      },
+      {
+        "qtl_type": "sceqtl",
+        "tissue": "ileal goblet cell",
+        "n_gwas": 2,
+        "n_fg": 1,
+        "n_nonfg": 1,
+        "max_h4": 0.934,
+        "avg_sign": -1.0,
+        "var": "5_42590378_T_G"
+      }
+    ],
+    "IGF1R_MONDO_0004981": [
+      {
+        "qtl_type": "eqtl",
+        "tissue": "left ventricle myocardium",
+        "n_gwas": 11,
+        "n_fg": 5,
+        "n_nonfg": 6,
+        "max_h4": 0.992,
+        "avg_sign": -1.0,
+        "var": "15_98729846_C_T"
+      }
+    ],
+    "EDNRA_MONDO_0005010": [
+      {
+        "qtl_type": "eqtl",
+        "tissue": "esophagus squamous epithelium",
+        "n_gwas": 28,
+        "n_fg": 1,
+        "n_nonfg": 27,
+        "max_h4": 0.997,
+        "avg_sign": 1.0,
+        "var": "4_147480038_G_A"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "skin of body",
+        "n_gwas": 28,
+        "n_fg": 1,
+        "n_nonfg": 27,
+        "max_h4": 0.988,
+        "avg_sign": 1.0,
+        "var": "4_147479667_C_A"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "suprapubic skin",
+        "n_gwas": 27,
+        "n_fg": 1,
+        "n_nonfg": 26,
+        "max_h4": 0.997,
+        "avg_sign": 1.0,
+        "var": "4_147476545_C_CA"
+      }
+    ],
+    "CYP19A1_MONDO_0005010": [
+      {
+        "qtl_type": "eqtl",
+        "tissue": "skin of body",
+        "n_gwas": 1,
+        "n_fg": 0,
+        "n_nonfg": 1,
+        "max_h4": 0.989,
+        "avg_sign": -1.0,
+        "var": "15_51224903_T_C"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "adipose tissue",
+        "n_gwas": 1,
+        "n_fg": 0,
+        "n_nonfg": 1,
+        "max_h4": 0.986,
+        "avg_sign": -1.0,
+        "var": "15_51224903_T_C"
+      }
+    ],
+    "PCSK9_MONDO_0005350": [
+      {
+        "qtl_type": "pqtl",
+        "tissue": "blood plasma",
+        "n_gwas": 2,
+        "n_fg": 0,
+        "n_nonfg": 2,
+        "max_h4": 1.0,
+        "avg_sign": 1.0,
+        "var": "1_55039974_G_T"
+      }
+    ],
+    "CDK6_MONDO_0005350": [
+      {
+        "qtl_type": "eqtl",
+        "tissue": "lymphoblastoid cell line",
+        "n_gwas": 1,
+        "n_fg": 0,
+        "n_nonfg": 1,
+        "max_h4": 0.996,
+        "avg_sign": -1.0,
+        "var": "7_92618762_C_T"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "testis",
+        "n_gwas": 1,
+        "n_fg": 0,
+        "n_nonfg": 1,
+        "max_h4": 0.838,
+        "avg_sign": null,
+        "var": "7_92618762_C_T"
+      }
+    ],
+    "TNFSF11_MONDO_0005420": [
+      {
+        "qtl_type": "pqtl",
+        "tissue": "blood plasma",
+        "n_gwas": 9,
+        "n_fg": 5,
+        "n_nonfg": 4,
+        "max_h4": 0.975,
+        "avg_sign": -1.0,
+        "var": "13_42470810_A_C"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "lymphoblastoid cell line",
+        "n_gwas": 12,
+        "n_fg": 7,
+        "n_nonfg": 5,
+        "max_h4": 0.993,
+        "avg_sign": -1.0,
+        "var": "13_42457902_T_C"
+      },
+      {
+        "qtl_type": "eqtl",
+        "tissue": "T cell",
+        "n_gwas": 1,
+        "n_fg": 0,
+        "n_nonfg": 1,
+        "max_h4": 0.898,
+        "avg_sign": null,
+        "var": "13_42435430_C_G"
+      },
+      {
+        "qtl_type": "sceqtl",
+        "tissue": "CD4-positive, alpha-beta T cell",
+        "n_gwas": 1,
+        "n_fg": 0,
+        "n_nonfg": 1,
+        "max_h4": 0.987,
+        "avg_sign": null,
+        "var": "13_42489695_A_T"
+      },
+      {
+        "qtl_type": "sceqtl",
+        "tissue": "central memory CD4-positive, alpha-beta T cell",
+        "n_gwas": 1,
+        "n_fg": 0,
+        "n_nonfg": 1,
+        "max_h4": 0.986,
+        "avg_sign": null,
+        "var": "13_42489695_A_T"
+      }
+    ]
+  },
+  "faers_feasibility": [
+    {
+      "arm": "HF_Sacubitril_vs_ARB [Sacubitril]",
+      "n_total": 32141,
+      "n_events": 803,
+      "rate_per_10k": 249.84
+    },
+    {
+      "arm": "HF_Sacubitril_vs_ARB [ACEi_Ctrl]",
+      "n_total": 8849,
+      "n_events": 123,
+      "rate_per_10k": 139.0
+    },
+    {
+      "arm": "HF_Sacubitril_vs_ARB [ARB_Ctrl]",
+      "n_total": 5571,
+      "n_events": 74,
+      "rate_per_10k": 132.83
+    },
+    {
+      "arm": "HTN_ACEi_vs_ARB [ACEi]",
+      "n_total": 113654,
+      "n_events": 286,
+      "rate_per_10k": 25.16
+    },
+    {
+      "arm": "HTN_ACEi_vs_ARB [ARB]",
+      "n_total": 108482,
+      "n_events": 422,
+      "rate_per_10k": 38.9
+    },
+    {
+      "arm": "Acro_Pegvisomant_vs_Octreotide [Pegvisomant]",
+      "n_total": 2741,
+      "n_events": 56,
+      "rate_per_10k": 204.3
+    },
+    {
+      "arm": "Acro_Pegvisomant_vs_Octreotide [Octreotide/Lanreotide]",
+      "n_total": 4789,
+      "n_events": 24,
+      "rate_per_10k": 50.11
+    },
+    {
+      "arm": "TED_Teprotumumab [Teprotumumab_ALL]",
+      "n_total": 5951,
+      "n_events": 27,
+      "rate_per_10k": 45.37
+    },
+    {
+      "arm": "PAH_ERA_vs_PDE5i [Ambrisentan/Macitentan/Bosentan]",
+      "n_total": 99208,
+      "n_events": 874,
+      "rate_per_10k": 88.1
+    },
+    {
+      "arm": "PAH_ERA_vs_PDE5i [Sildenafil/Tadalafil]",
+      "n_total": 36500,
+      "n_events": 307,
+      "rate_per_10k": 84.11
+    },
+    {
+      "arm": "BC_AI_vs_Tamoxifen [Anastrozole/Letrozole/Exemestane]",
+      "n_total": 70101,
+      "n_events": 413,
+      "rate_per_10k": 58.91
+    },
+    {
+      "arm": "BC_AI_vs_Tamoxifen [Tamoxifen]",
+      "n_total": 2241,
+      "n_events": 18,
+      "rate_per_10k": 80.32
+    },
+    {
+      "arm": "Osteo_Denosumab_vs_Bisph [Denosumab]",
+      "n_total": 64739,
+      "n_events": 125,
+      "rate_per_10k": 19.31
+    },
+    {
+      "arm": "Osteo_Denosumab_vs_Bisph [Bisphosphonates]",
+      "n_total": 40667,
+      "n_events": 854,
+      "rate_per_10k": 210.0
+    },
+    {
+      "arm": "Lipid_PCSK9i_vs_Statin [PCSK9i]",
+      "n_total": 54179,
+      "n_events": 31,
+      "rate_per_10k": 5.72
+    },
+    {
+      "arm": "Lipid_PCSK9i_vs_Statin [Ezetimibe/Atorvastatin]",
+      "n_total": 23368,
+      "n_events": 29,
+      "rate_per_10k": 12.41
+    },
+    {
+      "arm": "BC_CDK46_vs_AI [Palbo/Ribo/Abema]",
+      "n_total": 91067,
+      "n_events": 12,
+      "rate_per_10k": 1.32
+    }
+  ],
+  "elapsed_sec": 42.8
+}

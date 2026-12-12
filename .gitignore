@@ -1,0 +1,4 @@
+
+# Pan-drug atlas large local data (keep scripts, configs, and audit outputs in Git)
+pan-drug-atlas/data/
+pan-drug-atlas/.venv/

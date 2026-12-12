@@ -1,0 +1,40 @@
+{
+  "n_raw_coloc_rows": 345658,
+  "n_strict_cis_coloc_rows": 296349,
+  "cis_gate_by_modality": [
+    {
+      "qtl_type": "eqtl",
+      "raw": 145891,
+      "cis": 145235,
+      "trans_purged": 656,
+      "pct_purged": 0.4
+    },
+    {
+      "qtl_type": "sqtl",
+      "raw": 112105,
+      "cis": 111757,
+      "trans_purged": 348,
+      "pct_purged": 0.3
+    },
+    {
+      "qtl_type": "pqtl",
+      "raw": 49530,
+      "cis": 1388,
+      "trans_purged": 48142,
+      "pct_purged": 97.2
+    },
+    {
+      "qtl_type": "sceqtl",
+      "raw": 38132,
+      "cis": 37969,
+      "trans_purged": 163,
+      "pct_purged": 0.4
+    }
+  ],
+  "n_unique_cis_gene_disease_pairs": 4166,
+  "n_unique_cis_genes_hit": 667,
+  "n_unique_cis_diseases_hit": 184,
+  "n_tier2_replicated_novel_pairs": 157,
+  "n_tier1_replicated_novel_pairs": 919,
+  "elapsed_sec": 1.5
+}
