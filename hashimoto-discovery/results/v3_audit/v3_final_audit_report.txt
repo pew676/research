@@ -1,0 +1,147 @@
+================================================================================
+AUDIT 1 & 5: DONOR-STRATIFIED scRNA-seq REPRODUCIBILITY & HSD11B2 LINEAGE CHECK
+================================================================================
+Found local h5ad candidates: ['data/processed/thyroid_paratumor_qc.h5ad']
+Loaded data/processed/thyroid_paratumor_qc.h5ad: shape=(50666, 33694), obs_cols=['gsm', 'patient', 'n_genes_by_counts', 'total_counts', 'total_counts_mt', 'pct_counts_mt', 'score_Thyrocyte', 'score_T_NK_cell', 'score_B_Plasma', 'score_Myeloid', 'score_Endo_Stroma', 'cell_type']
+Detected donor_col=patient, lin_col=cell_type
+Sliced 28/28 genes (max=7.44, RAM=5.7 MB)
+
+[AUDIT 5 — HSD11B2 & NR3C2 Across All GSE184362 Lineages]
+  B_Plasma               (n=11,624) | HSD11B2+= 0.01% (mean=0.0001) | NR3C2+= 0.97% | Both+= 0.00%
+  Endo_Stroma            (n= 1,314) | HSD11B2+= 0.30% (mean=0.0041) | NR3C2+= 3.88% | Both+= 0.00%
+  Myeloid                (n= 1,468) | HSD11B2+= 0.20% (mean=0.0028) | NR3C2+= 0.95% | Both+= 0.00%
+  Other                  (n=   468) | HSD11B2+= 0.00% (mean=0.0000) | NR3C2+= 2.78% | Both+= 0.00%
+  T_NK_cell              (n=28,493) | HSD11B2+= 0.01% (mean=0.0001) | NR3C2+= 1.86% | Both+= 0.00%
+  Thyrocyte              (n= 7,299) | HSD11B2+= 3.47% (mean=0.0424) | NR3C2+=12.44% | Both+= 0.42%
+
+[AUDIT 1 — Within-Donor Adjusted Slopes: S1PR4+ vs S1PR4- in T.?NK (n=28,493)]
+    Donor Patient_1   : total= 4193 | S1PR4+= 684 | S1PR4-= 3509
+    Donor Patient_2   : total= 6118 | S1PR4+= 729 | S1PR4-= 5389
+    Donor Patient_3   : total= 7060 | S1PR4+=1025 | S1PR4-= 6035
+    Donor Patient_5   : total=  326 | S1PR4+=  16 | S1PR4-=  310
+    Donor Patient_8   : total= 6000 | S1PR4+= 682 | S1PR4-= 5318
+    Donor Patient_9   : total= 4796 | S1PR4+=1270 | S1PR4-= 3526
+    KLF2     | concord=6/6 (+)    | median=+0.1278 [min=+0.0611, max=+0.2153] | sign_p=0.0312 | wilc_p=0.0312 | t_p=0.0023
+    GZMB     | concord=6/6 (+)    | median=+0.0772 [min=+0.0138, max=+0.6577] | sign_p=0.0312 | wilc_p=0.0312 | t_p=0.1555
+    PRF1     | concord=5/6 (+)    | median=+0.0422 [min=-0.1318, max=+0.0729] | sign_p=0.2188 | wilc_p=0.4375 | t_p=0.6520
+    S1PR1    | concord=4/6 (+)    | median=+0.0172 [min=-0.0388, max=+0.0365] | sign_p=0.6875 | wilc_p=0.5625 | t_p=0.4314
+    IL7R     | concord=5/6 (+)    | median=+0.0458 [min=-0.0693, max=+0.1963] | sign_p=0.2188 | wilc_p=0.2188 | t_p=0.1803
+    SELL     | concord=4/6 (+)    | median=+0.0483 [min=-0.0134, max=+0.1134] | sign_p=0.6875 | wilc_p=0.1562 | t_p=0.0734
+    CCR7     | concord=3/6 (+)    | median=-0.0151 [min=-0.1620, max=+0.1522] | sign_p=1.0000 | wilc_p=0.6875 | t_p=0.7482
+    TCF7     | concord=3/6 (+)    | median=-0.0183 [min=-0.1179, max=+0.0157] | sign_p=1.0000 | wilc_p=0.4375 | t_p=0.1679
+    PDCD1    | concord=6/6 (-)    | median=-0.0192 [min=-0.0585, max=-0.0163] | sign_p=0.0312 | wilc_p=0.0312 | t_p=0.0113
+    CTLA4    | concord=5/6 (-)    | median=-0.0356 [min=-0.1713, max=+0.0124] | sign_p=0.2188 | wilc_p=0.0625 | t_p=0.0900
+    CXCL13   | concord=5/6 (-)    | median=-0.0404 [min=-0.0882, max=+0.0545] | sign_p=0.2188 | wilc_p=0.2188 | t_p=0.1444
+
+[AUDIT 1 — Within-Donor Adjusted Slopes: S1PR4+ vs S1PR4- in Myeloid (n=1,468)]
+    Donor Patient_1   : total=   72 | S1PR4+=  10 | S1PR4-=   62
+    Donor Patient_2   : total=   94 | S1PR4+=   9 | S1PR4-=   85
+    Donor Patient_3   : total=   38 | S1PR4+=   3 | S1PR4-=   35
+    Donor Patient_5   : total=  590 | S1PR4+=  34 | S1PR4-=  556
+    Donor Patient_8   : total=  327 | S1PR4+=  31 | S1PR4-=  296
+    Donor Patient_9   : total=  347 | S1PR4+=  93 | S1PR4-=  254
+    S100A9   | concord=3/5 (+)    | median=+0.3221 [min=-0.7322, max=+0.7925] | sign_p=1.0000 | wilc_p=0.6250 | t_p=0.5005
+    S100A8   | concord=3/5 (+)    | median=+0.2875 [min=-0.5123, max=+0.7484] | sign_p=1.0000 | wilc_p=0.4375 | t_p=0.4373
+    FCN1     | concord=3/5 (+)    | median=+0.1618 [min=-0.4044, max=+0.6366] | sign_p=1.0000 | wilc_p=0.4375 | t_p=0.3955
+    CD68     | concord=4/5 (+)    | median=+0.1056 [min=-0.0478, max=+0.3169] | sign_p=0.3750 | wilc_p=0.1250 | t_p=0.1233
+    CXCL10   | concord=3/5 (+)    | median=+0.0128 [min=-0.1132, max=+0.2031] | sign_p=1.0000 | wilc_p=1.0000 | t_p=0.7841
+    CD86     | concord=3/5 (-)    | median=-0.1056 [min=-0.2185, max=+0.3106] | sign_p=1.0000 | wilc_p=1.0000 | t_p=0.8705
+    IL1B     | concord=5/5 (-)    | median=-0.2229 [min=-0.9656, max=-0.0488] | sign_p=0.0625 | wilc_p=0.0625 | t_p=0.1053
+    APOE     | concord=3/5 (+)    | median=+0.0462 [min=-0.6591, max=+0.7402] | sign_p=1.0000 | wilc_p=0.8125 | t_p=0.9205
+    C1QA     | concord=3/5 (+)    | median=+0.0715 [min=-0.7677, max=+0.3732] | sign_p=1.0000 | wilc_p=1.0000 | t_p=0.5864
+
+[AUDIT 1 — Within-Donor Adjusted Slopes: NR3C2+ vs NR3C2- in Thyro (n=7,299)]
+    Donor Patient_1   : total=   13 | NR3C2+=   0 | NR3C2-=   13
+    Donor Patient_2   : total=    1 | NR3C2+=   0 | NR3C2-=    1
+    Donor Patient_3   : total=   67 | NR3C2+=   2 | NR3C2-=   65
+    Donor Patient_5   : total= 1718 | NR3C2+=  68 | NR3C2-= 1650
+    Donor Patient_8   : total= 5113 | NR3C2+= 757 | NR3C2-= 4356
+    Donor Patient_9   : total=  387 | NR3C2+=  81 | NR3C2-=  306
+    HLA-DRA  | concord=3/3 (+)    | median=+0.0626 [min=+0.0267, max=+0.1901] | sign_p=0.2500 | wilc_p=nan | t_p=0.2012
+    FAS      | concord=3/3 (+)    | median=+0.0084 [min=+0.0034, max=+0.0212] | sign_p=0.2500 | wilc_p=nan | t_p=0.1734
+    BAX      | concord=2/3 (+)    | median=+0.0033 [min=-0.0403, max=+0.0470] | sign_p=1.0000 | wilc_p=nan | t_p=0.9071
+    HSD11B2  | concord=2/3 (-)    | median=-0.0105 [min=-0.0114, max=+0.0226] | sign_p=1.0000 | wilc_p=nan | t_p=0.9840
+    PAX8     | concord=2/3 (+)    | median=+0.0734 [min=-0.0189, max=+0.0991] | sign_p=1.0000 | wilc_p=nan | t_p=0.2890
+    TG       | concord=2/3 (-)    | median=-0.0166 [min=-0.0334, max=+0.0616] | sign_p=1.0000 | wilc_p=nan | t_p=0.9069
+
+================================================================================
+AUDIT 4: GTEx v8 49-TISSUE EFFECT-SIZE HETEROGENEITY FOR NR3C2 (rs28435578)
+================================================================================
+  Global 49-tissue Cochran's Q = 423.83 (df=48, p=1.27e-61)
+  Non-thyroid 48-tissue Cochran's Q = 58.42 (df=47, p=0.123; pooled non-thyroid NES=-0.0078)
+                tissue   N       nes       se     ci_lo    ci_hi            p  p_het_vs_thyroid
+               Thyroid 574  0.640489 0.033512  0.574806 0.706172 1.205911e-61      1.000000e+00
+         Kidney_Cortex  73  0.153873 0.093741 -0.029859 0.337605 1.072354e-01      1.018072e-06
+  Heart_Left_Ventricle 386  0.036894 0.028286 -0.018547 0.092334 1.930786e-01      4.203578e-43
+          Artery_Aorta 387  0.023896 0.025610 -0.026299 0.074092 3.514851e-01      2.120191e-48
+Heart_Atrial_Appendage 372  0.021580 0.027217 -0.031764 0.074925 4.284558e-01      1.302851e-46
+           Whole_Blood 670 -0.016528 0.023366 -0.062326 0.029270 4.796269e-01      3.398306e-58
+         Adrenal_Gland 233 -0.030565 0.056242 -0.140800 0.079670 5.874440e-01      1.184863e-24
+             Pituitary 237 -0.001839 0.050944 -0.101689 0.098011 9.712412e-01      6.037468e-26
+
+================================================================================
+AUDIT 6: FAERS COMPLETE 2x2 TABLES, ALL 4 NEGATIVE CONTROLS, ROLE-1 & DEDUP AUDIT
+================================================================================
+  HF_Spiro_Only  [ALL] Hypothyroidism  | 2x2: ( 20/ 3,450) vs ( 81/19,562) | ROR=1.40 [0.86-2.29] p=2.07e-01
+  HF_Spiro_Only  [ALL] NC_Hyperthyroid | 2x2: (  2/ 3,450) vs ( 46/19,562) | ROR=0.25 [0.06-1.01] p=3.98e-02
+  HF_Spiro_Only  [ALL] NC_Osteoarth    | 2x2: (  6/ 3,450) vs ( 42/19,562) | ROR=0.81 [0.34-1.91] p=8.39e-01
+  HF_Spiro_Only  [ALL] NC_Cataract     | 2x2: (  8/ 3,450) vs ( 49/19,562) | ROR=0.93 [0.44-1.96] p=1.00e+00
+  HF_Spiro_Only  [ALL] NC_BackPain     | 2x2: ( 35/ 3,450) vs (192/19,562) | ROR=1.03 [0.72-1.49] p=8.52e-01
+  HF_Spiro_Only  [HCP] Hypothyroidism  | 2x2: ( 15/ 2,530) vs ( 63/14,132) | ROR=1.33 [0.76-2.34] p=3.41e-01
+  HF_Spiro_Only  [HCP] NC_Hyperthyroid | 2x2: (  0/ 2,530) vs ( 41/14,132) | ROR=0.07 [0.00-1.09] p=1.79e-03
+  HF_Spiro_Only  [HCP] NC_Osteoarth    | 2x2: (  4/ 2,530) vs ( 17/14,132) | ROR=1.31 [0.44-3.91] p=5.48e-01
+  HF_Spiro_Only  [HCP] NC_Cataract     | 2x2: (  2/ 2,530) vs ( 14/14,132) | ROR=0.80 [0.18-3.51] p=1.00e+00
+  HF_Spiro_Only  [HCP] NC_BackPain     | 2x2: ( 17/ 2,530) vs ( 76/14,132) | ROR=1.25 [0.74-2.12] p=3.86e-01
+  HF_Epler_Only  [ALL] Hypothyroidism  | 2x2: (  9/ 1,163) vs ( 81/19,562) | ROR=1.88 [0.94-3.74] p=1.00e-01
+  HF_Epler_Only  [ALL] NC_Hyperthyroid | 2x2: (  0/ 1,163) vs ( 46/19,562) | ROR=0.18 [0.01-2.93] p=1.12e-01
+  HF_Epler_Only  [ALL] NC_Osteoarth    | 2x2: (  1/ 1,163) vs ( 42/19,562) | ROR=0.40 [0.05-2.91] p=5.17e-01
+  HF_Epler_Only  [ALL] NC_Cataract     | 2x2: (  7/ 1,163) vs ( 49/19,562) | ROR=2.41 [1.09-5.34] p=3.63e-02
+  HF_Epler_Only  [ALL] NC_BackPain     | 2x2: ( 13/ 1,163) vs (192/19,562) | ROR=1.14 [0.65-2.01] p=6.46e-01
+  HF_Epler_Only  [HCP] Hypothyroidism  | 2x2: (  7/   942) vs ( 63/14,132) | ROR=1.67 [0.76-3.66] p=2.08e-01
+  HF_Epler_Only  [HCP] NC_Hyperthyroid | 2x2: (  0/   942) vs ( 41/14,132) | ROR=0.18 [0.01-2.93] p=1.81e-01
+  HF_Epler_Only  [HCP] NC_Osteoarth    | 2x2: (  1/   942) vs ( 17/14,132) | ROR=0.88 [0.12-6.64] p=1.00e+00
+  HF_Epler_Only  [HCP] NC_Cataract     | 2x2: (  2/   942) vs ( 14/14,132) | ROR=2.15 [0.49-9.45] p=2.64e-01
+  HF_Epler_Only  [HCP] NC_BackPain     | 2x2: (  4/   942) vs ( 76/14,132) | ROR=0.79 [0.29-2.16] p=8.18e-01
+  HF_Epler_Loop  [ALL] Hypothyroidism  | 2x2: ( 10/ 1,274) vs ( 81/19,562) | ROR=1.90 [0.98-3.68] p=7.30e-02
+  HF_Epler_Loop  [ALL] NC_Hyperthyroid | 2x2: (  2/ 1,274) vs ( 46/19,562) | ROR=0.67 [0.16-2.75] p=1.00e+00
+  HF_Epler_Loop  [ALL] NC_Osteoarth    | 2x2: (  0/ 1,274) vs ( 42/19,562) | ROR=0.18 [0.01-2.93] p=1.82e-01
+  HF_Epler_Loop  [ALL] NC_Cataract     | 2x2: (  5/ 1,274) vs ( 49/19,562) | ROR=1.57 [0.62-3.94] p=3.83e-01
+  HF_Epler_Loop  [ALL] NC_BackPain     | 2x2: ( 15/ 1,274) vs (192/19,562) | ROR=1.20 [0.71-2.04] p=4.65e-01
+  HF_Epler_Loop  [HCP] Hypothyroidism  | 2x2: (  9/ 1,074) vs ( 63/14,132) | ROR=1.89 [0.94-3.80] p=9.89e-02
+  HF_Epler_Loop  [HCP] NC_Hyperthyroid | 2x2: (  2/ 1,074) vs ( 41/14,132) | ROR=0.64 [0.15-2.65] p=7.67e-01
+  HF_Epler_Loop  [HCP] NC_Osteoarth    | 2x2: (  0/ 1,074) vs ( 17/14,132) | ROR=0.38 [0.02-6.25] p=6.28e-01
+  HF_Epler_Loop  [HCP] NC_Cataract     | 2x2: (  1/ 1,074) vs ( 14/14,132) | ROR=0.94 [0.12-7.15] p=1.00e+00
+  HF_Epler_Loop  [HCP] NC_BackPain     | 2x2: ( 13/ 1,074) vs ( 76/14,132) | ROR=2.27 [1.25-4.09] p=1.09e-02
+  HTN_Spiro_Only [ALL] Hypothyroidism  | 2x2: (466/92,778) vs (801/235,732) | ROR=1.48 [1.32-1.66] p=4.51e-11
+  HTN_Spiro_Only [ALL] NC_Hyperthyroid | 2x2: (155/92,778) vs (266/235,732) | ROR=1.48 [1.22-1.81] p=1.43e-04
+  HTN_Spiro_Only [ALL] NC_Osteoarth    | 2x2: (258/92,778) vs (1831/235,732) | ROR=0.36 [0.31-0.41] p=1.21e-68
+  HTN_Spiro_Only [ALL] NC_Cataract     | 2x2: (345/92,778) vs (1831/235,732) | ROR=0.48 [0.42-0.54] p=3.56e-42
+  HTN_Spiro_Only [ALL] NC_BackPain     | 2x2: (1654/92,778) vs (5545/235,732) | ROR=0.75 [0.71-0.80] p=1.43e-24
+  HTN_Spiro_Only [HCP] Hypothyroidism  | 2x2: (249/52,570) vs (417/114,956) | ROR=1.31 [1.12-1.53] p=9.42e-04
+  HTN_Spiro_Only [HCP] NC_Hyperthyroid | 2x2: (105/52,570) vs (147/114,956) | ROR=1.56 [1.22-2.01] p=6.49e-04
+  HTN_Spiro_Only [HCP] NC_Osteoarth    | 2x2: (111/52,570) vs (789/114,956) | ROR=0.31 [0.25-0.37] p=6.98e-41
+  HTN_Spiro_Only [HCP] NC_Cataract     | 2x2: (122/52,570) vs (745/114,956) | ROR=0.36 [0.29-0.43] p=3.74e-32
+  HTN_Spiro_Only [HCP] NC_BackPain     | 2x2: (731/52,570) vs (2246/114,956) | ROR=0.71 [0.65-0.77] p=1.39e-16
+
+[AUDIT 6B — Record-Level Role Attribution, Dedup & Exclusivity Audit on Hypothyroidism Cases]
+  HF_Spiro_Only     : fetched= 20 | uniq_sid= 20 | uniq_strict_demo= 18 | uniq_relaxed_xMfr= 18 | Roles={'1_Suspect': 4, '2_Concomitant': 16, '3_Interacting': 0, 'Other': 0} | Role1_dedup=  2 | Role1+3_dedup=  2 | tox_leak=12, loop_mention=1
+  HF_Epler_Only     : fetched=  9 | uniq_sid=  9 | uniq_strict_demo=  9 | uniq_relaxed_xMfr=  7 | Roles={'1_Suspect': 8, '2_Concomitant': 1, '3_Interacting': 0, 'Other': 0} | Role1_dedup=  8 | Role1+3_dedup=  8 | tox_leak=1, loop_mention=0
+  HF_Epler_Loop     : fetched= 10 | uniq_sid= 10 | uniq_strict_demo=  9 | uniq_relaxed_xMfr=  7 | Roles={'1_Suspect': 6, '2_Concomitant': 4, '3_Interacting': 0, 'Other': 0} | Role1_dedup=  5 | Role1+3_dedup=  5 | tox_leak=7, loop_mention=10
+  HF_Loop_Ctrl      : fetched= 81 | uniq_sid= 81 | uniq_strict_demo= 77 | uniq_relaxed_xMfr= 68 | Roles={'1_Suspect': 20, '2_Concomitant': 54, '3_Interacting': 7, 'Other': 0} | Role1_dedup= 19 | Role1+3_dedup= 24 | tox_leak=36, loop_mention=81
+  HTN_Spiro_Only    : fetched=300 | uniq_sid=300 | uniq_strict_demo=269 | uniq_relaxed_xMfr=172 | Roles={'1_Suspect': 181, '2_Concomitant': 117, '3_Interacting': 2, 'Other': 0} | Role1_dedup=151 | Role1+3_dedup=153 | tox_leak=17, loop_mention=53
+  HTN_Thiaz_Ctrl    : fetched=300 | uniq_sid=300 | uniq_strict_demo=293 | uniq_relaxed_xMfr=265 | Roles={'1_Suspect': 69, '2_Concomitant': 230, '3_Interacting': 1, 'Other': 0} | Role1_dedup= 68 | Role1+3_dedup= 69 | tox_leak=20, loop_mention=72
+
+[AUDIT 6C — Role-1-Only & Deduplicated Sensitivity RORs (HF Arms vs Loop Comparator)]
+  HF_Spiro_Only  | Dedup All-Roles: (18/3,450 vs 77/19,562) ROR=1.33 [0.79-2.22] p=3.12e-01
+  HF_Spiro_Only  | Dedup Role-1   : (2/3,409 vs 19/19,336) ROR=0.60 [0.14-2.56] p=7.59e-01
+  HF_Epler_Only  | Dedup All-Roles: (9/1,163 vs 77/19,562) ROR=1.97 [0.99-3.95] p=5.85e-02
+  HF_Epler_Only  | Dedup Role-1   : (8/1,149 vs 19/19,336) ROR=7.13 [3.11-16.32] p=8.14e-05
+  HF_Epler_Loop  | Dedup All-Roles: (9/1,274 vs 77/19,562) ROR=1.80 [0.90-3.60] p=1.08e-01
+  HF_Epler_Loop  | Dedup Role-1   : (5/1,261 vs 19/19,336) ROR=4.05 [1.51-10.86] p=1.37e-02
+
+================================================================================
+AUDIT 8: 1000G FINNISH (FIN) vs EUR LD PROXY CHECK FOR S1PR4 rs61731111
+================================================================================
+  1000GENOMES:phase_3:FIN   : n(r2>=0.2)=107 | max_r2=0.756955 | top5=[('rs79926321', 0.757), ('rs143941560', 0.6), ('rs111427441', 0.473), ('rs12461480', 0.448), ('rs1637798', 0.448)]
+
+=== V3 FINAL SCIENTIFIC AUDIT COMPLETE ===

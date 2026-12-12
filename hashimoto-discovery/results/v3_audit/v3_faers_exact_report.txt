@@ -1,0 +1,91 @@
+=== 1. EXACT AND-NOT TOXICANT-FREE 2x2 FAERS TABLES (ALL & HCP) ===
+  HF_Spiro_Only  [ALL   ] Hypothyroidism  | (  5/ 1,588;  31.5/10k) vs ( 27/11,248;  24.0/10k) | ROR=1.31 [0.50-3.41] p=5.87e-01
+  HF_Spiro_Only  [ALL   ] NC_Hyperthyroid | (  1/ 1,588;   6.3/10k) vs (  6/11,248;   5.3/10k) | ROR=1.18 [0.14-9.81] p=6.03e-01
+  HF_Spiro_Only  [ALL   ] NC_Osteoarth    | (  5/ 1,588;  31.5/10k) vs ( 21/11,248;  18.7/10k) | ROR=1.69 [0.64-4.48] p=3.63e-01
+  HF_Spiro_Only  [ALL   ] NC_Cataract     | (  4/ 1,588;  25.2/10k) vs ( 27/11,248;  24.0/10k) | ROR=1.05 [0.37-3.00] p=7.89e-01
+  HF_Spiro_Only  [ALL   ] NC_BackPain     | ( 18/ 1,588; 113.4/10k) vs (117/11,248; 104.0/10k) | ROR=1.09 [0.66-1.80] p=6.94e-01
+  HF_Spiro_Only  [HCP   ] Hypothyroidism  | (  4/ 1,088;  36.8/10k) vs ( 19/ 7,786;  24.4/10k) | ROR=1.51 [0.51-4.44] p=5.17e-01
+  HF_Spiro_Only  [HCP   ] NC_Hyperthyroid | (  0/ 1,088;   0.0/10k) vs (  5/ 7,786;   6.4/10k) | ROR=0.65 [0.04-11.76] p=1.00e+00
+  HF_Spiro_Only  [HCP   ] NC_Osteoarth    | (  4/ 1,088;  36.8/10k) vs (  7/ 7,786;   9.0/10k) | ROR=4.10 [1.20-14.03] p=3.65e-02
+  HF_Spiro_Only  [HCP   ] NC_Cataract     | (  1/ 1,088;   9.2/10k) vs (  7/ 7,786;   9.0/10k) | ROR=1.02 [0.13-8.32] p=1.00e+00
+  HF_Spiro_Only  [HCP   ] NC_BackPain     | ( 11/ 1,088; 101.1/10k) vs ( 50/ 7,786;  64.2/10k) | ROR=1.58 [0.82-3.04] p=1.69e-01
+  HF_Spiro_Only  [Female] Hypothyroidism  | (  3/   579;  51.8/10k) vs ( 13/ 5,013;  25.9/10k) | ROR=2.00 [0.57-7.05] p=2.26e-01
+  HF_Spiro_Only  [Male  ] Hypothyroidism  | (  2/   923;  21.7/10k) vs ( 13/ 5,574;  23.3/10k) | ROR=0.93 [0.21-4.12] p=1.00e+00
+  HF_Epler_Only  [ALL   ] Hypothyroidism  | (  3/   489;  61.3/10k) vs ( 27/11,248;  24.0/10k) | ROR=2.57 [0.78-8.49] p=1.28e-01
+  HF_Epler_Only  [ALL   ] NC_Hyperthyroid | (  0/   489;   0.0/10k) vs (  6/11,248;   5.3/10k) | ROR=1.77 [0.10-31.41] p=1.00e+00
+  HF_Epler_Only  [ALL   ] NC_Osteoarth    | (  0/   489;   0.0/10k) vs ( 21/11,248;  18.7/10k) | ROR=0.53 [0.03-8.82] p=1.00e+00
+  HF_Epler_Only  [ALL   ] NC_Cataract     | (  1/   489;  20.4/10k) vs ( 27/11,248;  24.0/10k) | ROR=0.85 [0.12-6.28] p=1.00e+00
+  HF_Epler_Only  [ALL   ] NC_BackPain     | (  3/   489;  61.3/10k) vs (117/11,248; 104.0/10k) | ROR=0.59 [0.19-1.85] p=4.91e-01
+  HF_Epler_Only  [HCP   ] Hypothyroidism  | (  3/   396;  75.8/10k) vs ( 19/ 7,786;  24.4/10k) | ROR=3.12 [0.92-10.59] p=8.77e-02
+  HF_Epler_Only  [HCP   ] NC_Hyperthyroid | (  0/   396;   0.0/10k) vs (  5/ 7,786;   6.4/10k) | ROR=1.78 [0.10-32.32] p=1.00e+00
+  HF_Epler_Only  [HCP   ] NC_Osteoarth    | (  0/   396;   0.0/10k) vs (  7/ 7,786;   9.0/10k) | ROR=1.31 [0.07-22.94] p=1.00e+00
+  HF_Epler_Only  [HCP   ] NC_Cataract     | (  1/   396;  25.3/10k) vs (  7/ 7,786;   9.0/10k) | ROR=2.81 [0.35-22.92] p=3.28e-01
+  HF_Epler_Only  [HCP   ] NC_BackPain     | (  0/   396;   0.0/10k) vs ( 50/ 7,786;  64.2/10k) | ROR=0.19 [0.01-3.14] p=1.76e-01
+  HF_Epler_Loop  [ALL   ] Hypothyroidism  | (  1/   608;  16.4/10k) vs ( 27/11,248;  24.0/10k) | ROR=0.68 [0.09-5.05] p=1.00e+00
+  HF_Epler_Loop  [ALL   ] NC_Hyperthyroid | (  0/   608;   0.0/10k) vs (  6/11,248;   5.3/10k) | ROR=1.42 [0.08-25.26] p=1.00e+00
+  HF_Epler_Loop  [ALL   ] NC_Osteoarth    | (  0/   608;   0.0/10k) vs ( 21/11,248;  18.7/10k) | ROR=0.43 [0.03-7.09] p=6.24e-01
+  HF_Epler_Loop  [ALL   ] NC_Cataract     | (  5/   608;  82.2/10k) vs ( 27/11,248;  24.0/10k) | ROR=3.45 [1.32-8.98] p=2.23e-02
+  HF_Epler_Loop  [ALL   ] NC_BackPain     | ( 14/   608; 230.3/10k) vs (117/11,248; 104.0/10k) | ROR=2.24 [1.28-3.93] p=8.20e-03
+  HF_Epler_Loop  [HCP   ] Hypothyroidism  | (  0/   496;   0.0/10k) vs ( 19/ 7,786;  24.4/10k) | ROR=0.40 [0.02-6.65] p=6.25e-01
+  HF_Epler_Loop  [HCP   ] NC_Hyperthyroid | (  0/   496;   0.0/10k) vs (  5/ 7,786;   6.4/10k) | ROR=1.42 [0.08-25.80] p=1.00e+00
+  HF_Epler_Loop  [HCP   ] NC_Osteoarth    | (  0/   496;   0.0/10k) vs (  7/ 7,786;   9.0/10k) | ROR=1.04 [0.06-18.32] p=1.00e+00
+  HF_Epler_Loop  [HCP   ] NC_Cataract     | (  1/   496;  20.2/10k) vs (  7/ 7,786;   9.0/10k) | ROR=2.25 [0.28-18.28] p=3.90e-01
+  HF_Epler_Loop  [HCP   ] NC_BackPain     | ( 12/   496; 241.9/10k) vs ( 50/ 7,786;  64.2/10k) | ROR=3.84 [2.03-7.25] p=2.57e-04
+  HTN_Spiro_Only [ALL   ] Hypothyroidism  | ( 15/ 5,570;  26.9/10k) vs (134/47,894;  28.0/10k) | ROR=0.96 [0.56-1.64] p=1.00e+00
+  HTN_Spiro_Only [ALL   ] NC_Hyperthyroid | (  6/ 5,570;  10.8/10k) vs ( 59/47,894;  12.3/10k) | ROR=0.87 [0.38-2.03] p=1.00e+00
+  HTN_Spiro_Only [ALL   ] NC_Osteoarth    | ( 27/ 5,570;  48.5/10k) vs (450/47,894;  94.0/10k) | ROR=0.51 [0.35-0.76] p=2.89e-04
+  HTN_Spiro_Only [ALL   ] NC_Cataract     | ( 30/ 5,570;  53.9/10k) vs (388/47,894;  81.0/10k) | ROR=0.66 [0.46-0.96] p=2.96e-02
+  HTN_Spiro_Only [ALL   ] NC_BackPain     | ( 73/ 5,570; 131.1/10k) vs (943/47,894; 196.9/10k) | ROR=0.66 [0.52-0.84] p=4.14e-04
+  HTN_Spiro_Only [HCP   ] Hypothyroidism  | ( 10/ 3,242;  30.8/10k) vs ( 46/21,577;  21.3/10k) | ROR=1.45 [0.73-2.87] p=3.17e-01
+  HTN_Spiro_Only [HCP   ] NC_Hyperthyroid | (  4/ 3,242;  12.3/10k) vs ( 29/21,577;  13.4/10k) | ROR=0.92 [0.32-2.61] p=1.00e+00
+  HTN_Spiro_Only [HCP   ] NC_Osteoarth    | (  7/ 3,242;  21.6/10k) vs (151/21,577;  70.0/10k) | ROR=0.31 [0.14-0.66] p=5.05e-04
+  HTN_Spiro_Only [HCP   ] NC_Cataract     | (  8/ 3,242;  24.7/10k) vs ( 96/21,577;  44.5/10k) | ROR=0.55 [0.27-1.14] p=1.10e-01
+  HTN_Spiro_Only [HCP   ] NC_BackPain     | ( 26/ 3,242;  80.2/10k) vs (305/21,577; 141.4/10k) | ROR=0.56 [0.38-0.84] p=3.89e-03
+  HTN_Epler_Only [ALL   ] Hypothyroidism  | (  1/   564;  17.7/10k) vs (134/47,894;  28.0/10k) | ROR=0.63 [0.09-4.54] p=1.00e+00
+  HTN_Epler_Only [ALL   ] NC_Hyperthyroid | (  0/   564;   0.0/10k) vs ( 59/47,894;  12.3/10k) | ROR=0.71 [0.04-11.53] p=1.00e+00
+  HTN_Epler_Only [ALL   ] NC_Osteoarth    | (  2/   564;  35.5/10k) vs (450/47,894;  94.0/10k) | ROR=0.38 [0.09-1.51] p=1.86e-01
+  HTN_Epler_Only [ALL   ] NC_Cataract     | (  1/   564;  17.7/10k) vs (388/47,894;  81.0/10k) | ROR=0.22 [0.03-1.55] p=1.45e-01
+  HTN_Epler_Only [ALL   ] NC_BackPain     | (  6/   564; 106.4/10k) vs (943/47,894; 196.9/10k) | ROR=0.54 [0.24-1.20] p=1.65e-01
+  HTN_Epler_Only [HCP   ] Hypothyroidism  | (  0/   382;   0.0/10k) vs ( 46/21,577;  21.3/10k) | ROR=0.61 [0.04-9.84] p=1.00e+00
+  HTN_Epler_Only [HCP   ] NC_Hyperthyroid | (  0/   382;   0.0/10k) vs ( 29/21,577;  13.4/10k) | ROR=0.95 [0.06-15.66] p=1.00e+00
+  HTN_Epler_Only [HCP   ] NC_Osteoarth    | (  0/   382;   0.0/10k) vs (151/21,577;  70.0/10k) | ROR=0.18 [0.01-2.97] p=1.19e-01
+  HTN_Epler_Only [HCP   ] NC_Cataract     | (  1/   382;  26.2/10k) vs ( 96/21,577;  44.5/10k) | ROR=0.59 [0.08-4.22] p=1.00e+00
+  HTN_Epler_Only [HCP   ] NC_BackPain     | (  1/   382;  26.2/10k) vs (305/21,577; 141.4/10k) | ROR=0.18 [0.03-1.31] p=7.16e-02
+
+=== 2. RECORD-LEVEL ROLE-1, DEDUPLICATION & ZERO-LEAK VERIFICATION ===
+  HF_Spiro_Only   | fetched=  5 | dedup_strict=  5 | dedup_xMfr=  5 | Roles(1/2/3)=2/3/0 | R1_dedup=  2 | R1+3_dedup=  2 | tox_leaks=0
+  HF_Epler_Only   | fetched=  3 | dedup_strict=  3 | dedup_xMfr=  3 | Roles(1/2/3)=3/0/0 | R1_dedup=  3 | R1+3_dedup=  3 | tox_leaks=0
+  HF_Epler_Loop   | fetched=  1 | dedup_strict=  1 | dedup_xMfr=  1 | Roles(1/2/3)=0/1/0 | R1_dedup=  0 | R1+3_dedup=  0 | tox_leaks=0
+  HTN_Spiro_Only  | fetched= 15 | dedup_strict= 15 | dedup_xMfr= 14 | Roles(1/2/3)=2/13/0 | R1_dedup=  2 | R1+3_dedup=  2 | tox_leaks=0
+  HTN_Epler_Only  | fetched=  1 | dedup_strict=  1 | dedup_xMfr=  1 | Roles(1/2/3)=0/1/0 | R1_dedup=  0 | R1+3_dedup=  0 | tox_leaks=0
+  HF_Loop_Ctrl    | fetched= 27 | dedup_strict= 26 | dedup_xMfr= 25 | Roles(1/2/3)=3/24/0 | R1_dedup=  3 | R1+3_dedup=  3 | tox_leaks=0
+  HTN_Thiaz_Ctrl  | fetched=134 | dedup_strict=133 | dedup_xMfr=129 | Roles(1/2/3)=48/85/1 | R1_dedup= 47 | R1+3_dedup= 48 | tox_leaks=3
+
+=== 3. DEDUPLICATED & SUSPECT ROLE-1 SENSITIVITY RORs (EXACT V2 COHORTS) ===
+  HF_Spiro_Only  | Dedup_AllRoles | (  5/ 1,588 vs  26/11,248) | ROR= 1.36 [0.52-  3.56] p=5.80e-01
+  HF_Spiro_Only  | Dedup_xMfr     | (  5/ 1,588 vs  25/11,248) | ROR= 1.42 [0.54-  3.71] p=4.10e-01
+  HF_Spiro_Only  | Dedup_Role1    | (  2/ 1,588 vs   3/11,248) | ROR= 4.73 [0.79- 28.31] p=1.19e-01
+  HF_Spiro_Only  | Dedup_Role1+3  | (  2/ 1,588 vs   3/11,248) | ROR= 4.73 [0.79- 28.31] p=1.19e-01
+  HF_Epler_Only  | Dedup_AllRoles | (  3/   489 vs  26/11,248) | ROR= 2.66 [0.80-  8.83] p=1.18e-01
+  HF_Epler_Only  | Dedup_xMfr     | (  3/   489 vs  25/11,248) | ROR= 2.77 [0.83-  9.21] p=1.09e-01
+  HF_Epler_Only  | Dedup_Role1    | (  3/   489 vs   3/11,248) | ROR=23.14 [4.66-114.94] p=1.31e-03
+  HF_Epler_Only  | Dedup_Role1+3  | (  3/   489 vs   3/11,248) | ROR=23.14 [4.66-114.94] p=1.31e-03
+  HF_Epler_Loop  | Dedup_AllRoles | (  1/   608 vs  26/11,248) | ROR= 0.71 [0.10-  5.25] p=1.00e+00
+  HF_Epler_Loop  | Dedup_xMfr     | (  1/   608 vs  25/11,248) | ROR= 0.74 [0.10-  5.47] p=1.00e+00
+  HF_Epler_Loop  | Dedup_Role1    | (  0/   608 vs   3/11,248) | ROR= 2.64 [0.14- 51.17] p=1.00e+00
+  HF_Epler_Loop  | Dedup_Role1+3  | (  0/   608 vs   3/11,248) | ROR= 2.64 [0.14- 51.17] p=1.00e+00
+  HTN_Spiro_Only | Dedup_AllRoles | ( 15/ 5,570 vs 133/47,894) | ROR= 0.97 [0.57-  1.65] p=1.00e+00
+  HTN_Spiro_Only | Dedup_xMfr     | ( 14/ 5,570 vs 129/47,894) | ROR= 0.93 [0.54-  1.62] p=8.92e-01
+  HTN_Spiro_Only | Dedup_Role1    | (  2/ 5,570 vs  47/47,894) | ROR= 0.37 [0.09-  1.51] p=2.36e-01
+  HTN_Spiro_Only | Dedup_Role1+3  | (  2/ 5,570 vs  48/47,894) | ROR= 0.36 [0.09-  1.47] p=1.67e-01
+  HTN_Epler_Only | Dedup_AllRoles | (  1/   564 vs 133/47,894) | ROR= 0.64 [0.09-  4.57] p=1.00e+00
+  HTN_Epler_Only | Dedup_xMfr     | (  1/   564 vs 129/47,894) | ROR= 0.66 [0.09-  4.71] p=1.00e+00
+  HTN_Epler_Only | Dedup_Role1    | (  0/   564 vs  47/47,894) | ROR= 0.89 [0.05- 14.49] p=1.00e+00
+  HTN_Epler_Only | Dedup_Role1+3  | (  0/   564 vs  48/47,894) | ROR= 0.87 [0.05- 14.19] p=1.00e+00
+
+=== 4. APREMILAST PSORIASIS EXACT AND-NOT 2x2 COUNTS ===
+  Apremilast Hypothyroidism  | (  11/63,765) vs ( 112/95,199) | ROR=0.15 [0.08-0.27] p=1.47e-14
+  Apremilast Hyperthyroidism | (   9/63,765) vs (  39/95,199) | ROR=0.34 [0.17-0.71] p=2.79e-03
+  Apremilast Hypertension    | ( 207/63,765) vs (1060/95,199) | ROR=0.29 [0.25-0.34] p=1.81e-75
+  Apremilast Diabetes        | ( 111/63,765) vs ( 583/95,199) | ROR=0.28 [0.23-0.35] p=2.75e-43
+  Apremilast Osteoarthritis  | (  40/63,765) vs ( 734/95,199) | ROR=0.08 [0.06-0.11] p=4.51e-113
