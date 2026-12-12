@@ -1,0 +1,898 @@
+{
+  "HF_Epler_Only": {
+    "n_fetched_uniq_sid": 489,
+    "tox_leaks_full_arm": 2,
+    "ALL_raw": {
+      "N": 489,
+      "events": {
+        "Hypothyroidism": 3,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 1,
+        "NC_BackPain": 3
+      }
+    },
+    "ALL_dedup": {
+      "N": 481,
+      "events": {
+        "Hypothyroidism": 3,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 1,
+        "NC_BackPain": 3
+      }
+    },
+    "ALL_xMfr": {
+      "N": 434,
+      "events": {
+        "Hypothyroidism": 3
+      }
+    },
+    "HCP_raw": {
+      "N": 396,
+      "events": {
+        "Hypothyroidism": 3,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 1,
+        "NC_BackPain": 0
+      }
+    },
+    "HCP_dedup": {
+      "N": 390,
+      "events": {
+        "Hypothyroidism": 3,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 1,
+        "NC_BackPain": 0
+      }
+    },
+    "Role1_raw": {
+      "N": 202,
+      "events": {
+        "Hypothyroidism": 3,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 2
+      }
+    },
+    "Role1_dedup": {
+      "N": 198,
+      "events": {
+        "Hypothyroidism": 3,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 2
+      }
+    },
+    "Role1_xMfr": {
+      "N": 177,
+      "events": {
+        "Hypothyroidism": 3
+      }
+    },
+    "Role13_raw": {
+      "N": 210,
+      "events": {
+        "Hypothyroidism": 3,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 2
+      }
+    },
+    "Role13_dedup": {
+      "N": 204,
+      "events": {
+        "Hypothyroidism": 3,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 2
+      }
+    },
+    "Role1_HCP": {
+      "N": 174,
+      "events": {
+        "Hypothyroidism": 3,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 0
+      }
+    },
+    "Role1_HCP_dedup": {
+      "N": 170,
+      "events": {
+        "Hypothyroidism": 3,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 0
+      }
+    },
+    "Female_raw": {
+      "N": 105,
+      "events": {
+        "Hypothyroidism": 3
+      }
+    },
+    "Male_raw": {
+      "N": 363,
+      "events": {
+        "Hypothyroidism": 0
+      }
+    }
+  },
+  "HF_Epler_Loop": {
+    "n_fetched_uniq_sid": 608,
+    "tox_leaks_full_arm": 1,
+    "ALL_raw": {
+      "N": 608,
+      "events": {
+        "Hypothyroidism": 1,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 5,
+        "NC_BackPain": 14
+      }
+    },
+    "ALL_dedup": {
+      "N": 586,
+      "events": {
+        "Hypothyroidism": 1,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 5,
+        "NC_BackPain": 14
+      }
+    },
+    "ALL_xMfr": {
+      "N": 488,
+      "events": {
+        "Hypothyroidism": 1
+      }
+    },
+    "HCP_raw": {
+      "N": 496,
+      "events": {
+        "Hypothyroidism": 0,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 1,
+        "NC_BackPain": 12
+      }
+    },
+    "HCP_dedup": {
+      "N": 478,
+      "events": {
+        "Hypothyroidism": 0,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 1,
+        "NC_BackPain": 12
+      }
+    },
+    "Role1_raw": {
+      "N": 259,
+      "events": {
+        "Hypothyroidism": 0,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 3,
+        "NC_BackPain": 1
+      }
+    },
+    "Role1_dedup": {
+      "N": 245,
+      "events": {
+        "Hypothyroidism": 0,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 3,
+        "NC_BackPain": 1
+      }
+    },
+    "Role1_xMfr": {
+      "N": 195,
+      "events": {
+        "Hypothyroidism": 0
+      }
+    },
+    "Role13_raw": {
+      "N": 275,
+      "events": {
+        "Hypothyroidism": 0,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 5,
+        "NC_BackPain": 1
+      }
+    },
+    "Role13_dedup": {
+      "N": 260,
+      "events": {
+        "Hypothyroidism": 0,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 5,
+        "NC_BackPain": 1
+      }
+    },
+    "Role1_HCP": {
+      "N": 234,
+      "events": {
+        "Hypothyroidism": 0,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 1
+      }
+    },
+    "Role1_HCP_dedup": {
+      "N": 221,
+      "events": {
+        "Hypothyroidism": 0,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 1
+      }
+    },
+    "Female_raw": {
+      "N": 116,
+      "events": {
+        "Hypothyroidism": 0
+      }
+    },
+    "Male_raw": {
+      "N": 455,
+      "events": {
+        "Hypothyroidism": 1
+      }
+    }
+  },
+  "HF_Spiro_Only": {
+    "n_fetched_uniq_sid": 1588,
+    "tox_leaks_full_arm": 1,
+    "ALL_raw": {
+      "N": 1588,
+      "events": {
+        "Hypothyroidism": 5,
+        "NC_Hyperthyroid": 1,
+        "NC_Osteoarth": 5,
+        "NC_Cataract": 4,
+        "NC_BackPain": 18
+      }
+    },
+    "ALL_dedup": {
+      "N": 1547,
+      "events": {
+        "Hypothyroidism": 5,
+        "NC_Hyperthyroid": 1,
+        "NC_Osteoarth": 5,
+        "NC_Cataract": 4,
+        "NC_BackPain": 17
+      }
+    },
+    "ALL_xMfr": {
+      "N": 1354,
+      "events": {
+        "Hypothyroidism": 5
+      }
+    },
+    "HCP_raw": {
+      "N": 1088,
+      "events": {
+        "Hypothyroidism": 4,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 4,
+        "NC_Cataract": 1,
+        "NC_BackPain": 11
+      }
+    },
+    "HCP_dedup": {
+      "N": 1056,
+      "events": {
+        "Hypothyroidism": 4,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 4,
+        "NC_Cataract": 1,
+        "NC_BackPain": 11
+      }
+    },
+    "Role1_raw": {
+      "N": 529,
+      "events": {
+        "Hypothyroidism": 2,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 1
+      }
+    },
+    "Role1_dedup": {
+      "N": 499,
+      "events": {
+        "Hypothyroidism": 2,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 1
+      }
+    },
+    "Role1_xMfr": {
+      "N": 424,
+      "events": {
+        "Hypothyroidism": 2
+      }
+    },
+    "Role13_raw": {
+      "N": 539,
+      "events": {
+        "Hypothyroidism": 2,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 1
+      }
+    },
+    "Role13_dedup": {
+      "N": 509,
+      "events": {
+        "Hypothyroidism": 2,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 1
+      }
+    },
+    "Role1_HCP": {
+      "N": 445,
+      "events": {
+        "Hypothyroidism": 2,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 1
+      }
+    },
+    "Role1_HCP_dedup": {
+      "N": 418,
+      "events": {
+        "Hypothyroidism": 2,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 1
+      }
+    },
+    "Female_raw": {
+      "N": 579,
+      "events": {
+        "Hypothyroidism": 3
+      }
+    },
+    "Male_raw": {
+      "N": 923,
+      "events": {
+        "Hypothyroidism": 2
+      }
+    }
+  },
+  "HF_Loop_Ctrl": {
+    "n_fetched_uniq_sid": 11246,
+    "tox_leaks_full_arm": 17,
+    "ALL_raw": {
+      "N": 11246,
+      "events": {
+        "Hypothyroidism": 27,
+        "NC_Hyperthyroid": 6,
+        "NC_Osteoarth": 21,
+        "NC_Cataract": 27,
+        "NC_BackPain": 117
+      }
+    },
+    "ALL_dedup": {
+      "N": 10725,
+      "events": {
+        "Hypothyroidism": 26,
+        "NC_Hyperthyroid": 6,
+        "NC_Osteoarth": 21,
+        "NC_Cataract": 27,
+        "NC_BackPain": 116
+      }
+    },
+    "ALL_xMfr": {
+      "N": 8231,
+      "events": {
+        "Hypothyroidism": 25
+      }
+    },
+    "HCP_raw": {
+      "N": 7785,
+      "events": {
+        "Hypothyroidism": 19,
+        "NC_Hyperthyroid": 5,
+        "NC_Osteoarth": 7,
+        "NC_Cataract": 7,
+        "NC_BackPain": 50
+      }
+    },
+    "HCP_dedup": {
+      "N": 7499,
+      "events": {
+        "Hypothyroidism": 18,
+        "NC_Hyperthyroid": 5,
+        "NC_Osteoarth": 7,
+        "NC_Cataract": 7,
+        "NC_BackPain": 49
+      }
+    },
+    "Role1_raw": {
+      "N": 3195,
+      "events": {
+        "Hypothyroidism": 3,
+        "NC_Hyperthyroid": 3,
+        "NC_Osteoarth": 1,
+        "NC_Cataract": 0,
+        "NC_BackPain": 18
+      }
+    },
+    "Role1_dedup": {
+      "N": 3070,
+      "events": {
+        "Hypothyroidism": 3,
+        "NC_Hyperthyroid": 3,
+        "NC_Osteoarth": 1,
+        "NC_Cataract": 0,
+        "NC_BackPain": 18
+      }
+    },
+    "Role1_xMfr": {
+      "N": 2481,
+      "events": {
+        "Hypothyroidism": 3
+      }
+    },
+    "Role13_raw": {
+      "N": 3299,
+      "events": {
+        "Hypothyroidism": 3,
+        "NC_Hyperthyroid": 3,
+        "NC_Osteoarth": 1,
+        "NC_Cataract": 1,
+        "NC_BackPain": 18
+      }
+    },
+    "Role13_dedup": {
+      "N": 3169,
+      "events": {
+        "Hypothyroidism": 3,
+        "NC_Hyperthyroid": 3,
+        "NC_Osteoarth": 1,
+        "NC_Cataract": 1,
+        "NC_BackPain": 18
+      }
+    },
+    "Role1_HCP": {
+      "N": 2703,
+      "events": {
+        "Hypothyroidism": 2,
+        "NC_Hyperthyroid": 3,
+        "NC_Osteoarth": 1,
+        "NC_Cataract": 0,
+        "NC_BackPain": 10
+      }
+    },
+    "Role1_HCP_dedup": {
+      "N": 2600,
+      "events": {
+        "Hypothyroidism": 2,
+        "NC_Hyperthyroid": 3,
+        "NC_Osteoarth": 1,
+        "NC_Cataract": 0,
+        "NC_BackPain": 10
+      }
+    },
+    "Female_raw": {
+      "N": 5011,
+      "events": {
+        "Hypothyroidism": 13
+      }
+    },
+    "Male_raw": {
+      "N": 5574,
+      "events": {
+        "Hypothyroidism": 13
+      }
+    }
+  },
+  "HTN_Epler_Only": {
+    "n_fetched_uniq_sid": 564,
+    "tox_leaks_full_arm": 2,
+    "ALL_raw": {
+      "N": 564,
+      "events": {
+        "Hypothyroidism": 1,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 2,
+        "NC_Cataract": 1,
+        "NC_BackPain": 6
+      }
+    },
+    "ALL_dedup": {
+      "N": 547,
+      "events": {
+        "Hypothyroidism": 1,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 2,
+        "NC_Cataract": 1,
+        "NC_BackPain": 6
+      }
+    },
+    "ALL_xMfr": {
+      "N": 477,
+      "events": {
+        "Hypothyroidism": 1
+      }
+    },
+    "HCP_raw": {
+      "N": 382,
+      "events": {
+        "Hypothyroidism": 0,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 1,
+        "NC_BackPain": 1
+      }
+    },
+    "HCP_dedup": {
+      "N": 372,
+      "events": {
+        "Hypothyroidism": 0,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 1,
+        "NC_BackPain": 1
+      }
+    },
+    "Role1_raw": {
+      "N": 255,
+      "events": {
+        "Hypothyroidism": 0,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 4
+      }
+    },
+    "Role1_dedup": {
+      "N": 245,
+      "events": {
+        "Hypothyroidism": 0,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 4
+      }
+    },
+    "Role1_xMfr": {
+      "N": 207,
+      "events": {
+        "Hypothyroidism": 0
+      }
+    },
+    "Role13_raw": {
+      "N": 264,
+      "events": {
+        "Hypothyroidism": 0,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 4
+      }
+    },
+    "Role13_dedup": {
+      "N": 254,
+      "events": {
+        "Hypothyroidism": 0,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 4
+      }
+    },
+    "Role1_HCP": {
+      "N": 189,
+      "events": {
+        "Hypothyroidism": 0,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 1
+      }
+    },
+    "Role1_HCP_dedup": {
+      "N": 182,
+      "events": {
+        "Hypothyroidism": 0,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 0,
+        "NC_Cataract": 0,
+        "NC_BackPain": 1
+      }
+    },
+    "Female_raw": {
+      "N": 179,
+      "events": {
+        "Hypothyroidism": 1
+      }
+    },
+    "Male_raw": {
+      "N": 352,
+      "events": {
+        "Hypothyroidism": 0
+      }
+    }
+  },
+  "HTN_Spiro_Only": {
+    "n_fetched_uniq_sid": 5570,
+    "tox_leaks_full_arm": 43,
+    "ALL_raw": {
+      "N": 5570,
+      "events": {
+        "Hypothyroidism": 15,
+        "NC_Hyperthyroid": 6,
+        "NC_Osteoarth": 27,
+        "NC_Cataract": 30,
+        "NC_BackPain": 73
+      }
+    },
+    "ALL_dedup": {
+      "N": 5364,
+      "events": {
+        "Hypothyroidism": 15,
+        "NC_Hyperthyroid": 6,
+        "NC_Osteoarth": 27,
+        "NC_Cataract": 30,
+        "NC_BackPain": 72
+      }
+    },
+    "ALL_xMfr": {
+      "N": 4183,
+      "events": {
+        "Hypothyroidism": 14
+      }
+    },
+    "HCP_raw": {
+      "N": 3242,
+      "events": {
+        "Hypothyroidism": 10,
+        "NC_Hyperthyroid": 4,
+        "NC_Osteoarth": 7,
+        "NC_Cataract": 8,
+        "NC_BackPain": 26
+      }
+    },
+    "HCP_dedup": {
+      "N": 3127,
+      "events": {
+        "Hypothyroidism": 10,
+        "NC_Hyperthyroid": 4,
+        "NC_Osteoarth": 7,
+        "NC_Cataract": 8,
+        "NC_BackPain": 25
+      }
+    },
+    "Role1_raw": {
+      "N": 1490,
+      "events": {
+        "Hypothyroidism": 2,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 2,
+        "NC_Cataract": 2,
+        "NC_BackPain": 6
+      }
+    },
+    "Role1_dedup": {
+      "N": 1420,
+      "events": {
+        "Hypothyroidism": 2,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 2,
+        "NC_Cataract": 2,
+        "NC_BackPain": 6
+      }
+    },
+    "Role1_xMfr": {
+      "N": 1089,
+      "events": {
+        "Hypothyroidism": 2
+      }
+    },
+    "Role13_raw": {
+      "N": 1566,
+      "events": {
+        "Hypothyroidism": 2,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 2,
+        "NC_Cataract": 2,
+        "NC_BackPain": 6
+      }
+    },
+    "Role13_dedup": {
+      "N": 1488,
+      "events": {
+        "Hypothyroidism": 2,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 2,
+        "NC_Cataract": 2,
+        "NC_BackPain": 6
+      }
+    },
+    "Role1_HCP": {
+      "N": 1181,
+      "events": {
+        "Hypothyroidism": 2,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 1,
+        "NC_Cataract": 0,
+        "NC_BackPain": 2
+      }
+    },
+    "Role1_HCP_dedup": {
+      "N": 1127,
+      "events": {
+        "Hypothyroidism": 2,
+        "NC_Hyperthyroid": 0,
+        "NC_Osteoarth": 1,
+        "NC_Cataract": 0,
+        "NC_BackPain": 2
+      }
+    },
+    "Female_raw": {
+      "N": 3045,
+      "events": {
+        "Hypothyroidism": 10
+      }
+    },
+    "Male_raw": {
+      "N": 2159,
+      "events": {
+        "Hypothyroidism": 3
+      }
+    }
+  },
+  "HTN_Thiaz_Ctrl": {
+    "n_fetched_uniq_sid": 47882,
+    "tox_leaks_full_arm": 401,
+    "ALL_raw": {
+      "N": 47882,
+      "events": {
+        "Hypothyroidism": 134,
+        "NC_Hyperthyroid": 59,
+        "NC_Osteoarth": 450,
+        "NC_Cataract": 388,
+        "NC_BackPain": 942
+      }
+    },
+    "ALL_dedup": {
+      "N": 38102,
+      "events": {
+        "Hypothyroidism": 133,
+        "NC_Hyperthyroid": 57,
+        "NC_Osteoarth": 439,
+        "NC_Cataract": 386,
+        "NC_BackPain": 929
+      }
+    },
+    "ALL_xMfr": {
+      "N": 22549,
+      "events": {
+        "Hypothyroidism": 129
+      }
+    },
+    "HCP_raw": {
+      "N": 21573,
+      "events": {
+        "Hypothyroidism": 46,
+        "NC_Hyperthyroid": 29,
+        "NC_Osteoarth": 151,
+        "NC_Cataract": 96,
+        "NC_BackPain": 305
+      }
+    },
+    "HCP_dedup": {
+      "N": 18973,
+      "events": {
+        "Hypothyroidism": 45,
+        "NC_Hyperthyroid": 28,
+        "NC_Osteoarth": 147,
+        "NC_Cataract": 96,
+        "NC_BackPain": 298
+      }
+    },
+    "Role1_raw": {
+      "N": 19597,
+      "events": {
+        "Hypothyroidism": 48,
+        "NC_Hyperthyroid": 25,
+        "NC_Osteoarth": 99,
+        "NC_Cataract": 142,
+        "NC_BackPain": 255
+      }
+    },
+    "Role1_dedup": {
+      "N": 16069,
+      "events": {
+        "Hypothyroidism": 47,
+        "NC_Hyperthyroid": 24,
+        "NC_Osteoarth": 96,
+        "NC_Cataract": 140,
+        "NC_BackPain": 250
+      }
+    },
+    "Role1_xMfr": {
+      "N": 10609,
+      "events": {
+        "Hypothyroidism": 44
+      }
+    },
+    "Role13_raw": {
+      "N": 19942,
+      "events": {
+        "Hypothyroidism": 49,
+        "NC_Hyperthyroid": 25,
+        "NC_Osteoarth": 99,
+        "NC_Cataract": 142,
+        "NC_BackPain": 257
+      }
+    },
+    "Role13_dedup": {
+      "N": 16363,
+      "events": {
+        "Hypothyroidism": 48,
+        "NC_Hyperthyroid": 24,
+        "NC_Osteoarth": 96,
+        "NC_Cataract": 140,
+        "NC_BackPain": 252
+      }
+    },
+    "Role1_HCP": {
+      "N": 10222,
+      "events": {
+        "Hypothyroidism": 13,
+        "NC_Hyperthyroid": 13,
+        "NC_Osteoarth": 23,
+        "NC_Cataract": 23,
+        "NC_BackPain": 84
+      }
+    },
+    "Role1_HCP_dedup": {
+      "N": 8801,
+      "events": {
+        "Hypothyroidism": 12,
+        "NC_Hyperthyroid": 13,
+        "NC_Osteoarth": 21,
+        "NC_Cataract": 23,
+        "NC_BackPain": 79
+      }
+    },
+    "Female_raw": {
+      "N": 27452,
+      "events": {
+        "Hypothyroidism": 105
+      }
+    },
+    "Male_raw": {
+      "N": 16405,
+      "events": {
+        "Hypothyroidism": 22
+      }
+    }
+  }
+}

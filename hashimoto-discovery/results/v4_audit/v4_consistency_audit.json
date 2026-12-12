@@ -1,0 +1,32 @@
+{
+  "timestamp_utc": "2026-12-12T04:18:58.783937+00:00",
+  "main_pdf": {
+    "path": "manuscript/Hashimoto_Pharmacogenomics_Manuscript_V4.pdf",
+    "pages": 10,
+    "kb": 1638.1
+  },
+  "supp_pdf": {
+    "path": "manuscript/Hashimoto_Pharmacogenomics_Supplement_V4.pdf",
+    "pages": 5,
+    "kb": 85.6
+  },
+  "missing_required_main": [],
+  "found_banned_main": [],
+  "missing_required_supp": [],
+  "key_verified_numbers": {
+    "NR3C2_Thyroid_NES": "+0.6405",
+    "NR3C2_Wald_OR": "0.776",
+    "NR3C2_Wald_p2nd": "2.86e-15",
+    "NR3C2_Coloc_p12_1e5": "0.9354",
+    "NR3C2_Coloc_p12_1e6": "0.5917",
+    "GTEx_Thyroid_vs_Kidney_worst_rho_m1_p": "1.31e-04",
+    "HF_Spiro_ALL_ROR_p": "1.31 (p=0.587)",
+    "HF_Spiro_Role1_dedup_ROR_p": "4.11 (p=0.146)",
+    "HF_Epler_ALL_ROR_p": "2.56 (p=0.128)",
+    "HF_Epler_Role1_dedup_ROR_p": "15.73 (p=3.82e-03)",
+    "HTN_Spiro_Role1_dedup_ROR_p": "0.48 (p=0.433)",
+    "S1PR4_Graves_global_FDR16": "0.0744",
+    "scRNA_TNK_exact_min_FDR": "0.1146",
+    "scRNA_Myeloid_exact_min_FDR": "0.5625"
+  }
+}
